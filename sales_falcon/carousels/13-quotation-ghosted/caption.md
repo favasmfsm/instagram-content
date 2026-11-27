@@ -6,3 +6,5 @@ Day 2 ഒരു question, Day 5 ഒരു useful കാര്യം, Day 10 "ഈ
 Breakup message template വേണോ? "playbook" എന്ന് DM ചെയ്യൂ.
 
 #salestips #followup #quotation #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: younes karami, Kawsar Hossain / Unsplash

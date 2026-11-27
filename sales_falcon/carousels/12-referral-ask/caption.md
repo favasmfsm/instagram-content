@@ -6,3 +6,5 @@ Referral leads വേഗം close ആകും, പക്ഷേ ചോദിച�
 Referral request message വേണോ? "playbook" എന്ന് DM ചെയ്യൂ.
 
 #salestips #referrals #customerexperience #salesleadership #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: Thilina Alagiyawanna, Beatriz Cattel, Muhammad-Taha Ibrahim / Unsplash

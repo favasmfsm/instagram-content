@@ -1,26 +1,46 @@
 {
   "slug": "17-give-get-negotiation",
-  "ds": true,
+  "photos": {
+    "cover": {
+      "file": "p1R-11mrtTM.jpg",
+      "credit": "Surface",
+      "url": "https://unsplash.com/photos/person-in-red-sweater-sitting-at-a-table-p1R-11mrtTM"
+    },
+    "p1": {
+      "file": "jljspRj6JTk.jpg",
+      "credit": "Alexander Mass",
+      "url": "https://unsplash.com/photos/a-man-holds-hands-at-an-outdoor-restaurant-jljspRj6JTk"
+    },
+    "p2": {
+      "file": "r99-Kg4_MGU.jpg",
+      "credit": "Signature Pro",
+      "url": "https://unsplash.com/photos/person-writing-on-white-paper-r99-Kg4_MGU"
+    }
+  },
   "slides": [
     {
-      "type": "hook",
-      "kicker": "Negotiation",
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Negotiation",
       "title": "ഒന്നും വാങ്ങാതെ\nഒന്നും *കൊടുക്കരുത്.*",
       "sub": "Discount ചോദിച്ചാൽ ചെയ്യേണ്ടത്."
     },
     {
-      "type": "hook2",
+      "type": "stakes",
       "title": "Free discount ഒരു *signal* ആണ്",
-      "body": "വെറുതെ 10% കുറച്ചാൽ customer ചിന്തിക്കും: \"ഇനിയും കുറയും.\" അടുത്ത round ഉറപ്പാണ്."
+      "line": "വെറുതെ 10% കുറച്ചാൽ customer ചിന്തിക്കും: \"ഇനിയും കുറയും.\" അടുത്ത round ഉറപ്പാണ്.",
+      "size": "md"
     },
     {
-      "type": "tip",
-      "n": "01",
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
       "title": "Give–get *rule*",
       "body": "ഓരോ discount-നും പകരം ഒന്ന് ചോദിക്കൂ. അപ്പോൾ discount ഒരു trade ആകും, surrender അല്ല."
     },
     {
       "type": "steps",
+      "eyebrow": "Framework",
       "title": "പകരം ചോദിക്കാവുന്ന *4 കാര്യങ്ങൾ*",
       "items": [
         {
@@ -39,19 +59,28 @@
           "h": "Case study",
           "p": "Result share ചെയ്യാൻ permission."
         }
+      ],
+      "photo": "p2"
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script",
+      "title": "എങ്ങനെ *പറയാം*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"ശരി sir, 10% കുറയ്ക്കാം.\""
+      ],
+      "after": [
+        "\"10% ചെയ്യാം, 12 മാസത്തെ contract ആണെങ്കിൽ. OK ആണോ?\""
       ]
     },
     {
-      "type": "dodont",
-      "title": "എങ്ങനെ *പറയാം*",
-      "dont": "\"ശരി sir, 10% കുറയ്ക്കാം.\"",
-      "do": "\"10% ചെയ്യാം, 12 മാസത്തെ contract ആണെങ്കിൽ. OK ആണോ?\""
-    },
-    {
-      "type": "split",
+      "type": "ba",
+      "eyebrow": "Compare",
       "title": "Before / after",
-      "beforeLabel": "Before",
-      "afterLabel": "After",
+      "beforeLabel": "BEFORE",
+      "afterLabel": "AFTER",
       "before": [
         "Discount ചോദിച്ചു",
         "10% കൊടുത്തു",
@@ -62,10 +91,12 @@
         "Advance-ന് പകരം 5%",
         "Cash flow-ഉം respect-ഉം കിട്ടി"
       ],
-      "caption": "Illustrative example."
+      "why": "Illustrative example."
     },
     {
-      "type": "cheatsheet",
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
       "title": "Discount ചോദിച്ചാൽ",
       "items": [
         "ഉടനെ yes പറയരുത്",
@@ -79,8 +110,10 @@
       "type": "cta",
       "title": "Give–get\n*scripts* വേണോ?",
       "sub": "Discount ചോദിക്കുമ്പോൾ പറയാവുന്ന 6 lines.",
-      "pill": "DM \"playbook\"",
-      "icon": "send"
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
     }
   ],
   "caption": "ഒന്നും വാങ്ങാതെ ഒന്നും കൊടുക്കരുത്.\n\nNegotiation ഒരു trade ആണ്, surrender അല്ല. Discount കൊടുക്കുമ്പോൾ advance, longer contract, referral, case study, ഇതിലൊന്ന് പകരം ചോദിക്കൂ.\n(Illustrative example.)\n\nGive–get scripts വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",

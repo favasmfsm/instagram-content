@@ -6,3 +6,5 @@ Meeting നന്നായി പോയി. പക്ഷേ order ചോദി�
 Save ചെയ്ത് അടുത്ത meeting-ൽ use ചെയ്യൂ.
 
 #salestips #closing #closingdeals #salesskills #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: Amari Shutters, Johan Mouchet, GB The Green Brand / Unsplash

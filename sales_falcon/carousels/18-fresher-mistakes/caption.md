@@ -5,3 +5,5 @@ Sales-ൽ ആദ്യ വർഷം ചെയ്യുന്ന 5 mistakes.
 നിങ്ങളുടെ team-ലെ ഒരു പുതിയ salesperson-നെ tag ചെയ്യൂ.
 
 #salestips #salescareer #freshers #salestraining #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: litoon dev, Felipe Souza, Mushvig Niftaliyev, Vincenzo De Simone / Unsplash

@@ -5,6 +5,7 @@
 //        node render.js --doc      -> regenerate ../ideas-11-20.md from the JSON scripts
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 const { execFile } = require('child_process');
 
 const BUILD = __dirname;
@@ -49,7 +50,7 @@ function slideBody(c, s, i, n) {
       return `<div class="slide cover">
         <div class="bg" style="background-image:url('${photoUrl(c, s.photo)}');${s.pos ? `background-position:${s.pos}` : ''}"></div><div class="shade"></div>
         <div class="logo"><div class="mark">${markLight}</div><div class="rule"></div><div class="word"><small>THE</small><span>SALES FALCON</span></div></div>
-        <div class="text"><div class="eyebrow">${md(s.eyebrow)}</div><h1>${md(s.title)}</h1><div class="sub">${md(s.sub)}</div></div>
+        <div class="text"><div class="eyebrow">${md(s.eyebrow)}</div><h1 class="${s.size || ''}">${md(s.title)}</h1><div class="sub">${md(s.sub)}</div></div>
         <div class="swipe">Swipe ചെയ്യൂ <i></i></div>${progress(i, n)}</div>`;
     case 'stakes':
       return `<div class="slide stakes">${header(s, i, n)}
@@ -61,6 +62,16 @@ function slideBody(c, s, i, n) {
         <div class="content"><div class="eyebrow">${md(s.eyebrow)}</div><h2>${md(s.title)}</h2><div class="body">${md(s.body)}</div>
         ${s.note ? `<div class="divider"></div><div class="note">${md(s.note)}</div>` : ''}</div>
         ${s.tags ? `<div class="tags">${s.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}${progress(i, n)}</div>`;
+    case 'tip':
+      return `<div class="slide ${s.bg || 'ivory'} tip">${header(s, i, n)}
+        <div class="content"><div class="num">${esc(s.n)}</div><div class="eyebrow">${md(s.eyebrow)}</div><h2>${md(s.title)}</h2>
+        <div class="body">${md(s.body)}</div>${s.script ? `<div class="script">${md(s.script)}</div>` : ''}</div>${progress(i, n)}</div>`;
+    case 'steps': {
+      const band = s.photo ? `<div class="band" style="background-image:url('${photoUrl(c, s.photo)}');${s.pos ? `background-position:${s.pos}` : ''}"></div>` : '';
+      return `<div class="slide ivory steps${band ? ' banded' : ''}${s.items.length > 3 ? ' many' : ''}">${band || header(s, i, n)}
+        <div class="content"><div class="eyebrow">${md(s.eyebrow)}</div><h2>${md(s.title)}</h2>
+        <div class="rows">${s.items.map((t, k) => `<div class="row"><div class="n">${String(k + 1).padStart(2, '0')}</div><div><h3>${md(t.h)}</h3>${t.p ? `<p>${md(t.p)}</p>` : ''}</div></div>`).join('')}</div></div>${progress(i, n)}</div>`;
+    }
     case 'chat':
       return `<div class="slide white">${header(s, i, n)}
         <div class="content"><div class="eyebrow">${md(s.eyebrow)}</div><h2>${md(s.title)}</h2>
@@ -83,13 +94,13 @@ function slideBody(c, s, i, n) {
     case 'ba':
       return `<div class="slide ivory">${header(s, i, n)}
         <div class="content"><div class="eyebrow">${md(s.eyebrow)}</div><h2>${md(s.title)}</h2>
-        <div class="ba"><div class="before"><div class="lab">${CROSS}${esc(s.beforeLabel || 'BEFORE')}</div>${s.before.map(md).join('<hr>')}</div>
-        <div class="after"><div class="lab">${CHECK_GOLD}${esc(s.afterLabel || 'AFTER')}</div>${s.after.map(md).join('<hr>')}</div></div></div>
+        <div class="ba${s.neutral ? ' neutral' : ''}"><div class="before"><div class="lab">${s.neutral ? '' : CROSS}${esc(s.beforeLabel || 'BEFORE')}</div>${s.before.map(md).join('<hr>')}</div>
+        <div class="after"><div class="lab">${s.neutral ? '' : CHECK_GOLD}${esc(s.afterLabel || 'AFTER')}</div>${s.after.map(md).join('<hr>')}</div></div></div>
         ${s.why ? `<div class="why"><b>WHY</b><span>${md(s.why)}</span></div>` : ''}${progress(i, n)}</div>`;
     case 'cta':
       return `<div class="slide cta">${header(s, i, n)}
         <div class="wrap"><div class="eyebrow">${md(s.eyebrow || 'Free playbook')}</div><h2>${md(s.title)}</h2><div class="sub">${md(s.sub)}</div>
-        <div class="key"><small>DM ചെയ്യൂ</small><span>${esc(s.keyword || 'playbook')}</span></div>
+        <div class="key">${s.keyLabel === '' ? '' : `<small>${esc(s.keyLabel || 'DM ചെയ്യൂ')}</small>`}<span>${esc(s.keyword || 'playbook')}</span></div>
         ${s.ask ? `<div class="ask">${md(s.ask)}</div>` : ''}</div>${progress(i, n)}</div>`;
     case 'follow':
       return `<div class="slide ivory follow">
@@ -106,13 +117,20 @@ function page(c, s, i, n) {
   return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file://${path.join(BUILD, 'slides.css')}"></head><body>${slideBody(c, s, i, n)}</body></html>`;
 }
 
+// One Chrome profile per slide: parallel shots sharing a profile can hand a page to another
+// tab, which is how 11-price-objection's cover got another carousel's text ghosted into it.
 function shoot(htmlFile, pngFile) {
+  const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'tsf-chrome-'));
   return new Promise((resolve, reject) => {
     execFile(CHROME, [
       '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
-      '--allow-file-access-from-files', '--virtual-time-budget=10000',
+      `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check',
+      '--allow-file-access-from-files', '--virtual-time-budget=15000',
       '--window-size=1080,1350', `--screenshot=${pngFile}`, 'file://' + htmlFile,
-    ], { timeout: 60000 }, err => (err ? reject(err) : resolve()));
+    ], { timeout: 90000 }, err => {
+      fs.rmSync(profile, { recursive: true, force: true });
+      err ? reject(err) : resolve();
+    });
   });
 }
 
@@ -150,6 +168,8 @@ function slideDoc(s) {
   switch (s.type) {
     case 'cover': return `**Hook 1 (photo):** ${plain(s.title)} — _${plain(s.sub)}_`;
     case 'stakes': return `**Hook 2 (stakes, no photo):** ${plain(s.title)} — _${plain(s.line)}_`;
+    case 'tip': return `${plain(s.title)} — ${plain(s.body)}`;
+    case 'steps': return `${plain(s.title)}${s.photo ? ' (photo band)' : ''} — ${s.items.map((t, k) => `${k + 1}. ${plain(t.h)}${t.p ? ': ' + plain(t.p) : ''}`).join(' · ')}`;
     case 'split': return `${plain(s.title)} — ${plain(s.body)}${s.note ? ' / ' + plain(s.note) : ''}`;
     case 'chat': return `${plain(s.title)} (chat) — ${s.messages.map(m => `${m.label || (m.who === 'you' ? 'You' : 'Customer')}: ${plain(m.text)}`).join(' · ')}`;
     case 'list': return `${plain(s.title)} — ${s.items.map(plain).join(' · ')}`;
@@ -175,5 +195,8 @@ function writeDoc(all) {
   const all = files.map(f => JSON.parse(fs.readFileSync(path.join(BUILD, 'content', f), 'utf8')));
   if (args.includes('--doc')) return writeDoc(all);
   const pick = args.filter(a => !a.startsWith('--'));
+  fs.rmSync(TMP, { recursive: true, force: true }); // no stale scratch pages
+  const all2 = all.filter(c => !c.ds);
+  all.length = 0; all.push(...all2);
   for (const c of all) if (!pick.length || pick.some(p => c.slug.startsWith(p))) await renderOne(c);
 })().catch(e => { console.error(e); process.exit(1); });

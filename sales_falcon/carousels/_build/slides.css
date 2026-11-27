@@ -154,3 +154,32 @@ b, strong { font-weight: 700; }
 .follow .handle { position: absolute; left: 0; right: 0; bottom: 84px; text-align: center; }
 .follow .handle h4 { font: 800 36px/1 var(--display); }
 .follow .handle p { font: 600 22px/1 var(--body); letter-spacing: .16em; color: var(--gold-ink); margin-top: 18px; }
+
+/* ---------- tip (no photo) ---------- */
+.tip .content { top: 50%; transform: translateY(-50%); }
+.tip .num { font: 800 150px/1 var(--display); color: var(--gold); margin-bottom: 48px; }
+.tip h2 { font-size: 70px; }
+.tip .body { font: 400 36px/1.55 var(--body); margin-top: 44px; max-width: 860px; }
+.tip .script { margin-top: 56px; background: #fff; border-left: 8px solid var(--gold); border-radius: 0 22px 22px 0; padding: 34px 40px; font: 500 32px/1.5 var(--body); }
+
+/* ---------- steps (optional photo band on top) ---------- */
+.steps .band { position: absolute; top: 0; left: 0; right: 0; height: 470px; border-radius: 0 0 40px 40px; background-size: cover; background-position: center; }
+.steps.banded .content { top: 540px; }
+.steps.banded h2 { font-size: 56px; }
+.rows { margin-top: 44px; }
+.row { display: grid; grid-template-columns: 96px 1fr; padding: 26px 0; border-bottom: 2px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.row .n { font: 800 44px/1.2 var(--display); color: var(--gold-ink); }
+.row h3 { font: 700 34px/1.35 var(--body); }
+.row p { font: 400 28px/1.5 var(--body); color: var(--muted); margin-top: 8px; }
+.steps:not(.banded) .row { padding: 36px 0; }
+.steps:not(.banded) .row h3 { font-size: 38px; }
+
+/* ---------- neutral before / after (two options, not wrong vs right) ---------- */
+.ba.neutral .before { color: var(--navy); }
+.ba.neutral .before .lab { color: var(--gold-ink); }
+.cover h1.sm, .cover .sm h1 { font-size: 80px; }
+.steps.banded.many .band { height: 380px; }
+.steps.banded.many .content { top: 440px; }
+.steps.banded.many .rows { margin-top: 28px; }
+.steps.banded.many .row { padding: 20px 0; }

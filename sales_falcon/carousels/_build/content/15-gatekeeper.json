@@ -1,43 +1,80 @@
 {
   "slug": "15-gatekeeper",
-  "ds": true,
+  "photos": {
+    "cover": {
+      "file": "eRQ5Pk59p9s.jpg",
+      "credit": "Gaurav Dhwaj Khadka",
+      "url": "https://unsplash.com/photos/brown-wooden-table-near-window-eRQ5Pk59p9s"
+    },
+    "p1": {
+      "file": "4ElYB8zzjqQ.jpg",
+      "credit": "Javier Sierra",
+      "url": "https://unsplash.com/photos/person-across-woman-holding-black-smartphone-4ElYB8zzjqQ"
+    },
+    "p2": {
+      "file": "R__JhXqXLFY.jpg",
+      "credit": "Brooke Balentine",
+      "url": "https://unsplash.com/photos/retro-yellow-desk-phone-with-keypad-and-buttons-R__JhXqXLFY"
+    }
+  },
   "slides": [
     {
-      "type": "hook",
-      "kicker": "Prospecting",
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Prospecting",
       "title": "\"Sir busy ആണ്,\n*പിന്നെ* വിളിക്കൂ.\"",
       "sub": "Gatekeeper-നെ കടന്നുപോകാൻ 4 വഴികൾ."
     },
     {
-      "type": "hook2",
+      "type": "stakes",
       "title": "Gatekeeper ഒരു *wall* അല്ല",
-      "body": "Receptionist-ഉം PA-യും ആണ് boss-ന്റെ calendar നോക്കുന്നത്. അവരെ ally ആക്കിയാൽ വാതിൽ തുറക്കും."
+      "line": "Receptionist-ഉം PA-യും ആണ് boss-ന്റെ calendar നോക്കുന്നത്. അവരെ ally ആക്കിയാൽ വാതിൽ തുറക്കും.",
+      "size": "md"
     },
     {
-      "type": "tip",
-      "n": "01",
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
       "title": "അവരുടെ *പേര്* ചോദിക്കൂ",
       "body": "അടുത്ത call-ൽ ആ പേര് വിളിച്ച് തുടങ്ങൂ. \"Hello\" അല്ല, \"Hi Deepa\"."
     },
     {
-      "type": "dodont",
+      "type": "ba",
+      "eyebrow": "Script",
       "title": "Call-ന്റെ *കാരണം* പറയൂ",
-      "dont": "\"Sir-നോട് ഒരു കാര്യം സംസാരിക്കാനാണ്.\"",
-      "do": "\"Last month-ലെ dispatch delay-യെ കുറിച്ച് 5 മിനിറ്റ് സംസാരിക്കാനാണ്.\""
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Sir-നോട് ഒരു കാര്യം സംസാരിക്കാനാണ്.\""
+      ],
+      "after": [
+        "\"Last month-ലെ dispatch delay-യെ കുറിച്ച് 5 മിനിറ്റ് സംസാരിക്കാനാണ്.\""
+      ]
     },
     {
-      "type": "dodont",
+      "type": "ba",
+      "eyebrow": "Script",
       "title": "*Best time* ചോദിക്കൂ",
-      "dont": "\"Sir free ആണോ?\"",
-      "do": "\"Sir-നെ കിട്ടാൻ ഏറ്റവും നല്ല സമയം ഏതാണ്, Deepa?\""
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Sir free ആണോ?\""
+      ],
+      "after": [
+        "\"Sir-നെ കിട്ടാൻ ഏറ്റവും നല്ല സമയം ഏതാണ്, Deepa?\""
+      ]
     },
     {
-      "type": "tip",
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
       "title": "അവരിലൂടെ *follow-up*",
       "body": "\"Deepa പറഞ്ഞതുപോലെ Thursday വിളിക്കുന്നു.\" ഒരു ചെറിയ thank-you message-ഉം അയക്കൂ."
     },
     {
-      "type": "cheatsheet",
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
       "title": "Gatekeeper playbook",
       "items": [
         "പേര് ചോദിച്ച്, ഓർത്തുവെക്കൂ",
@@ -51,8 +88,10 @@
       "type": "cta",
       "title": "Gatekeeper\n*opener* വേണോ?",
       "sub": "Call-ലും WhatsApp-ലും use ചെയ്യാവുന്ന lines.",
-      "pill": "DM \"playbook\"",
-      "icon": "send"
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
     }
   ],
   "caption": "\"Sir busy ആണ്, പിന്നെ വിളിക്കൂ.\"\n\nGatekeeper നിങ്ങൾ വിചാരിക്കുന്നതിലും കൂടുതൽ decide ചെയ്യുന്നുണ്ട്. പേര് ചോദിക്കൂ, specific കാരണം പറയൂ, best time ചോദിക്കൂ.\n\nGatekeeper opener വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",

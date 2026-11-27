@@ -6,3 +6,5 @@ Negotiation ഒരു trade ആണ്, surrender അല്ല. Discount കൊ�
 Give–get scripts വേണോ? "playbook" എന്ന് DM ചെയ്യൂ.
 
 #salestips #negotiation #pricing #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: Surface, Alexander Mass, Signature Pro / Unsplash

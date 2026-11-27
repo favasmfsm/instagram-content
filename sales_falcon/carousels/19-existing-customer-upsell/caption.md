@@ -6,3 +6,5 @@ Hunting മാത്രം നിർത്തൂ, farming തുടങ്ങൂ.
 Customer check-in script വേണോ? "playbook" എന്ന് DM ചെയ്യൂ.
 
 #salestips #upsell #customerretention #accountmanagement #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: Mayuri Kasurde, Mitili Mitili, Cemrecan Yurtman / Unsplash

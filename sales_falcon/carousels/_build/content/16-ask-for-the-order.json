@@ -1,20 +1,39 @@
 {
   "slug": "16-ask-for-the-order",
-  "ds": true,
+  "photos": {
+    "cover": {
+      "file": "3IJbPn9sL_w.jpg",
+      "credit": "Amari Shutters",
+      "url": "https://unsplash.com/photos/two-men-in-a-meeting-at-a-conference-table-3IJbPn9sL_w"
+    },
+    "p1": {
+      "file": "t86DpPAxtXw.jpg",
+      "credit": "Johan Mouchet",
+      "url": "https://unsplash.com/photos/four-people-gathered-around-a-long-wooden-table-t86DpPAxtXw"
+    },
+    "p2": {
+      "file": "VOLl-MR6xiQ.jpg",
+      "credit": "GB The Green Brand",
+      "url": "https://unsplash.com/photos/people-in-office-meeting-at-table-VOLl-MR6xiQ"
+    }
+  },
   "slides": [
     {
-      "type": "hook",
-      "kicker": "Closing",
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Closing",
       "title": "Meeting നന്നായി പോയി.\nOrder *ചോദിച്ചില്ല.*",
       "sub": "ചോദിച്ചില്ലെങ്കിൽ ഉത്തരം എപ്പോഴും no ആണ്."
     },
     {
-      "type": "hook2",
+      "type": "stakes",
       "title": "എന്തിനാണ് *മടി?*",
-      "body": "\"No\" കേൾക്കാനുള്ള പേടി. Pushy ആകുമോ എന്ന ചിന്ത. പക്ഷേ customer-ഉം നിങ്ങൾ ചോദിക്കാൻ കാത്തിരിക്കുകയാണ്."
+      "line": "\"No\" കേൾക്കാനുള്ള പേടി. Pushy ആകുമോ എന്ന ചിന്ത. പക്ഷേ customer-ഉം നിങ്ങൾ ചോദിക്കാൻ കാത്തിരിക്കുകയാണ്.",
+      "size": "md"
     },
     {
       "type": "steps",
+      "eyebrow": "Framework",
       "title": "5 low-pressure *questions*",
       "items": [
         {
@@ -32,42 +51,48 @@
         {
           "h": "\"Next step ആയി എന്ത് ചെയ്യാം?\""
         }
-      ]
+      ],
+      "photo": "p1"
     },
     {
-      "type": "tip",
-      "n": "02",
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
       "title": "Buying *signals* കാണൂ",
       "body": "Delivery date ചോദിക്കുന്നു, payment terms ചോദിക്കുന്നു, മറ്റൊരാളെ call-ൽ കൂട്ടുന്നു. അപ്പോൾ ചോദിക്കണം."
     },
     {
-      "type": "call",
+      "type": "chat",
+      "eyebrow": "Closing call · Illustrative example",
       "title": "\"Let me think\" *കേട്ടാൽ*",
-      "bar": "Closing call · Illustrative example",
-      "rows": [
+      "messages": [
         {
-          "who": "Customer",
-          "say": "ഞാൻ ഒന്ന് ആലോചിക്കട്ടെ."
+          "who": "them",
+          "label": "Customer",
+          "text": "ഞാൻ ഒന്ന് ആലോചിക്കട്ടെ."
         },
         {
-          "who": "You",
-          "rep": true,
-          "say": "തീർച്ചയായും. Price ആണോ timing ആണോ ആലോചിക്കാനുള്ളത്?"
+          "who": "you",
+          "label": "You",
+          "text": "തീർച്ചയായും. Price ആണോ timing ആണോ ആലോചിക്കാനുള്ളത്?"
         },
         {
-          "who": "Customer",
-          "say": "Timing ആണ്. March-ൽ budget വരും."
+          "who": "them",
+          "label": "Customer",
+          "text": "Timing ആണ്. March-ൽ budget വരും."
         },
         {
-          "who": "You",
-          "rep": true,
-          "say": "എങ്കിൽ March 3-ന് start date lock ചെയ്യട്ടേ?"
+          "who": "you",
+          "label": "You",
+          "text": "എങ്കിൽ March 3-ന് start date lock ചെയ്യട്ടേ?"
         }
       ],
-      "caption": "\"ആലോചിക്കട്ടെ\" ഒരു end അല്ല, ഒരു question ആണ്."
+      "why": "\"ആലോചിക്കട്ടെ\" ഒരു end അല്ല, ഒരു question ആണ്."
     },
     {
-      "type": "cheatsheet",
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
       "title": "Order ചോദിക്കാൻ",
       "items": [
         "Meeting അവസാനിക്കും മുൻപ് ചോദിക്കൂ",
@@ -81,8 +106,12 @@
       "type": "cta",
       "title": "അടുത്ത meeting-ൽ\n*use* ചെയ്യൂ",
       "sub": "Save ചെയ്ത് വെക്കൂ, meeting-ന് മുൻപ് ഒന്ന് നോക്കൂ.",
-      "pill": "Save this",
-      "icon": "bookmark"
+      "eyebrow": "Save this",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
     }
   ],
   "caption": "Meeting നന്നായി പോയി. പക്ഷേ order ചോദിച്ചില്ല.\n\nചോദിച്ചില്ലെങ്കിൽ ഉത്തരം എപ്പോഴും no ആണ്. Yes/No അല്ല, choice കൊടുക്കുന്ന 5 questions ഇതാ.\n(Illustrative example.)\n\nSave ചെയ്ത് അടുത്ത meeting-ൽ use ചെയ്യൂ.",

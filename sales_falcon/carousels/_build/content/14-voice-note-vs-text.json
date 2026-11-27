@@ -1,23 +1,42 @@
 {
   "slug": "14-voice-note-vs-text",
-  "ds": true,
+  "photos": {
+    "cover": {
+      "file": "xa8l7Xdsz3k.jpg",
+      "credit": "officialvikramsen Vikram Sen",
+      "url": "https://unsplash.com/photos/man-with-headphones-talking-on-a-yellow-phone-xa8l7Xdsz3k"
+    },
+    "p1": {
+      "file": "GW89dztZ5eY.jpg",
+      "credit": "Troy T",
+      "url": "https://unsplash.com/photos/man-biting-black-electronic-device-GW89dztZ5eY"
+    },
+    "p2": {
+      "file": "HwPiswam8tI.jpg",
+      "credit": "Ali Pli",
+      "url": "https://unsplash.com/photos/a-man-with-a-beard-using-a-cell-phone-HwPiswam8tI"
+    }
+  },
   "slides": [
     {
-      "type": "hook",
-      "kicker": "WhatsApp selling",
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "WhatsApp selling",
       "title": "Voice note അയക്കണോ,\n*text* അയക്കണോ?",
       "sub": "രണ്ടിനും ഒരു സമയമുണ്ട്."
     },
     {
-      "type": "hook2",
+      "type": "stakes",
       "title": "Channel-ഉം *message* ആണ്",
-      "body": "Price ഒരു voice note-ൽ പറഞ്ഞാൽ customer-ന് പിന്നെ തിരയാൻ പറ്റില്ല. Sorry ഒരു text-ൽ പറഞ്ഞാൽ തണുത്തുപോകും."
+      "line": "Price ഒരു voice note-ൽ പറഞ്ഞാൽ customer-ന് പിന്നെ തിരയാൻ പറ്റില്ല. Sorry ഒരു text-ൽ പറഞ്ഞാൽ തണുത്തുപോകും.",
+      "size": "md"
     },
     {
-      "type": "split",
+      "type": "ba",
+      "eyebrow": "Compare",
       "title": "ഏത് എപ്പോൾ",
-      "beforeLabel": "Text",
-      "afterLabel": "Voice note",
+      "beforeLabel": "TEXT",
+      "afterLabel": "VOICE NOTE",
       "before": [
         "Price, quotation, details",
         "ആദ്യത്തെ contact",
@@ -28,18 +47,18 @@
         "ഒരു കാര്യം explain ചെയ്യാൻ",
         "Deal തിരിച്ചുപിടിക്കാൻ"
       ],
-      "neutral": true,
-      "beforeIcon": "email",
-      "afterIcon": "phone"
+      "neutral": true
     },
     {
-      "type": "tip",
-      "n": "01",
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
       "title": "30 seconds *rule*",
       "body": "Voice note 30 seconds-ൽ കൂടരുത്. കൂടുതൽ പറയാനുണ്ടെങ്കിൽ call ചെയ്യൂ."
     },
     {
       "type": "steps",
+      "eyebrow": "Framework",
       "title": "3 voice note *mistakes*",
       "items": [
         {
@@ -54,35 +73,35 @@
           "h": "Text summary ഇല്ല",
           "p": "Voice note-ന് ശേഷം ഒരു line text: date, price, next step."
         }
-      ]
+      ],
+      "photo": "p2"
     },
     {
       "type": "chat",
+      "eyebrow": "Customer · Illustrative example",
       "title": "ശരിയായ *combo*",
-      "initials": "PM",
-      "name": "Priya Menon",
-      "sub": "Customer · Illustrative example",
-      "kindLabel": "Chat",
       "messages": [
         {
-          "out": true,
-          "text": "[Voice note · 0:24] Delay-ക്ക് sorry പറഞ്ഞ്, പുതിയ plan explain ചെയ്യുന്നു.",
-          "t": "4:02"
+          "who": "you",
+          "label": "You",
+          "text": "[Voice note · 0:24] Delay-ക്ക് sorry പറഞ്ഞ്, പുതിയ plan explain ചെയ്യുന്നു."
         },
         {
-          "out": true,
-          "text": "Summary: delivery 12th, extra charge ഇല്ല. OK ആണോ?",
-          "t": "4:02"
+          "who": "you",
+          "label": "You",
+          "text": "Summary: delivery 12th, extra charge ഇല്ല. OK ആണോ?"
         },
         {
-          "out": false,
-          "text": "OK, thanks!",
-          "t": "4:10"
+          "who": "them",
+          "label": "Priya Menon",
+          "text": "OK, thanks!"
         }
       ]
     },
     {
-      "type": "cheatsheet",
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
       "title": "WhatsApp rule",
       "items": [
         "Numbers, details: text",
@@ -96,8 +115,12 @@
       "type": "cta",
       "title": "നിങ്ങൾ *ഏതാണ്*\nprefer ചെയ്യുന്നത്?",
       "sub": "Voice ആണോ text ആണോ? Comment ചെയ്യൂ.",
-      "pill": "Comment VOICE or TEXT",
-      "icon": "comment"
+      "eyebrow": "Your turn",
+      "keyLabel": "Comment ചെയ്യൂ",
+      "keyword": "VOICE / TEXT"
+    },
+    {
+      "type": "follow"
     }
   ],
   "caption": "Voice note അയക്കണോ, text അയക്കണോ?\n\nNumbers-ഉം details-ഉം text-ൽ. Relationship-ഉം explaining-ഉം voice-ൽ. 30 seconds-ൽ താഴെ, എപ്പോഴും ഒരു text summary.\n(Illustrative example.)\n\nനിങ്ങൾ ഏതാണ് prefer ചെയ്യുന്നത്? \"voice\" or \"text\" എന്ന് comment ചെയ്യൂ.",

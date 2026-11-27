@@ -5,3 +5,5 @@ December-ൽ deals close ആകില്ല? ശരിക്കും?
 Year-end revival message വേണോ? "playbook" എന്ന് DM ചെയ്യൂ.
 
 #salestips #yearend #pipeline #salesplanning #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: Alex Jones, Yusuf Shamsudeen, Estée Janssens / Unsplash

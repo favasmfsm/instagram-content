@@ -5,3 +5,5 @@ Gatekeeper നിങ്ങൾ വിചാരിക്കുന്നതില�
 Gatekeeper opener വേണോ? "playbook" എന്ന് DM ചെയ്യൂ.
 
 #salestips #coldcalling #prospecting #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: Gaurav Dhwaj Khadka, Javier Sierra, Brooke Balentine / Unsplash

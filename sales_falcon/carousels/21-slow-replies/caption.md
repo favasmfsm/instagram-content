@@ -6,3 +6,5 @@ Inbound customer ഒരേ സമയം പലരെയും contact ചെയ�
 Save ചെയ്ത് ഈ ആഴ്ച നിങ്ങളുടെ form test ചെയ്യൂ.
 
 #salestips #inboundsales #speedtolead #leadmanagement #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: Wasis Riyan, Shuvro Mojumder, Priscilla Du Preez 🇨🇦 / Unsplash

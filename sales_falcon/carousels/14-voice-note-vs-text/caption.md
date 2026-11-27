@@ -6,3 +6,5 @@ Numbers-ഉം details-ഉം text-ൽ. Relationship-ഉം explaining-ഉം vo
 നിങ്ങൾ ഏതാണ് prefer ചെയ്യുന്നത്? "voice" or "text" എന്ന് comment ചെയ്യൂ.
 
 #salestips #whatsappbusiness #communication #customerexperience #malayalam #salesmalayalam #keralabusiness #thesalesfalcon
+
+Photos: officialvikramsen Vikram Sen, Troy T, Ali Pli / Unsplash

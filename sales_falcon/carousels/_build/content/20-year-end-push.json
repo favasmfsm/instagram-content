@@ -1,39 +1,61 @@
 {
   "slug": "20-year-end-push",
-  "ds": true,
+  "photos": {
+    "cover": {
+      "file": "iUBsYaUIbXs.jpg",
+      "credit": "Alex Jones",
+      "url": "https://unsplash.com/photos/black-chair-in-front-of-turned-on-laptop-iUBsYaUIbXs"
+    },
+    "p1": {
+      "file": "zRuwFGB8KzA.jpg",
+      "credit": "Yusuf Shamsudeen",
+      "url": "https://unsplash.com/photos/black-laptop-computer-on-table-zRuwFGB8KzA"
+    },
+    "p2": {
+      "file": "NO0W3c0speE.jpg",
+      "credit": "Estée Janssens",
+      "url": "https://unsplash.com/photos/person-holding-orange-pen-on-to-of-journal-beside-stabilo-boss-highlighter-NO0W3c0speE"
+    }
+  },
   "slides": [
     {
-      "type": "hook",
-      "kicker": "Year-end",
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Year-end",
       "title": "December-ൽ deals\nclose ആകില്ല? *ശരിക്കും?*",
-      "small": true,
-      "sub": "ഈ 4 ആഴ്ച എങ്ങനെ use ചെയ്യാം."
+      "sub": "ഈ 4 ആഴ്ച എങ്ങനെ use ചെയ്യാം.",
+      "size": "sm"
     },
     {
-      "type": "hook2",
+      "type": "stakes",
       "title": "December *work* ചെയ്യും",
-      "body": "ചില companies-ന് ബാക്കിയുള്ള budget തീർക്കണം. മറ്റുള്ളവർ new year plans ഉണ്ടാക്കുകയാണ്. രണ്ടും opportunity ആണ്."
+      "line": "ചില companies-ന് ബാക്കിയുള്ള budget തീർക്കണം. മറ്റുള്ളവർ new year plans ഉണ്ടാക്കുകയാണ്. രണ്ടും opportunity ആണ്.",
+      "size": "md"
     },
     {
-      "type": "tip",
-      "n": "01",
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
       "title": "Stalled deals *revive* ചെയ്യൂ",
       "body": "Oct-Nov-ൽ നിന്നുപോയ quotes-ലേക്ക് ഒരു message: \"Year-end-ന് മുൻപ് close ചെയ്യണോ?\""
     },
     {
-      "type": "tip",
-      "n": "02",
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
       "title": "January meetings *ഇപ്പോൾ*",
       "body": "January-ലെ calendar ഇപ്പോൾ ഒഴിഞ്ഞതാണ്. ഇപ്പോൾ book ചെയ്താൽ January 1-ന് pipeline റെഡി."
     },
     {
       "type": "tip",
       "n": "03",
+      "eyebrow": "Tip 03",
       "title": "Year-end *referrals*",
       "body": "\"ഈ വർഷം ഒപ്പം നിന്നതിന് നന്ദി\" message-നൊപ്പം ഒരു referral ചോദ്യം."
     },
     {
       "type": "steps",
+      "eyebrow": "Framework",
       "title": "December *calendar*",
       "items": [
         {
@@ -55,7 +77,9 @@
       ]
     },
     {
-      "type": "cheatsheet",
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
       "title": "Year-end push",
       "items": [
         "Stalled deals revive ചെയ്യൂ",
@@ -69,8 +93,10 @@
       "type": "cta",
       "title": "Year-end revival\n*message* വേണോ?",
       "sub": "Stalled deals-ന് അയക്കാവുന്ന WhatsApp message.",
-      "pill": "DM \"playbook\"",
-      "icon": "send"
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
     }
   ],
   "caption": "December-ൽ deals close ആകില്ല? ശരിക്കും?\n\nബാക്കിയുള്ള budgets, new year plans. Stalled deals revive ചെയ്യൂ, January meetings ഇപ്പോൾ book ചെയ്യൂ, thank-you-ക്കൊപ്പം referral ചോദിക്കൂ.\n\nYear-end revival message വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
