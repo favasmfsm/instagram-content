@@ -1,0 +1,96 @@
+{
+  "slug": "29-linkedin-first-message",
+  "photos": {
+    "cover": {
+      "file": "7ooBcYLI6Do.jpg",
+      "credit": "Nataliia Hordiiuk",
+      "url": "https://unsplash.com/photos/a-woman-looking-at-her-phone-7ooBcYLI6Do"
+    },
+    "p1": {
+      "file": "DgoyKNgPiFQ.jpg",
+      "credit": "charlesdeluvio",
+      "url": "https://unsplash.com/photos/person-using-macbok-DgoyKNgPiFQ"
+    },
+    "p2": {
+      "file": "bRKA2kGOHKQ.jpg",
+      "credit": "Georgia de Lotz",
+      "url": "https://unsplash.com/photos/a-hand-holding-a-cellphone-bRKA2kGOHKQ"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "LinkedIn outreach",
+      "title": "Connect ചെയ്ത ഉടനെ\n*pitch* ചെയ്യരുത്.",
+      "sub": "ആദ്യ message-ന്റെ ജോലി രണ്ടാമത്തെ message നേടുകയാണ്.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "എല്ലാവരുടെയും inbox-ൽ *ഒരേ* pitch",
+      "line": "\"Hi, we are a leading company...\" ഇത് ദിവസവും 5 എണ്ണം വരുന്നു. ആരും വായിക്കില്ല.",
+      "size": "md"
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Compare",
+      "title": "Pitch vs *relevant*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Hi, ഞങ്ങൾ leading CRM provider ആണ്. 15 മിനിറ്റ് call ചെയ്യാമോ?\""
+      ],
+      "after": [
+        "\"Hi Deepa, Kochi-യിൽ പുതിയ branch തുറന്നു എന്ന് കണ്ടു. Congrats! New team setup എങ്ങനെ പോകുന്നു?\""
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "എഴുതാൻ *ഒരു* reason",
+      "body": "അവരുടെ ഒരു post, ഒരു role change, ഒരു common customer. Reason ഇല്ലെങ്കിൽ message അയക്കേണ്ട."
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "ആദ്യ message-ൽ *ഇവ* വേണ്ട",
+      "body": "Attachment, brochure, calendar link, \"quick call\". ഇതെല്ലാം രണ്ടാമത്തെയോ മൂന്നാമത്തെയോ message-ൽ."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "ഒരാഴ്ച കഴിഞ്ഞ് *follow-up*",
+      "body": "Reply ഇല്ലെങ്കിൽ ഒരു useful കാര്യം share ചെയ്യൂ: ഒരു article, ഒരു idea. അപ്പോഴും pitch വേണ്ട."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "LinkedIn first message",
+      "items": [
+        "Connect ചെയ്ത ഉടനെ pitch വേണ്ട",
+        "എഴുതാൻ ഒരു real reason",
+        "Attachment, link ഒന്നും വേണ്ട",
+        "ഒരു question-ൽ നിർത്തൂ",
+        "ഒരാഴ്ച കഴിഞ്ഞ് useful follow-up"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Free templates",
+      "title": "3 first-message\n*templates* വേണോ?",
+      "sub": "Post, role change, common customer: ഓരോന്നിനും ഒന്ന്.",
+      "keyLabel": "COMMENT ചെയ്യൂ",
+      "keyword": "LinkedIn"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Connect ചെയ്ത ഉടനെ pitch ചെയ്യരുത്.\n\nആദ്യ message-ന്റെ ജോലി sale അല്ല, രണ്ടാമത്തെ message നേടുകയാണ്. എഴുതാൻ ഒരു real reason, attachment ഇല്ല, ഒരു question-ൽ നിർത്തൂ.\n(Illustrative example.)\n\n3 first-message templates-ന് \"LinkedIn\" എന്ന് comment ചെയ്യൂ.",
+  "hashtags": "#salestips #linkedinsales #socialselling #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

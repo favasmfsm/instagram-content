@@ -1,0 +1,105 @@
+{
+  "slug": "31-new-rep-first-30-days",
+  "photos": {
+    "cover": {
+      "file": "WC7KIHo13Fc.jpg",
+      "credit": "Juan Encalada",
+      "url": "https://unsplash.com/photos/man-in-denim-shirt-at-desk-WC7KIHo13Fc"
+    },
+    "p1": {
+      "file": "6BWFAPPWn-8.jpg",
+      "credit": "Emmanuel Ikwuegbu",
+      "url": "https://unsplash.com/photos/a-man-wearing-headphones-standing-in-front-of-a-microphone-6BWFAPPWn-8"
+    },
+    "p2": {
+      "file": "l_ExpFwwOEg.jpg",
+      "credit": "Toa Heftiba",
+      "url": "https://unsplash.com/photos/four-friends-laughing-and-high-fiving-over-coffee-l_ExpFwwOEg"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Onboarding",
+      "title": "പുതിയ salesperson join ചെയ്തു.\n*ആദ്യ 30 ദിവസം?*",
+      "sub": "\"Phone എടുത്ത് വിളിച്ചോളൂ\" ഒരു plan അല്ല.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "മിക്ക പുതിയ reps-ഉം *fail* ആകുന്നില്ല",
+      "line": "അവരെ set up ചെയ്യുന്നില്ല. Target ആദ്യ ദിവസം, training ഇല്ല, 3 മാസം കഴിഞ്ഞ് resign.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "30 ദിവസം, *4 ആഴ്ച*",
+      "items": [
+        {
+          "h": "Week 1",
+          "p": "Product, customers, competitors. Target ഇല്ല."
+        },
+        {
+          "h": "Week 2",
+          "p": "Ride-alongs, recorded calls കേൾക്കൽ."
+        },
+        {
+          "h": "Week 3",
+          "p": "Script, role plays, objections."
+        },
+        {
+          "h": "Week 4",
+          "p": "Real calls, അന്നുതന്നെ feedback."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Best rep-ന്റെ കൂടെ *ride-along*",
+      "body": "പുതിയ rep 5 calls-ഓ visits-ഓ കണ്ടിരിക്കട്ടെ. ഓരോന്നിനും ശേഷം: \"എന്താണ് notice ചെയ്തത്?\""
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "Feedback *അന്നുതന്നെ*",
+      "body": "Week 4-ൽ ഓരോ ദിവസവും ഒരു call ഒരുമിച്ച് കേൾക്കൂ. ഒരു നല്ലത്, ഒരു fix. അതിൽ കൂടുതൽ വേണ്ട."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "ഒരു *early* win",
+      "body": "ആദ്യ മാസം ഒരു warm lead കൊടുക്കൂ, close ചെയ്യാൻ help ചെയ്യൂ. ആദ്യ win confidence ഉണ്ടാക്കും."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "New rep, first 30 days",
+      "items": [
+        "Week 1: learn, target ഇല്ല",
+        "Week 2: ride-alongs",
+        "Week 3: script, role plays",
+        "Week 4: real calls, daily feedback",
+        "ആദ്യ മാസം ഒരു early win"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "30-day onboarding\n*plan* വേണോ?",
+      "sub": "Day by day checklist, നിങ്ങളുടെ team-ന് copy ചെയ്യാം.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "പുതിയ salesperson join ചെയ്തു. ആദ്യ 30 ദിവസം എന്ത് ചെയ്യും?\n\nമിക്ക പുതിയ reps-ഉം fail ആകുന്നില്ല, അവരെ set up ചെയ്യുന്നില്ല. Week 1 learn, week 2 ride-alongs, week 3 role plays, week 4 real calls with feedback. ഒരു early win കൊടുക്കൂ.\n\n30-day onboarding plan വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #salesonboarding #salesmanagement #salestraining #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

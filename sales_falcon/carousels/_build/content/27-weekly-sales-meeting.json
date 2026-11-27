@@ -1,0 +1,104 @@
+{
+  "slug": "27-weekly-sales-meeting",
+  "photos": {
+    "cover": {
+      "file": "T74mVg__F_k.jpg",
+      "credit": "Sable Flow",
+      "url": "https://unsplash.com/photos/a-group-of-people-sitting-around-a-white-table-T74mVg__F_k"
+    },
+    "p1": {
+      "file": "SwHvzwEzCfA.jpg",
+      "credit": "Windows",
+      "url": "https://unsplash.com/photos/person-holding-ipad-near-white-ceramic-mug-and-laptop-SwHvzwEzCfA"
+    },
+    "p2": {
+      "file": "J0e_7viXFWA.jpg",
+      "credit": "Sandra Seitamaa",
+      "url": "https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-holding-white-printer-paper-J0e_7viXFWA"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Team management",
+      "title": "Weekly sales meeting\nഒരു *status report* ആയോ?",
+      "sub": "ഒരു മണിക്കൂർ numbers വായിച്ചാൽ ആരും പഠിക്കില്ല.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "8 പേർ × 1 മണിക്കൂർ = *8 മണിക്കൂർ*",
+      "line": "ഓരോരുത്തരും അവരുടെ number വായിക്കുന്നു, ബാക്കി എല്ലാവരും phone നോക്കുന്നു.",
+      "size": "md"
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Numbers meeting-ന് *മുൻപ്*",
+      "body": "Pipeline-ഉം activity-ഉം ഒരു sheet ആയി തലേദിവസം അയക്കൂ. Meeting-ൽ വായിക്കേണ്ട."
+    },
+    {
+      "type": "steps",
+      "photo": "p2",
+      "eyebrow": "Framework",
+      "title": "30 മിനിറ്റ് *agenda*",
+      "items": [
+        {
+          "h": "ഒരു win (5 min)",
+          "p": "എന്താണ് work ആയത്?"
+        },
+        {
+          "h": "ഒരു stuck deal (15 min)",
+          "p": "Team ഒരുമിച്ച് solve ചെയ്യുന്നു."
+        },
+        {
+          "h": "ഒരു skill (10 min)",
+          "p": "ഒരു objection, ഒരു role play."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "Reps തന്നെ *solve* ചെയ്യട്ടെ",
+      "body": "Stuck deal-ന് നിങ്ങൾ answer പറയേണ്ട. ആദ്യം team-നോട് ചോദിക്കൂ.",
+      "script": "\"നിങ്ങളായിരുന്നെങ്കിൽ അടുത്തതായി എന്ത് ചെയ്യും?\""
+    },
+    {
+      "type": "tip",
+      "n": "03",
+      "eyebrow": "Tip 03",
+      "title": "ഒരാൾക്ക് *ഒരു* commitment",
+      "body": "Meeting അവസാനം ഓരോരുത്തരും ഒരു കാര്യം പറയണം: ഈ ആഴ്ച എന്ത് ചെയ്യും. അടുത്ത meeting അവിടെ തുടങ്ങൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Weekly sales meeting",
+      "items": [
+        "Numbers തലേദിവസം അയക്കൂ",
+        "ഒരു win",
+        "ഒരു stuck deal, team solve",
+        "ഒരു skill, ഒരു role play",
+        "ഓരോരുത്തർക്കും ഒരു commitment"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Share this",
+      "title": "നിങ്ങളുടെ team lead-ന്\n*share* ചെയ്യൂ",
+      "sub": "അടുത്ത തിങ്കളാഴ്ച ഈ agenda try ചെയ്യൂ.",
+      "keyLabel": "",
+      "keyword": "SHARE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Weekly sales meeting ഒരു status report ആയോ?\n\nNumbers തലേദിവസം അയക്കൂ. Meeting-ൽ 30 മിനിറ്റ്: ഒരു win, ഒരു stuck deal, ഒരു skill. ഓരോരുത്തരും ഒരു commitment-ഓടെ ഇറങ്ങണം.\n\nനിങ്ങളുടെ team lead-ന് share ചെയ്യൂ.",
+  "hashtags": "#salestips #salesmanagement #salesleadership #teammeeting #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

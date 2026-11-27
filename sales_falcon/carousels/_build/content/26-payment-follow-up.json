@@ -1,0 +1,105 @@
+{
+  "slug": "26-payment-follow-up",
+  "photos": {
+    "cover": {
+      "file": "xY83U6AHXP4.jpg",
+      "credit": "Minh Đức",
+      "url": "https://unsplash.com/photos/desk-with-calculator-pens-and-study-papers-xY83U6AHXP4"
+    },
+    "p1": {
+      "file": "QUQKrjxZ7hg.jpg",
+      "credit": "Peter Muniz",
+      "url": "https://unsplash.com/photos/woman-signing-document-at-table-QUQKrjxZ7hg"
+    },
+    "p2": {
+      "file": "iJfM5uaZ1N4.jpg",
+      "credit": "Emil Widlund",
+      "url": "https://unsplash.com/photos/womens-white-and-black-polka-dot-button-up-collared-shirt-iJfM5uaZ1N4"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Collections",
+      "title": "Deal close ആയി.\nPayment *വന്നില്ല.*",
+      "sub": "Customer-നെ നഷ്ടപ്പെടുത്താതെ എങ്ങനെ ചോദിക്കാം.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Payment വരും വരെ sale *complete* അല്ല",
+      "line": "Overdue കൂടുമ്പോൾ cash flow മാത്രമല്ല, relationship-ഉം വഷളാകും. ചോദിക്കാൻ മടിക്കേണ്ട.",
+      "size": "md"
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Close-ൽ തന്നെ *date* എഴുതൂ",
+      "body": "Order confirm ചെയ്യുമ്പോൾ payment date, amount, ആര് approve ചെയ്യും, എല്ലാം WhatsApp-ലോ email-ലോ എഴുതി വെക്കൂ."
+    },
+    {
+      "type": "chat",
+      "eyebrow": "WhatsApp · Illustrative example",
+      "title": "2 ദിവസം *മുൻപ്* ഒരു reminder",
+      "messages": [
+        {
+          "who": "you",
+          "label": "You",
+          "text": "Hi Anitha, invoice #2041 (₹1.8L) വ്യാഴാഴ്ച due ആണ്. എന്തെങ്കിലും വേണമെങ്കിൽ പറയൂ."
+        },
+        {
+          "who": "them",
+          "label": "Anitha R.",
+          "text": "Thanks, accounts-ന് forward ചെയ്തു."
+        }
+      ],
+      "why": "Due date-ന് മുൻപ് ചോദിച്ചാൽ അത് reminder. ശേഷം ചോദിച്ചാൽ chasing."
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script",
+      "title": "Due date-ൽ *specific* ആയി",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Sir, payment എപ്പോൾ ആകും?\""
+      ],
+      "after": [
+        "\"₹1.8L ഇന്ന് due ആണ്. ഇന്ന് process ആകുമോ, അതോ ഏത് date-ൽ ഇടാം?\""
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "7 ദിവസം കഴിഞ്ഞാൽ *call*",
+      "body": "Message അല്ല, call. എന്താണ് hold up എന്ന് ചോദിക്കൂ: approval, cash, അതോ ഒരു complaint?"
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Payment follow-up",
+      "items": [
+        "Close-ൽ date എഴുതി വെക്കൂ",
+        "2 ദിവസം മുൻപ് reminder",
+        "Due date-ൽ specific ask",
+        "7 ദിവസം കഴിഞ്ഞാൽ call",
+        "Polite, പക്ഷേ firm"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Reminder\n*messages* വേണോ?",
+      "sub": "Before, on, after due date: 3 ready messages.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Deal close ആയി. Payment ഇതുവരെ വന്നില്ല.\n\nClose-ൽ തന്നെ payment date എഴുതി വെക്കൂ. 2 ദിവസം മുൻപ് reminder, due date-ൽ specific ask, 7 ദിവസം കഴിഞ്ഞാൽ call. Payment വരും വരെ sale complete അല്ല.\n(Illustrative example.)\n\nReminder messages വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #paymentfollowup #collections #smallbusiness #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

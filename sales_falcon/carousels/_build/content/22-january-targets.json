@@ -1,0 +1,104 @@
+{
+  "slug": "22-january-targets",
+  "photos": {
+    "cover": {
+      "file": "FM-axIRPbzw.jpg",
+      "credit": "Mina Rad",
+      "url": "https://unsplash.com/photos/a-man-standing-in-front-of-a-white-board-FM-axIRPbzw"
+    },
+    "p1": {
+      "file": "LRX9SryRrKU.jpg",
+      "credit": "Walls.io",
+      "url": "https://unsplash.com/photos/a-white-board-with-sticky-notes-on-it-LRX9SryRrKU"
+    },
+    "p2": {
+      "file": "-jz_6IlCGYw.jpg",
+      "credit": "Walls.io",
+      "url": "https://unsplash.com/photos/a-group-of-people-sitting-around-a-wooden-table--jz_6IlCGYw"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Sales planning",
+      "title": "January target\nഒരു *number* മാത്രമാണോ?",
+      "sub": "Team-ന് ഈ ആഴ്ച എന്ത് ചെയ്യണം എന്ന് അറിയാമോ?",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Annual number ആരെയും *move* ചെയ്യില്ല",
+      "line": "\"ഈ വർഷം ₹2 crore\" എന്ന് കേട്ടാൽ rep-ന് നാളെ രാവിലെ എന്ത് ചെയ്യണം എന്ന് മനസ്സിലാകില്ല.",
+      "size": "md"
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Month-ഉം week-ഉം ആയി *break* ചെയ്യൂ",
+      "body": "Example: ₹2 crore ÷ 12 = ₹16.7L ഒരു മാസം. Season നോക്കി ചില മാസം കൂട്ടിയും കുറച്ചും വെക്കൂ."
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Framework",
+      "title": "Revenue-ൽ നിന്ന് *activity* വരെ",
+      "items": [
+        {
+          "h": "₹16.7L ഒരു മാസം",
+          "p": "Average deal ₹1.4L എന്ന് കരുതാം."
+        },
+        {
+          "h": "12 deals close",
+          "p": "Win rate 25% ആണെങ്കിൽ."
+        },
+        {
+          "h": "48 demos / meetings",
+          "p": "ഒരാഴ്ച 12."
+        },
+        {
+          "h": "ആഴ്ചയിൽ 120 calls",
+          "p": "10 calls-ൽ ഒരു meeting."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "ഒരു *shared* team number",
+      "body": "എല്ലാവർക്കും കാണാവുന്ന ഒരു board: ഈ മാസം target, ഇതുവരെ close ആയത്, ബാക്കി എത്ര."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "15 മിനിറ്റ് weekly *check*",
+      "body": "തിങ്കളാഴ്ച രാവിലെ: കഴിഞ്ഞ ആഴ്ചത്തെ activity vs plan. പിന്നിലാണെങ്കിൽ ഈ ആഴ്ച എന്ത് മാറ്റും?"
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "January target plan",
+      "items": [
+        "Annual ÷ month, season നോക്കി",
+        "Revenue → deals → meetings → calls",
+        "Rep-ന് ആഴ്ചയിലെ activity number",
+        "ഒരു shared team board",
+        "തിങ്കളാഴ്ച 15 മിനിറ്റ് check"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Target breakdown\n*sheet* വേണോ?",
+      "sub": "Revenue-ൽ നിന്ന് weekly calls വരെ കണക്കാക്കുന്ന simple sheet.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "January target ഒരു number മാത്രമാണോ?\n\nAnnual target-നെ മാസം, ആഴ്ച, activity ആയി break ചെയ്യൂ: revenue → deals → meetings → calls. ഈ ആഴ്ച എന്ത് ചെയ്യണം എന്ന് ഓരോ rep-നും അറിയണം.\n(Example numbers.)\n\nTarget breakdown sheet വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #salestargets #salesplanning #salesmanagement #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "23-demo-that-sells",
+  "photos": {
+    "cover": {
+      "file": "Qx7A7SChpnI.jpg",
+      "credit": "Cherrydeck",
+      "url": "https://unsplash.com/photos/people-collaborating-on-office-laptop-Qx7A7SChpnI"
+    },
+    "p1": {
+      "file": "HaWpgnJsOz8.jpg",
+      "credit": "Rodrigo Rodrigues | WOLF Λ R T",
+      "url": "https://unsplash.com/photos/man-uses-smartphone-while-colleague-watches-in-an-office-HaWpgnJsOz8"
+    },
+    "p2": {
+      "file": "XM_EGKYShk4.jpg",
+      "credit": "Windows",
+      "url": "https://unsplash.com/photos/woman-in-orange-long-sleeve-shirt-using-silver-microsoft-surface-laptop-computer-XM_EGKYShk4"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Product demo",
+      "title": "Demo കഴിഞ്ഞു.\nCustomer-ന് ഒന്നും *ഓർമ്മയില്ല.*",
+      "sub": "Feature tour നിർത്തി ഇത് ചെയ്യൂ.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "20 features കാണിച്ചാൽ *0* ഓർമ്മ",
+      "line": "Customer ഓർക്കുന്നത് അവരുടെ problem solve ചെയ്യുന്ന ഒന്നോ രണ്ടോ കാര്യം മാത്രം.",
+      "size": "md"
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Product അല്ല, അവരുടെ *problem* ആദ്യം",
+      "body": "Demo തുടങ്ങും മുൻപ്: \"കഴിഞ്ഞ call-ൽ പറഞ്ഞത് ഇതാണ്, ശരിയാണോ?\" എന്ന് confirm ചെയ്യൂ."
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "Maximum *3 features*",
+      "body": "ഓരോ feature-ഉം അവർ പറഞ്ഞ ഒരു കാര്യവുമായി connect ചെയ്യൂ.",
+      "script": "\"Follow-up miss ആകുന്നു എന്ന് പറഞ്ഞല്ലോ. ഇതാ അതിനുള്ളത്.\""
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "അവർ തന്നെ *click* ചെയ്യട്ടെ",
+      "body": "Screen share അവർക്ക് കൊടുക്കൂ, അല്ലെങ്കിൽ ഒരു sample try ചെയ്യിക്കൂ. തൊട്ടത് മറക്കില്ല."
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script",
+      "title": "Demo *അവസാനം*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"എന്തെങ്കിലും doubt ഉണ്ടെങ്കിൽ വിളിക്കൂ.\""
+      ],
+      "after": [
+        "\"ഇത് നിങ്ങളുടെ team-ന് എങ്ങനെ work ആകും? അടുത്ത step-ന് വ്യാഴാഴ്ച 11 മണി OK ആണോ?\""
+      ]
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Demo that sells",
+      "items": [
+        "Problem ആദ്യം confirm ചെയ്യൂ",
+        "3 features മാത്രം",
+        "ഓരോന്നും അവരുടെ വാക്കുമായി connect",
+        "അവർ തന്നെ try ചെയ്യട്ടെ",
+        "Call-ൽ തന്നെ next step book"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Save this",
+      "title": "അടുത്ത demo-ക്ക്\n*മുൻപ്* നോക്കൂ",
+      "sub": "Save ചെയ്ത് team-ന് share ചെയ്യൂ.",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Demo കഴിഞ്ഞു. Customer-ന് ഒന്നും ഓർമ്മയില്ല.\n\nDemo ഒരു feature tour അല്ല, conversation ആണ്. Problem ആദ്യം, 3 features മാത്രം, അവർ തന്നെ try ചെയ്യട്ടെ, call-ൽ തന്നെ next step book ചെയ്യൂ.\n\nSave ചെയ്ത് അടുത്ത demo-ക്ക് മുൻപ് നോക്കൂ.",
+  "hashtags": "#salestips #productdemo #b2bsales #salesskills #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

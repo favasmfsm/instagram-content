@@ -1,0 +1,101 @@
+{
+  "slug": "28-lost-deal-review",
+  "photos": {
+    "cover": {
+      "file": "aFJV58vjgx8.jpg",
+      "credit": "kevin turcios",
+      "url": "https://unsplash.com/photos/man-in-black-hoodie-using-macbook-aFJV58vjgx8"
+    },
+    "p1": {
+      "file": "I5sXsH0WqcE.jpg",
+      "credit": "serjan midili",
+      "url": "https://unsplash.com/photos/person-holding-white-printer-paper-I5sXsH0WqcE"
+    },
+    "p2": {
+      "file": "50comlI_39U.jpg",
+      "credit": "Jakub Żerdzicki",
+      "url": "https://unsplash.com/photos/someone-is-writing-in-a-notebook-with-checkboxes-50comlI_39U"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Sales coaching",
+      "title": "Deal പോയി.\n*എന്തുകൊണ്ട്* എന്ന് ചോദിച്ചോ?",
+      "sub": "\"Price ആയിരുന്നു\" എന്നത് ഒരു answer അല്ല.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "\"Price\" ഒരു *lazy* answer ആണ്",
+      "line": "Customer-ന് easy ആയി പറയാവുന്നത് price ആണ്. ശരിക്കുള്ള reason മിക്കപ്പോഴും വേറെയാണ്.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "photo": "p1",
+      "eyebrow": "Customer-നോട്",
+      "title": "Loss കഴിഞ്ഞ് *3 questions*",
+      "items": [
+        {
+          "h": "എന്താണ് decide ചെയ്യാൻ help ആയത്?",
+          "p": ""
+        },
+        {
+          "h": "ഞങ്ങൾ എന്ത് വേറെ ചെയ്യണമായിരുന്നു?",
+          "p": ""
+        },
+        {
+          "h": "എപ്പോഴാണ് ഞങ്ങളെ വിട്ടത്?",
+          "p": ""
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Rep-നോട്",
+      "title": "Deal എവിടെ *stall* ആയി?",
+      "body": "Blame വേണ്ട, timeline മാത്രം. അവസാനത്തെ real next step എപ്പോഴായിരുന്നു? Decision maker-നെ കണ്ടോ? Budget confirm ചെയ്തോ?"
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "10 deals-ൽ *pattern* നോക്കൂ",
+      "body": "ഒരു deal ഒരു story. 10 lost deals ഒരു sheet-ൽ ഇട്ടാൽ pattern കാണും: ഒരേ stage, ഒരേ objection."
+    },
+    {
+      "type": "tip",
+      "n": "03",
+      "eyebrow": "Tip 03",
+      "title": "അടുത്ത മാസം *ഒരു* fix",
+      "body": "Pattern കണ്ടാൽ ഒരു കാര്യം മാത്രം മാറ്റൂ. Example: demo-ക്ക് മുൻപ് decision maker-നെ confirm ചെയ്യുക."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Lost-deal review",
+      "items": [
+        "\"Price\"-ൽ നിർത്തരുത്",
+        "Customer-നോട് 3 questions",
+        "Rep-നോട്: എവിടെ stall ആയി?",
+        "10 deals-ൽ pattern നോക്കൂ",
+        "അടുത്ത മാസം ഒരു fix"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Review\n*questions* വേണോ?",
+      "sub": "Customer-നും rep-നും ചോദിക്കാവുന്ന 6 questions.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Deal പോയി. എന്തുകൊണ്ട് എന്ന് ചോദിച്ചോ?\n\n\"Price\" മിക്കപ്പോഴും easy answer ആണ്. Customer-നോട് 3 questions, rep-നോട് deal എവിടെ stall ആയി എന്ന്. 10 lost deals ഒരുമിച്ച് നോക്കിയാൽ pattern കാണും.\n\nReview questions വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #salescoaching #lostdeals #salesmanagement #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

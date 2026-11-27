@@ -1,0 +1,99 @@
+{
+  "slug": "25-ask-my-partner",
+  "photos": {
+    "cover": {
+      "file": "scZgf1cBPps.jpg",
+      "credit": "Mushvig Niftaliyev",
+      "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-a-laptop-computer-scZgf1cBPps"
+    },
+    "p1": {
+      "file": "6OF-Ly-5oJY.jpg",
+      "credit": "charlesdeluvio",
+      "url": "https://unsplash.com/photos/a-person-holding-a-cell-phone-in-their-hand-6OF-Ly-5oJY"
+    },
+    "p2": {
+      "file": "aCgaTVGu8mw.jpg",
+      "credit": "Manasvita S",
+      "url": "https://unsplash.com/photos/2019-calendar-on-white-table-aCgaTVGu8mw"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Decision makers",
+      "title": "\"Partner-നോട് ഒന്ന്\n*ചോദിക്കണം.*\"",
+      "sub": "പിന്നെ ഒരു മാസം ഒരു reply-ഉം ഇല്ല."
+    },
+    {
+      "type": "stakes",
+      "title": "നിങ്ങൾ *decision maker*-നോടല്ല സംസാരിക്കുന്നത്",
+      "line": "നിങ്ങളുടെ pitch partner-ലേക്ക് എത്തുന്നത് രണ്ട് വരിയിൽ. അതും നിങ്ങൾ പറഞ്ഞതുപോലെ ആകില്ല.",
+      "size": "md"
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Tip 01",
+      "title": "ആദ്യ call-ൽ തന്നെ *ചോദിക്കൂ*",
+      "body": "Decision-ൽ ആരൊക്കെ ഉണ്ടെന്ന് ആദ്യം അറിയുക.",
+      "script": "\"ഇതുപോലൊരു decision-ൽ നിങ്ങളെ കൂടാതെ ആരൊക്കെ ഉണ്ടാകും?\""
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 02",
+      "title": "Inside *sell* ചെയ്യാൻ സഹായിക്കൂ",
+      "body": "Forward ചെയ്യാവുന്ന ഒരു 3-line summary അയക്കൂ: problem, solution, cost. Partner 30 seconds-ൽ വായിക്കും."
+    },
+    {
+      "type": "chat",
+      "eyebrow": "WhatsApp · Illustrative example",
+      "title": "ഒരു *joint* call ചോദിക്കൂ",
+      "messages": [
+        {
+          "who": "them",
+          "label": "Rahul Menon",
+          "text": "Partner-നോട് ചോദിച്ചിട്ട് പറയാം."
+        },
+        {
+          "who": "you",
+          "label": "You",
+          "text": "തീർച്ചയായും. അദ്ദേഹത്തിന് doubts ഉണ്ടാകും. 15 മിനിറ്റ് മൂന്നുപേരും കൂടി ഒരു call ആയാലോ?"
+        }
+      ],
+      "why": "Doubts നിങ്ങൾ തന്നെ answer ചെയ്യുന്നതാണ് നല്ലത്."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "Answer-ന് ഒരു *date*",
+      "body": "\"പിന്നെ പറയാം\" open ആയി വിടരുത്. \"വെള്ളിയാഴ്ച ഞാൻ വിളിക്കട്ടേ?\" എന്ന് ചോദിച്ച് calendar-ൽ ഇടൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "\"Partner-നോട് ചോദിക്കണം\"",
+      "items": [
+        "ആദ്യ call-ൽ decision makers ചോദിക്കൂ",
+        "3-line summary അയക്കൂ",
+        "Joint call ചോദിക്കൂ",
+        "Answer-ന് ഒരു date fix ചെയ്യൂ",
+        "ആ date-ൽ വിളിക്കൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Summary\n*template* വേണോ?",
+      "sub": "Partner-ന് forward ചെയ്യാവുന്ന 3-line message.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "\"Partner-നോട് ഒന്ന് ചോദിക്കണം.\"\n\nDecision maker-നെ കാണാൻ പറ്റിയില്ലെങ്കിൽ, നിങ്ങളോട് സംസാരിക്കുന്ന ആളെ inside sell ചെയ്യാൻ സഹായിക്കൂ. 3-line summary, joint call, answer-ന് ഒരു date.\n(Illustrative example.)\n\nSummary template വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #decisionmaker #b2bsales #closingdeals #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

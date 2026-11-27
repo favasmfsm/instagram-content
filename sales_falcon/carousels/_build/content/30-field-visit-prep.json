@@ -1,0 +1,106 @@
+{
+  "slug": "30-field-visit-prep",
+  "photos": {
+    "cover": {
+      "file": "Y125COCWeuQ.jpg",
+      "credit": "Nick Fithen",
+      "url": "https://unsplash.com/photos/two-men-sitting-beside-table-with-opened-book-Y125COCWeuQ"
+    },
+    "p1": {
+      "file": "2_BrZ3AJ_78.jpg",
+      "credit": "Justin Morgan",
+      "url": "https://unsplash.com/photos/black-spring-notebook-on-brown-wooden-table-2_BrZ3AJ_78"
+    },
+    "p2": {
+      "file": "dxnEyQszbUo.jpg",
+      "credit": "Sincerely Media",
+      "url": "https://unsplash.com/photos/a-man-talking-on-a-cell-phone-dxnEyQszbUo"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Field sales",
+      "title": "Office-ലേക്ക് കയറും മുൻപുള്ള\n*10 മിനിറ്റ്.*",
+      "sub": "Field visit ജയിക്കുന്നത് car-ൽ ഇരുന്നാണ്.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Prepare ചെയ്യാത്ത visit ഒരു *chat* മാത്രം",
+      "line": "Chai കുടിച്ചു, നല്ല സംസാരം, പക്ഷേ next step ഒന്നുമില്ല. അടുത്ത visit വീണ്ടും zero-യിൽ നിന്ന്.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "photo": "p1",
+      "eyebrow": "Checklist",
+      "title": "Car-ൽ ഇരുന്ന് *10 മിനിറ്റ്*",
+      "items": [
+        {
+          "h": "Last conversation വായിക്കൂ",
+          "p": "എന്താണ് promise ചെയ്തത്?"
+        },
+        {
+          "h": "ഈ visit-ന് ഒരു goal",
+          "p": "Order, demo, അതോ intro?"
+        },
+        {
+          "h": "3 questions എഴുതൂ",
+          "p": "നിങ്ങൾക്ക് അറിയാത്തത്."
+        },
+        {
+          "h": "എന്ത് കാണിക്കും?",
+          "p": "Sample, case, numbers."
+        }
+      ]
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script",
+      "title": "Next step *ചോദിക്കൂ*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"ശരി sir, പിന്നെ കാണാം.\""
+      ],
+      "after": [
+        "\"അടുത്ത ആഴ്ച ഒരു trial order നോക്കാം. ബുധനാഴ്ച ഞാൻ വിളിക്കട്ടേ?\""
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "After the visit",
+      "title": "ഇറങ്ങിയ ഉടനെ *note*",
+      "body": "Car-ൽ തിരിച്ച് കയറിയ ഉടനെ 3 lines: എന്താണ് പറഞ്ഞത്, എന്താണ് next step, എപ്പോൾ. വൈകുന്നേരം ആകുമ്പോൾ മറക്കും."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Field visit checklist",
+      "items": [
+        "Last conversation വായിക്കൂ",
+        "ഒരു goal fix ചെയ്യൂ",
+        "3 questions എഴുതൂ",
+        "എന്ത് കാണിക്കും എന്ന് തീരുമാനിക്കൂ",
+        "Next step ചോദിക്കൂ, ഉടനെ note ചെയ്യൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Save this",
+      "title": "അടുത്ത visit-ന്\n*മുൻപ്* നോക്കൂ",
+      "sub": "Save ചെയ്ത് field team-ന് share ചെയ്യൂ.",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Customer-ന്റെ office-ലേക്ക് കയറും മുൻപുള്ള 10 മിനിറ്റ്.\n\nLast conversation, ഒരു goal, 3 questions, എന്ത് കാണിക്കും. Visit അവസാനം next step ചോദിക്കൂ, car-ൽ കയറിയ ഉടനെ note ചെയ്യൂ.\n\nSave ചെയ്ത് അടുത്ത visit-ന് മുൻപ് നോക്കൂ.",
+  "hashtags": "#salestips #fieldsales #salesvisit #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

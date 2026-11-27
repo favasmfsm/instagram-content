@@ -1,0 +1,94 @@
+{
+  "slug": "24-competitor-cheaper",
+  "photos": {
+    "cover": {
+      "file": "BZDDD30RCEI.jpg",
+      "credit": "engin akyurt",
+      "url": "https://unsplash.com/photos/a-woman-with-her-chin-resting-on-her-hand-BZDDD30RCEI"
+    },
+    "p1": {
+      "file": "z1hePtraqbo.jpg",
+      "credit": "Yegor Makarenko",
+      "url": "https://unsplash.com/photos/women-reviewing-documents-in-workspace-z1hePtraqbo"
+    },
+    "p2": {
+      "file": "lwZkyaMsAmc.jpg",
+      "credit": "Gadiel Lazcano",
+      "url": "https://unsplash.com/photos/man-in-blue-denim-jacket-wearing-black-framed-eyeglasses-lwZkyaMsAmc"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Objection handling",
+      "title": "\"അവർക്ക് ഇതിലും\n*കുറവാണ്.*\"",
+      "sub": "Competitor-നെ കുറ്റം പറയും മുൻപ് ഇത് വായിക്കൂ."
+    },
+    {
+      "type": "stakes",
+      "title": "Competitor-നെ കുറ്റം പറഞ്ഞാൽ *നിങ്ങൾ* തോൽക്കും",
+      "line": "Customer അവരെ consider ചെയ്യുന്നുണ്ട്. അവരെ കുറ്റം പറഞ്ഞാൽ customer-ന്റെ choice-നെയാണ് കുറ്റം പറയുന്നത്.",
+      "size": "md"
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Tip 01",
+      "title": "ആദ്യം *ചോദിക്കൂ*",
+      "body": "Price മാത്രം അല്ല, offer മുഴുവൻ അറിയണം.",
+      "script": "\"നല്ലത്. അവരുടെ offer-ൽ എന്തൊക്കെയാണ് ഉള്ളത്?\""
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 02",
+      "title": "Like for like *compare*",
+      "body": "Delivery time, installation, support, warranty. Price ഒരുപോലെ ആകുമ്പോൾ offer ഒരുപോലെ ആണോ?"
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script",
+      "title": "നിങ്ങൾക്ക് *മാത്രം* ഉള്ളത്",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"അവരുടെ quality മോശമാണ് sir.\""
+      ],
+      "after": [
+        "\"ഞങ്ങൾ 48 മണിക്കൂറിൽ site-ൽ എത്തും. നിങ്ങളുടെ factory-ക്ക് അത് എത്ര important ആണ്?\""
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "എപ്പോൾ deal *വിടണം*",
+      "body": "Customer-ന് വേണ്ടത് ഏറ്റവും കുറഞ്ഞ price മാത്രം ആണെങ്കിൽ, politely വിടൂ. Margin കളഞ്ഞ് ജയിക്കേണ്ട."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Competitor cheaper ആണെങ്കിൽ",
+      "items": [
+        "കുറ്റം പറയരുത്",
+        "Offer മുഴുവൻ ചോദിക്കൂ",
+        "Like for like compare ചെയ്യൂ",
+        "നിങ്ങൾക്ക് മാത്രമുള്ള ഒന്ന് പറയൂ",
+        "Price മാത്രം ആണെങ്കിൽ വിടൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Competitor\n*scripts* വേണോ?",
+      "sub": "\"അവർക്ക് കുറവാണ്\" കേൾക്കുമ്പോൾ പറയാവുന്ന 5 lines.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "\"അവർക്ക് ഇതിലും കുറവാണ്.\"\n\nCompetitor-നെ കുറ്റം പറയരുത്. Offer മുഴുവൻ ചോദിക്കൂ, like for like compare ചെയ്യൂ, നിങ്ങൾക്ക് മാത്രമുള്ള ഒന്ന് clear ആയി പറയൂ. Cheaper ആകേണ്ട, clearer ആകൂ.\n\nCompetitor scripts വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #objectionhandling #competition #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}
