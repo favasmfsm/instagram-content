@@ -1,0 +1,23 @@
+{
+ "hook": {
+  "file": "../../photo_library/images/4ElYB8zzjqQ.jpg",
+  "name": "Javier Sierra",
+  "profile": "https://unsplash.com/@lepetitpatte",
+  "page": "https://unsplash.com/photos/person-across-woman-holding-black-smartphone-4ElYB8zzjqQ",
+  "id": "4ElYB8zzjqQ"
+ },
+ "side": {
+  "file": "../../photo_library/images/94RNoGCOtWU.jpg",
+  "name": "litoon dev",
+  "profile": "",
+  "page": "https://unsplash.com/photos/a-man-sitting-in-a-chair-looking-at-his-cell-phone-94RNoGCOtWU",
+  "id": "94RNoGCOtWU"
+ },
+ "bottom": {
+  "file": "../../photo_library/images/NO0W3c0speE.jpg",
+  "name": "Estée Janssens",
+  "profile": "https://unsplash.com/@esteejanssens",
+  "page": "https://unsplash.com/photos/person-holding-orange-pen-on-to-of-journal-beside-stabilo-boss-highlighter-NO0W3c0speE",
+  "id": "NO0W3c0speE"
+ }
+}
