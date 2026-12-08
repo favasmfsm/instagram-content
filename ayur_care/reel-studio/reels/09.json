@@ -1,0 +1,89 @@
+{
+  "title": "How tanning happens",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C09-S01.jpg",
+      "kicker": "Tan · Skin",
+      "title": "*Tan* ശരിക്കും\nഎന്താണ്?",
+      "sub": "Skin നിങ്ങളെ സംരക്ഷിക്കുന്ന രീതി."
+    },
+    {
+      "type": "list",
+      "image": "C09-S02.jpg",
+      "focus": "50% 30%",
+      "kicker": "The process",
+      "title": "UV → Melanin → *Tan*",
+      "items": [
+        {
+          "h": "UV rays",
+          "t": "വെയിലിലെ UV skin-ൽ എത്തുന്നു."
+        },
+        {
+          "h": "Melanin",
+          "t": "Skin cells കൂടുതൽ melanin ഉണ്ടാക്കുന്നു."
+        },
+        {
+          "h": "Tan",
+          "t": "ഈ pigment skin-നെ ഇരുണ്ടതാക്കി UV-യിൽ നിന്ന് കുറച്ച് സംരക്ഷിക്കുന്നു."
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C09-S06.jpg",
+      "kicker": "Did you know?",
+      "title": "Tan ഒരു *defence* ആണ്",
+      "body": "Tan, skin-ന് UV കൊണ്ട് കേടുപാട് പറ്റുന്നു എന്നതിന്റെ സൂചനയാണ് — skin സ്വയം സംരക്ഷിക്കാൻ ശ്രമിക്കുന്നു.",
+      "body2": "Tan ഉണ്ടെങ്കിലും sunscreen വേണം.",
+      "chips": [
+        "Protection",
+        "Still need SPF"
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C09-S01.jpg",
+      "focus": "30% 60%",
+      "kicker": "Timeline",
+      "title": "Tan മാറാൻ *എത്ര നാൾ?*",
+      "body": "Skin cells പുതുക്കുന്നതിനനുസരിച്ച് tan പതിയെ മങ്ങും — സാധാരണ ഏതാനും ആഴ്ചകൾ.",
+      "tip": "വീണ്ടും വെയിൽ കൊണ്ടാൽ സമയം നീളും."
+    },
+    {
+      "type": "point",
+      "image": "C09-S05.jpg",
+      "kicker": "Did you know?",
+      "title": "Scrubbing won't *speed it*",
+      "body": "Harsh scrub, lemon, bleach — tan വേഗം മാറ്റില്ല; skin irritate ചെയ്യും.",
+      "tip": "Gentle care, sunscreen, സമയം."
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "Tan skin-ന്റെ defence ആണ്."
+        },
+        {
+          "h": "Tan ഉണ്ടെങ്കിലും sunscreen വേണം."
+        },
+        {
+          "h": "സാധാരണ ഏതാനും ആഴ്ചകളിൽ മങ്ങും."
+        },
+        {
+          "h": "Lemon, bleach, harsh scrub വേണ്ട."
+        },
+        {
+          "h": "വെയിൽ കൂടുതലുള്ള സമയം ഒഴിവാക്കുക."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C09-S06.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

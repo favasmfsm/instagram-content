@@ -1,0 +1,43 @@
+<!-- @dsCard height=300 -->
+<style>
+  .cv { position: relative; width: 960px; height: 300px; background: var(--surface-page); overflow: hidden; }
+  .cv svg { position: absolute; left: 480px; top: 0; width: 480px; height: 300px; }
+  .cv .forest { fill: var(--forest-900); }
+  .cv .botanical { fill: var(--botanical-600); }
+  .cv .sage { fill: var(--sage-400); }
+  .cv .mint { fill: var(--mint-100); }
+  .cv .sand { fill: var(--sand-300); }
+  .cv .leaf-light { fill: var(--green-white-50); }
+  .cv .leaf-sage { fill: var(--sage-400); }
+  .cv .r-md { rx: var(--radius-md); }
+  .cv .text { position: absolute; left: 40px; bottom: 40px; max-width: 440px; }
+  .cv h1 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 64px; line-height: .95; color: var(--text-headline); letter-spacing: -0.01em; }
+  .cv p { margin: 16px 0 0; font-family: var(--font-sans); font-size: 14px; line-height: 1.4; color: var(--text-emphasis); }
+</style>
+<div class="cv">
+  <svg viewBox="0 0 480 300" aria-hidden="true">
+    <!--
+      blocks: forest-900 tall slab 200×300 (bleeds top+bottom), botanical-600 200×164, mint-100 200×136, sage-400 64×104 (radius-md), sand-300 half-disc r64
+      arrangement: one tall slab with satellites — a staggered column on the right, sage stub and sand half-round as small accents
+      pattern: literal motif (leaf) — the brand is botanical/Ayurvedic and its logo is a leaf sprig; five leaves built from two arcs each, cut out of the slab in green-white-50, one sage leaf on the botanical block
+      scales: blocks on 8px steps (space-1) — 64, 104, 136, 164, 200; corners radius-md on the sage stub; leaf unit 64 (space-5)
+    -->
+    <rect class="sage r-md" x="0" y="196" width="64" height="104"/>
+    <rect class="forest" x="80" y="0" width="200" height="300"/>
+    <rect class="botanical" x="280" y="0" width="200" height="164"/>
+    <rect class="mint" x="280" y="164" width="200" height="136"/>
+    <circle class="sand" cx="400" cy="300" r="64"/>
+    <!-- leaf sprig cut from the slab: stem at x=180 -->
+    <rect class="leaf-light" x="178" y="40" width="4" height="240"/>
+    <path class="leaf-light" d="M180 92 A64 64 0 0 1 244 44 A64 64 0 0 1 180 92Z"/>
+    <path class="leaf-light" d="M180 140 A64 64 0 0 0 116 92 A64 64 0 0 0 180 140Z"/>
+    <path class="leaf-light" d="M180 188 A64 64 0 0 1 244 140 A64 64 0 0 1 180 188Z"/>
+    <path class="leaf-light" d="M180 236 A64 64 0 0 0 116 188 A64 64 0 0 0 180 236Z"/>
+    <path class="leaf-light" d="M180 48 A40 40 0 0 1 180 0 A40 40 0 0 1 180 48Z"/>
+    <path class="leaf-sage" d="M312 136 A96 96 0 0 1 448 32 A96 96 0 0 1 312 136Z"/>
+  </svg>
+  <div class="text">
+    <h1>Dr Farsana's<br>Ayur Care</h1>
+    <p>Nature-inspired care. Rooted in Ayurveda.</p>
+  </div>
+</div>

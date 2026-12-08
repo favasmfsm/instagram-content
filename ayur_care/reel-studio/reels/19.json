@@ -1,0 +1,101 @@
+{
+  "title": "Ritucharya",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C19-S01.jpg",
+      "kicker": "Ritucharya · Seasons",
+      "title": "*Season* മാറുമ്പോൾ\nroutine-ഉം മാറണം.",
+      "sub": "Ritucharya — Ayurveda-യിലെ seasonal care."
+    },
+    {
+      "type": "point",
+      "image": "C19-S02.jpg",
+      "kicker": "Ritucharya",
+      "title": "എന്താണ് *Ritucharya?*",
+      "body": "ഓരോ ഋതുവിനും അനുസരിച്ച് ഭക്ഷണവും ശീലങ്ങളും മാറ്റുന്ന Ayurveda രീതി.",
+      "body2": "കാലാവസ്ഥ മാറുമ്പോൾ skin-ഉം മുടിയും മാറും.",
+      "chips": [
+        "Summer",
+        "Monsoon",
+        "Winter"
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C19-S03.jpg",
+      "kicker": "വേനൽ · Pitta season",
+      "title": "*Summer*",
+      "body": "ചൂടും വിയർപ്പും — tan, breakouts, redness കൂടാം.",
+      "tip": "Cooling packs, sunscreen, ധാരാളം വെള്ളം."
+    },
+    {
+      "type": "point",
+      "image": "C19-S04.jpg",
+      "kicker": "Monsoon",
+      "title": "*മഴക്കാലം* · Vata season",
+      "body": "ഈർപ്പം dandruff, scalp infections, dull skin എന്നിവ കൂട്ടാം.",
+      "tip": "മുടി നന്നായി ഉണക്കുക; ലഘുവായ ഭക്ഷണം."
+    },
+    {
+      "type": "point",
+      "image": "C19-S05.jpg",
+      "focus": "50% 40%",
+      "kicker": "Winter",
+      "title": "*തണുപ്പുകാലം* · Dry season",
+      "body": "Skin വരളും, ചുണ്ട് പൊട്ടും; scalp-ൽ dry flakes വരാം.",
+      "body2": "Moisturiser, ഇളം എണ്ണ massage, ചൂടുള്ള ഭക്ഷണം.",
+      "chips": [
+        "Dry skin",
+        "Chapped lips"
+      ]
+    },
+    {
+      "type": "list",
+      "image": "C19-S06.jpg",
+      "kicker": "Switch smartly",
+      "title": "Season മാറുമ്പോൾ *3 കാര്യങ്ങൾ*",
+      "items": [
+        {
+          "h": "Cleanser",
+          "t": "വേനലിൽ light, തണുപ്പിൽ gentle cream."
+        },
+        {
+          "h": "Moisture",
+          "t": "Season അനുസരിച്ച് കൂട്ടുക, കുറയ്ക്കുക."
+        },
+        {
+          "h": "Food",
+          "t": "Seasonal ഭക്ഷണം, seasonal പഴങ്ങൾ."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "Season മാറുമ്പോൾ routine-ഉം മാറ്റുക."
+        },
+        {
+          "h": "വേനൽ — cooling, sunscreen."
+        },
+        {
+          "h": "മഴക്കാലം — മുടി നന്നായി ഉണക്കുക."
+        },
+        {
+          "h": "തണുപ്പുകാലം — moisture കൂട്ടുക."
+        },
+        {
+          "h": "Seasonal ഭക്ഷണം, seasonal പഴങ്ങൾ."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C19-S07.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

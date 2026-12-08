@@ -1,0 +1,42 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Logos": {
+      "files": {
+        "dr-farsanas-ayur-care-logo.png": {
+          "blob": "aed4908e7f9fb7add1b3ed6c7e83c1e4",
+          "name": "dr-farsanas-ayur-care-logo.png",
+          "size": 1461735,
+          "type": "image/png"
+        }
+      },
+      "name": "Logos",
+      "order": [
+        "dr-farsanas-ayur-care-logo.png"
+      ],
+      "tile": "l"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-11-15T18:23:57Z",
+    "v": 1
+  },
+  "docs": {
+    "sections": []
+  },
+  "groups": [
+    "Logos"
+  ],
+  "lastChange": {
+    "at": "2026-11-15T18:23:57Z",
+    "by": "Claude",
+    "note": "Fresh Botanical Green system with logo and Melasma pilot slide templates",
+    "via": "claude.ai chat"
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "AyurCare",
+  "sections": {},
+  "title": "Dr Farsana's Ayur Care"
+}

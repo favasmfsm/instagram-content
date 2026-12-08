@@ -1,0 +1,80 @@
+{
+  "title": "Hair fall through an Ayurvedic lens",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C13-S01.jpg",
+      "focus": "50% 40%",
+      "kicker": "Hair fall · Ayurveda",
+      "title": "Ayurveda പറയുന്നു:\nമുടി *ഉള്ളിൽ നിന്ന്.*",
+      "sub": "Hair fall-നെ Ayurveda കാണുന്ന രീതി."
+    },
+    {
+      "type": "point",
+      "image": "C13-S02.jpg",
+      "kicker": "Ayurveda basics",
+      "title": "മുടിയും *Pitta*-യും",
+      "body": "ശരീരത്തിലെ അധിക Pitta (ചൂട്) മുടി കൊഴിച്ചിലുമായി Ayurveda ബന്ധിപ്പിക്കുന്നു.",
+      "body2": "Asthi dhatu-വിന്റെ ഉപോൽപ്പന്നമായാണ് Ayurveda മുടിയെ കാണുന്നത്.",
+      "chips": ["Pitta", "Asthi dhatu"]
+    },
+    {
+      "type": "point",
+      "image": "C13-S03.jpg",
+      "kicker": "Digestion",
+      "title": "*Agni* — ദഹനം പ്രധാനം",
+      "body": "ദഹനം ശരിയല്ലെങ്കിൽ പോഷകങ്ങൾ മുടിയിൽ എത്തില്ല എന്നാണ് Ayurveda പറയുന്നത്.",
+      "tip": "സമയത്ത്, ചൂടോടെ, മിതമായി കഴിക്കുക."
+    },
+    {
+      "type": "point",
+      "theme": "dark",
+      "image": "C13-S04.jpg",
+      "kicker": "Vata–Pitta balance",
+      "title": "Sleep & *stress*",
+      "body": "ഉറക്കക്കുറവും stress-ഉം Vata, Pitta കൂട്ടി മുടിയെ ബാധിക്കാം.",
+      "tip": "രാത്രി 10-ന് മുൻപ് ഉറങ്ങാൻ ശ്രമിക്കുക."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "image": "C13-S05.jpg",
+      "kicker": "Traditional care",
+      "title": "Ayurveda-യിലെ *പരമ്പരാഗത* care",
+      "items": [
+        {"h": "Shiro abhyanga", "t": "ഇളം ചൂട് എണ്ണ കൊണ്ട് തലയിൽ massage."},
+        {"h": "Nasya", "t": "Doctor നിർദ്ദേശിക്കുന്ന nasal therapy."},
+        {"h": "Herbs", "t": "Bhringraj, amla, brahmi — doctor-ന്റെ നിർദ്ദേശപ്രകാരം മാത്രം."}
+      ]
+    },
+    {
+      "type": "list",
+      "image": "C13-S06.jpg",
+      "focus": "50% 30%",
+      "kicker": "Daily rhythm",
+      "title": "ദിവസവും *ശ്രദ്ധിക്കാൻ*",
+      "items": [
+        {"h": "Food", "t": "എരിവും എണ്ണയും കുറച്ച്, seasonal ഭക്ഷണം."},
+        {"h": "Sleep", "t": "ദിവസവും ഒരേ സമയം ഉറക്കം."},
+        {"h": "Mind", "t": "Pranayama, നടത്തം — stress കുറയ്ക്കാൻ."}
+      ]
+    },
+    {
+      "type": "checklist",
+      "image": "C13-S07.jpg",
+      "kicker": "Your everyday hair reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {"h": "മുടിയുടെ ആരോഗ്യം ഉള്ളിൽ നിന്ന്."},
+        {"h": "ദഹനം ശരിയാക്കുക."},
+        {"h": "നേരത്തെ ഉറങ്ങുക."},
+        {"h": "Stress കുറയ്ക്കുക."},
+        {"h": "Herbs, oils — doctor-ന്റെ നിർദ്ദേശപ്രകാരം മാത്രം."}
+      ],
+      "note": "Everyone's hair is different. Personalised advice-ന് expert-നെ കാണുക."
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

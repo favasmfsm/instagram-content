@@ -1,0 +1,432 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "h": 1350,
+      "title": "01 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "c01-02.dc.html": {
+      "h": 1350,
+      "title": "01 · 02 Doshas",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "c01-03.dc.html": {
+      "h": 1350,
+      "title": "01 · 03 Vata",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "c01-04.dc.html": {
+      "h": 1350,
+      "title": "01 · 04 Pitta",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "c01-05.dc.html": {
+      "h": 1350,
+      "title": "01 · 05 Kapha",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "c01-06.dc.html": {
+      "h": 1350,
+      "title": "01 · 06 Why it matters",
+      "w": 1080,
+      "x": 5800,
+      "y": 0
+    },
+    "c01-07.dc.html": {
+      "h": 1350,
+      "title": "01 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 0
+    },
+    "c01-08.dc.html": {
+      "h": 1350,
+      "title": "01 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 0
+    },
+    "c02-01.dc.html": {
+      "h": 1350,
+      "title": "02 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 1870
+    },
+    "c02-02.dc.html": {
+      "h": 1350,
+      "title": "02 · 02 4 types",
+      "w": 1080,
+      "x": 1160,
+      "y": 1870
+    },
+    "c02-03.dc.html": {
+      "h": 1350,
+      "title": "02 · 03 Multani mitti",
+      "w": 1080,
+      "x": 2320,
+      "y": 1870
+    },
+    "c02-04.dc.html": {
+      "h": 1350,
+      "title": "02 · 04 Sandalwood & rose",
+      "w": 1080,
+      "x": 3480,
+      "y": 1870
+    },
+    "c02-05.dc.html": {
+      "h": 1350,
+      "title": "02 · 05 Turmeric",
+      "w": 1080,
+      "x": 4640,
+      "y": 1870
+    },
+    "c02-06.dc.html": {
+      "h": 1350,
+      "title": "02 · 06 How often",
+      "w": 1080,
+      "x": 5800,
+      "y": 1870
+    },
+    "c02-07.dc.html": {
+      "h": 1350,
+      "title": "02 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 1870
+    },
+    "c02-08.dc.html": {
+      "h": 1350,
+      "title": "02 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 1870
+    },
+    "c03-01.dc.html": {
+      "h": 1350,
+      "title": "03 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 3740
+    },
+    "c03-02.dc.html": {
+      "h": 1350,
+      "title": "03 · 02 Cracking",
+      "w": 1080,
+      "x": 1160,
+      "y": 3740
+    },
+    "c03-03.dc.html": {
+      "h": 1350,
+      "title": "03 · 03 Unwashed skin",
+      "w": 1080,
+      "x": 2320,
+      "y": 3740
+    },
+    "c03-04.dc.html": {
+      "h": 1350,
+      "title": "03 · 04 Daily use",
+      "w": 1080,
+      "x": 3480,
+      "y": 3740
+    },
+    "c03-05.dc.html": {
+      "h": 1350,
+      "title": "03 · 05 Patch test & rubbing",
+      "w": 1080,
+      "x": 4640,
+      "y": 3740
+    },
+    "c03-06.dc.html": {
+      "h": 1350,
+      "title": "03 · 06 Right way",
+      "w": 1080,
+      "x": 5800,
+      "y": 3740
+    },
+    "c03-07.dc.html": {
+      "h": 1350,
+      "title": "03 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 3740
+    },
+    "c03-08.dc.html": {
+      "h": 1350,
+      "title": "03 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 3740
+    },
+    "c04-01.dc.html": {
+      "h": 1350,
+      "title": "04 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 5610
+    },
+    "c04-02.dc.html": {
+      "h": 1350,
+      "title": "04 · 02 Lemon & soda",
+      "w": 1080,
+      "x": 1160,
+      "y": 5610
+    },
+    "c04-03.dc.html": {
+      "h": 1350,
+      "title": "04 · 03 Toothpaste & garlic",
+      "w": 1080,
+      "x": 2320,
+      "y": 5610
+    },
+    "c04-04.dc.html": {
+      "h": 1350,
+      "title": "04 · 04 Gentler options",
+      "w": 1080,
+      "x": 3480,
+      "y": 5610
+    },
+    "c04-05.dc.html": {
+      "h": 1350,
+      "title": "04 · 05 Honey",
+      "w": 1080,
+      "x": 4640,
+      "y": 5610
+    },
+    "c04-06.dc.html": {
+      "h": 1350,
+      "title": "04 · 06 Remember",
+      "w": 1080,
+      "x": 5800,
+      "y": 5610
+    },
+    "c04-07.dc.html": {
+      "h": 1350,
+      "title": "04 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 5610
+    },
+    "c04-08.dc.html": {
+      "h": 1350,
+      "title": "04 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 5610
+    },
+    "c05-01.dc.html": {
+      "h": 1350,
+      "title": "05 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 7480
+    },
+    "c05-02.dc.html": {
+      "h": 1350,
+      "title": "05 · 02 What it is",
+      "w": 1080,
+      "x": 1160,
+      "y": 7480
+    },
+    "c05-03.dc.html": {
+      "h": 1350,
+      "title": "05 · 03 How to",
+      "w": 1080,
+      "x": 2320,
+      "y": 7480
+    },
+    "c05-04.dc.html": {
+      "h": 1350,
+      "title": "05 · 04 Warning signs",
+      "w": 1080,
+      "x": 3480,
+      "y": 7480
+    },
+    "c05-05.dc.html": {
+      "h": 1350,
+      "title": "05 · 05 Herbal ≠ allergy-free",
+      "w": 1080,
+      "x": 4640,
+      "y": 7480
+    },
+    "c05-06.dc.html": {
+      "h": 1350,
+      "title": "05 · 06 Save",
+      "w": 1080,
+      "x": 5800,
+      "y": 7480
+    },
+    "c05-07.dc.html": {
+      "h": 1350,
+      "title": "05 · 07 Follow",
+      "w": 1080,
+      "x": 6960,
+      "y": 7480
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-15T19:10:48Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "copiedAt": "2026-11-15T19:10:48Z",
+      "namespace": "dr-farsanas-ayur-care",
+      "title": "Dr Farsana's Ayur Care",
+      "version": null
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "t01",
+    "cap01",
+    "t02",
+    "cap02",
+    "t03",
+    "cap03",
+    "t04",
+    "cap04",
+    "t05",
+    "cap05"
+  ],
+  "notes": {
+    "cap01": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #1\nനിങ്ങളുടെ skin Vata, Pitta അതോ Kapha? 🌿\n\nAyurveda-യിൽ ഓരോ skin type-നും വ്യത്യസ്ത care ആണ്. ആദ്യം skin-നെ മനസ്സിലാക്കൂ, പിന്നെ routine തിരഞ്ഞെടുക്കൂ.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #SkinType #Doshas #Vata #Pitta #Kapha #AyurvedicSkincare #SkincareMalayalam #KnowYourSkin",
+      "w": 900,
+      "x": 9360,
+      "y": 0
+    },
+    "cap02": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #2\nFace pack ഇടുന്നുണ്ടോ? ഏത് pack, എന്തിന് എന്ന് അറിയാമോ?\n\nCleansing, brightening, soothing, hydrating — ഓരോ pack-നും ഓരോ ജോലിയാണ്. Multani mitti, chandanam, manjal, rose — പരമ്പരാഗത ഉപയോഗം അറിയാം.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #FacePack #MultaniMitti #Sandalwood #Turmeric #AyurvedicSkincare #NaturalSkincare #SkincareMalayalam",
+      "w": 900,
+      "x": 9360,
+      "y": 1870
+    },
+    "cap03": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #3\nFace pack ഇട്ടിട്ടും ഫലമില്ലേ? ഈ 5 തെറ്റുകൾ ആകാം കാരണം.\n\nCrack ആകുന്നത് വരെ വെക്കുന്നതും ദിവസവും ഇടുന്നതും skin-ന് ദോഷം ചെയ്യാം. ശരിയായ രീതി ഇവിടെ.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #FacePack #SkincareMistakes #SkincareTips #AyurvedicSkincare #SkincareMalayalam #HealthySkin",
+      "w": 900,
+      "x": 9360,
+      "y": 3740
+    },
+    "cap04": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #4\nLemon, toothpaste, garlic — അടുക്കളയിലെ ഈ hacks മുഖത്ത് പരീക്ഷിച്ചിട്ടുണ്ടോ?\n\nNatural ആണെന്ന് കരുതി എല്ലാം skin-ന് safe അല്ല. ഏതൊക്കെ ഒഴിവാക്കണം, ഏതൊക്കെ gentle ആണ് എന്ന് അറിയാം.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #KitchenRemedies #DIYSkincare #SkincareMyths #NaturalSkincare #AyurvedicSkincare #SkincareMalayalam",
+      "w": 900,
+      "x": 9360,
+      "y": 5610
+    },
+    "cap05": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #5\nHerbal product ആണെന്ന് കരുതി നേരെ മുഖത്ത് പുരട്ടാറുണ്ടോ?\n\nNatural ingredients-ഉം allergy ഉണ്ടാക്കാം. 24 മണിക്കൂർ patch test — ലളിതം, സുരക്ഷിതം.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #PatchTest #SkinAllergy #SkincareTips #HerbalSkincare #AyurvedicSkincare #SkincareMalayalam",
+      "w": 900,
+      "x": 8200,
+      "y": 7480
+    },
+    "t01": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#1 Your Skin Type, the Ayurvedic Way — Know Your Skin · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t02": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#2 Face Packs 101: What They Actually Do — Listicle · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    },
+    "t03": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#3 5 Face Pack Mistakes You're Probably Making — Do's & Don'ts · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "t04": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#4 Kitchen Ingredients: Helpful or Harmful? — Myth vs Fact · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 5310
+    },
+    "t05": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#5 Why Patch Testing Matters (Even With Ayurveda) — Step-by-Step · 7 slides",
+      "w": 240,
+      "x": 0,
+      "y": 7180
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c01-02.dc.html",
+    "c01-03.dc.html",
+    "c01-04.dc.html",
+    "c01-05.dc.html",
+    "c01-06.dc.html",
+    "c01-07.dc.html",
+    "c01-08.dc.html",
+    "c02-01.dc.html",
+    "c02-02.dc.html",
+    "c02-03.dc.html",
+    "c02-04.dc.html",
+    "c02-05.dc.html",
+    "c02-06.dc.html",
+    "c02-07.dc.html",
+    "c02-08.dc.html",
+    "c03-01.dc.html",
+    "c03-02.dc.html",
+    "c03-03.dc.html",
+    "c03-04.dc.html",
+    "c03-05.dc.html",
+    "c03-06.dc.html",
+    "c03-07.dc.html",
+    "c03-08.dc.html",
+    "c04-01.dc.html",
+    "c04-02.dc.html",
+    "c04-03.dc.html",
+    "c04-04.dc.html",
+    "c04-05.dc.html",
+    "c04-06.dc.html",
+    "c04-07.dc.html",
+    "c04-08.dc.html",
+    "c05-01.dc.html",
+    "c05-02.dc.html",
+    "c05-03.dc.html",
+    "c05-04.dc.html",
+    "c05-05.dc.html",
+    "c05-06.dc.html",
+    "c05-07.dc.html"
+  ],
+  "pages": [],
+  "title": "Ayur Care Carousels — Skin & Ayurveda (#1–#5)"
+}

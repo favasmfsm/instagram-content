@@ -1,0 +1,8 @@
+{
+  "account": "ayurcare",
+  "name": "Dr Farsana's Ayur Care",
+  "formats": {
+    "carousel": {"dir": "carousels", "slides": "* · *.png", "caption": "caption.md", "daily": true, "per_day": 2},
+    "reel": {"dir": "reels", "files": "Reel-*.mp4", "caption": "{stem}.md", "caption_fallback": "carousel", "daily": true}
+  }
+}

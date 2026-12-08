@@ -1,0 +1,202 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "h": 1350,
+      "title": "06 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "c06-02.dc.html": {
+      "h": 1350,
+      "title": "06 · 02 Tan",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "c06-03.dc.html": {
+      "h": 1350,
+      "title": "06 · 03 Pigmentation",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "c06-04.dc.html": {
+      "h": 1350,
+      "title": "06 · 04 Melasma",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "c06-05.dc.html": {
+      "h": 1350,
+      "title": "06 · 05 At a glance",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "c06-06.dc.html": {
+      "h": 1350,
+      "title": "06 · 06 Save",
+      "w": 1080,
+      "x": 5800,
+      "y": 0
+    },
+    "c06-07.dc.html": {
+      "h": 1350,
+      "title": "06 · 07 Follow",
+      "w": 1080,
+      "x": 6960,
+      "y": 0
+    },
+    "c12-01.dc.html": {
+      "h": 1350,
+      "title": "12 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 1870
+    },
+    "c12-02.dc.html": {
+      "h": 1350,
+      "title": "12 · 02 Stress",
+      "w": 1080,
+      "x": 1160,
+      "y": 1870
+    },
+    "c12-03.dc.html": {
+      "h": 1350,
+      "title": "12 · 03 Diet",
+      "w": 1080,
+      "x": 2320,
+      "y": 1870
+    },
+    "c12-04.dc.html": {
+      "h": 1350,
+      "title": "12 · 04 Weight loss",
+      "w": 1080,
+      "x": 3480,
+      "y": 1870
+    },
+    "c12-05.dc.html": {
+      "h": 1350,
+      "title": "12 · 05 Hormones",
+      "w": 1080,
+      "x": 4640,
+      "y": 1870
+    },
+    "c12-06.dc.html": {
+      "h": 1350,
+      "title": "12 · 06 Tight hairstyles",
+      "w": 1080,
+      "x": 5800,
+      "y": 1870
+    },
+    "c12-07.dc.html": {
+      "h": 1350,
+      "title": "12 · 07 Heat styling",
+      "w": 1080,
+      "x": 6960,
+      "y": 1870
+    },
+    "c12-08.dc.html": {
+      "h": 1350,
+      "title": "12 · 08 After illness",
+      "w": 1080,
+      "x": 8120,
+      "y": 1870
+    },
+    "c12-09.dc.html": {
+      "h": 1350,
+      "title": "12 · 09 Save",
+      "w": 1080,
+      "x": 9280,
+      "y": 1870
+    },
+    "c12-10.dc.html": {
+      "h": 1350,
+      "title": "12 · 10 Follow",
+      "w": 1080,
+      "x": 10440,
+      "y": 1870
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-15T18:59:57Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "copiedAt": "2026-11-15T18:59:57Z",
+      "namespace": "dr-farsanas-ayur-care",
+      "title": "Dr Farsana's Ayur Care",
+      "version": null
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "t06",
+    "t12",
+    "cap06",
+    "cap12"
+  ],
+  "notes": {
+    "cap06": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #6\nTan, Pigmentation, Melasma — മൂന്നും ഒന്നാണെന്ന് കരുതിയോ?\n\nകാണുന്നതും കാരണവും care-ഉം മൂന്നിനും വ്യത്യസ്തമാണ്. ശരിയായി തിരിച്ചറിഞ്ഞാലേ ശരിയായ care തിരഞ്ഞെടുക്കാൻ പറ്റൂ.\n\nSave ചെയ്ത് വെക്കൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedicSkincare #SkincareMalayalam #KeralaSkincare #Melasma #Pigmentation #SunTan #DarkSpots #SkinAwareness #HealthySkin #MalayaliSkincare",
+      "w": 900,
+      "x": 8200,
+      "y": 0
+    },
+    "cap12": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #12\nമുടി കൊഴിച്ചിൽ കൂടുന്നുണ്ടോ? Shampoo മാറ്റുന്നതിന് മുൻപ് ഈ 7 കാരണങ്ങൾ ഒന്ന് നോക്കൂ.\n\nStress, diet, hormones, hairstyles — പലപ്പോഴും കാരണം ഉള്ളിലാണ്. കാരണം അറിഞ്ഞാൽ care എളുപ്പമാകും.\n\nSave ചെയ്യൂ, hair fall കൊണ്ട് വിഷമിക്കുന്ന ഒരാൾക്ക് send ചെയ്യൂ.\nEveryone's hair is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #HairFall #HairFallMalayalam #HairCare #AyurvedicHairCare #KeralaHairCare #HairLoss #HealthyHair #ScalpCare #HairAwareness #MalayaliHairCare",
+      "w": 900,
+      "x": 11680,
+      "y": 1870
+    },
+    "t06": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#6 Tan vs Pigmentation vs Melasma — Know Your Skin · 7 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t12": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#12 7 Hidden Reasons Behind Hair Fall — Listicle · 10 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c06-02.dc.html",
+    "c06-03.dc.html",
+    "c06-04.dc.html",
+    "c06-05.dc.html",
+    "c06-06.dc.html",
+    "c06-07.dc.html",
+    "c12-01.dc.html",
+    "c12-02.dc.html",
+    "c12-03.dc.html",
+    "c12-04.dc.html",
+    "c12-05.dc.html",
+    "c12-06.dc.html",
+    "c12-07.dc.html",
+    "c12-08.dc.html",
+    "c12-09.dc.html",
+    "c12-10.dc.html"
+  ],
+  "pages": [],
+  "title": "Ayur Care Carousels — Pilots (#6 & #12)"
+}

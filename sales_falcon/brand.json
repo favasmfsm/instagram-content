@@ -1,0 +1,7 @@
+{
+  "account": "thesalesfalcon",
+  "name": "The Sales Falcon",
+  "formats": {
+    "carousel": {"dir": "carousels", "slides": "slide-*.png", "caption": "caption.md", "daily": true}
+  }
+}

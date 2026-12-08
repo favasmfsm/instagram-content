@@ -12,6 +12,7 @@ const BUILD = __dirname;
 const OUT_ROOT = path.resolve(BUILD, '..');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const TMP = path.join(BUILD, '.tmp');
+const LIBRARY = path.resolve(BUILD, '../../../photo_library/images');
 
 const MARK = (body, beak) => `<svg viewBox="80 40 395 360" xmlns="http://www.w3.org/2000/svg"><path d="M85 116 C148 58 231 43 329 75 C375 91 407 119 420 152 C447 160 466 181 470 210 C472 230 461 246 447 255 C452 230 445 214 429 208 C408 197 381 200 352 211 C306 229 268 259 236 300 C241 252 265 214 302 184 C247 201 188 245 141 310 C153 243 192 182 253 145 C192 153 133 179 85 216 C101 175 127 141 165 116 C137 116 111 116 85 116 Z" fill="${body}"/><path d="M371 155 L409 169 L389 184 L375 176 Z" fill="${beak}"/><path d="M318 125 C359 119 397 128 425 151 C391 139 361 137 335 144 Z" fill="${beak}"/><path d="M278 328 H305 V368 H278 Z M316 310 H343 V368 H316 Z M354 290 H381 V368 H354 Z" fill="#C6A66B"/><path d="M263 384 C319 386 374 360 414 313 L404 312 L428 284 L436 320 L424 316 C383 370 327 399 263 395 Z" fill="#C6A66B"/></svg>`;
 const markDark = MARK('#111C26', '#F5F2EA');   // navy bird, for light backgrounds
@@ -41,7 +42,7 @@ const photoUrl = (c, id) => {
   const p = c.photos[id];
   if (!p && process.env.PLACEHOLDER) return 'file://' + process.env.PLACEHOLDER; // layout testing only
   if (!p) throw new Error(`${c.slug}: unknown photo ${id}`);
-  return 'file://' + path.join(BUILD, 'photos', p.file);
+  return 'file://' + path.join(LIBRARY, p.file); // shared library: photo_library/images/<id>.jpg
 };
 
 function slideBody(c, s, i, n) {

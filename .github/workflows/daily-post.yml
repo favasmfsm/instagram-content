@@ -3,6 +3,7 @@ name: Daily Instagram post
 on:
   schedule:
     - cron: "30 13 * * *"   # 13:30 UTC = 7:00 PM IST, every day
+    - cron: "30 3 * * *"    # 03:30 UTC = 9:00 AM IST: second post for formats with "per_day": 2
   workflow_dispatch:
     inputs:
       live:
@@ -24,6 +25,7 @@ jobs:
     env:
       ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
       MODE: ${{ (github.event_name == 'schedule' || inputs.live) && '--live' || '' }}
+      EXTRA: ${{ github.event.schedule == '30 3 * * *' && '--extra' || '' }}
     steps:
       - uses: actions/checkout@v4
       - name: Install Pillow
@@ -32,8 +34,6 @@ jobs:
         run: |
           git config user.name "instagram-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      - name: edtechsalesmaster
-        run: python3 post.py next edtechsalesmaster $MODE --daily
-      - name: thesalesfalcon
-        if: always()
-        run: python3 post.py next thesalesfalcon $MODE --daily
+      - name: Post for every brand
+        # Loops every <brand>/brand.json; brands without a token in ACCOUNTS_JSON are skipped.
+        run: python3 post.py daily $MODE $EXTRA

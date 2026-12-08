@@ -1,0 +1,358 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "h": 1350,
+      "title": "17 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "c17-02.dc.html": {
+      "h": 1350,
+      "title": "17 · 02 Amla",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "c17-03.dc.html": {
+      "h": 1350,
+      "title": "17 · 03 Seasonal fruits",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "c17-04.dc.html": {
+      "h": 1350,
+      "title": "17 · 04 Ghee",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "c17-05.dc.html": {
+      "h": 1350,
+      "title": "17 · 05 Greens & protein",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "c17-06.dc.html": {
+      "h": 1350,
+      "title": "17 · 06 Go easy on",
+      "w": 1080,
+      "x": 5800,
+      "y": 0
+    },
+    "c17-07.dc.html": {
+      "h": 1350,
+      "title": "17 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 0
+    },
+    "c17-08.dc.html": {
+      "h": 1350,
+      "title": "17 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 0
+    },
+    "c18-01.dc.html": {
+      "h": 1350,
+      "title": "18 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 1870
+    },
+    "c18-02.dc.html": {
+      "h": 1350,
+      "title": "18 · 02 While you sleep",
+      "w": 1080,
+      "x": 1160,
+      "y": 1870
+    },
+    "c18-03.dc.html": {
+      "h": 1350,
+      "title": "18 · 03 Late nights",
+      "w": 1080,
+      "x": 2320,
+      "y": 1870
+    },
+    "c18-04.dc.html": {
+      "h": 1350,
+      "title": "18 · 04 Dinacharya",
+      "w": 1080,
+      "x": 3480,
+      "y": 1870
+    },
+    "c18-05.dc.html": {
+      "h": 1350,
+      "title": "18 · 05 Night routine",
+      "w": 1080,
+      "x": 4640,
+      "y": 1870
+    },
+    "c18-06.dc.html": {
+      "h": 1350,
+      "title": "18 · 06 Save",
+      "w": 1080,
+      "x": 5800,
+      "y": 1870
+    },
+    "c18-07.dc.html": {
+      "h": 1350,
+      "title": "18 · 07 Follow",
+      "w": 1080,
+      "x": 6960,
+      "y": 1870
+    },
+    "c19-01.dc.html": {
+      "h": 1350,
+      "title": "19 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 3740
+    },
+    "c19-02.dc.html": {
+      "h": 1350,
+      "title": "19 · 02 Ritucharya",
+      "w": 1080,
+      "x": 1160,
+      "y": 3740
+    },
+    "c19-03.dc.html": {
+      "h": 1350,
+      "title": "19 · 03 Summer",
+      "w": 1080,
+      "x": 2320,
+      "y": 3740
+    },
+    "c19-04.dc.html": {
+      "h": 1350,
+      "title": "19 · 04 Monsoon",
+      "w": 1080,
+      "x": 3480,
+      "y": 3740
+    },
+    "c19-05.dc.html": {
+      "h": 1350,
+      "title": "19 · 05 Winter",
+      "w": 1080,
+      "x": 4640,
+      "y": 3740
+    },
+    "c19-06.dc.html": {
+      "h": 1350,
+      "title": "19 · 06 Switch smartly",
+      "w": 1080,
+      "x": 5800,
+      "y": 3740
+    },
+    "c19-07.dc.html": {
+      "h": 1350,
+      "title": "19 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 3740
+    },
+    "c19-08.dc.html": {
+      "h": 1350,
+      "title": "19 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 3740
+    },
+    "c20-01.dc.html": {
+      "h": 1350,
+      "title": "20 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 5610
+    },
+    "c20-02.dc.html": {
+      "h": 1350,
+      "title": "20 · 02 Fair skin",
+      "w": 1080,
+      "x": 1160,
+      "y": 5610
+    },
+    "c20-03.dc.html": {
+      "h": 1350,
+      "title": "20 · 03 Natural products",
+      "w": 1080,
+      "x": 2320,
+      "y": 5610
+    },
+    "c20-04.dc.html": {
+      "h": 1350,
+      "title": "20 · 04 Haircuts",
+      "w": 1080,
+      "x": 3480,
+      "y": 5610
+    },
+    "c20-05.dc.html": {
+      "h": 1350,
+      "title": "20 · 05 Oily skin",
+      "w": 1080,
+      "x": 4640,
+      "y": 5610
+    },
+    "c20-06.dc.html": {
+      "h": 1350,
+      "title": "20 · 06 Melasma",
+      "w": 1080,
+      "x": 5800,
+      "y": 5610
+    },
+    "c20-07.dc.html": {
+      "h": 1350,
+      "title": "20 · 07 Remember",
+      "w": 1080,
+      "x": 6960,
+      "y": 5610
+    },
+    "c20-08.dc.html": {
+      "h": 1350,
+      "title": "20 · 08 Save",
+      "w": 1080,
+      "x": 8120,
+      "y": 5610
+    },
+    "c20-09.dc.html": {
+      "h": 1350,
+      "title": "20 · 09 Follow",
+      "w": 1080,
+      "x": 9280,
+      "y": 5610
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-15T19:15:37Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "copiedAt": "2026-11-15T19:15:37Z",
+      "namespace": "dr-farsanas-ayur-care",
+      "title": "Dr Farsana's Ayur Care",
+      "version": null
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "t17",
+    "cap17",
+    "t18",
+    "cap18",
+    "t19",
+    "cap19",
+    "t20",
+    "cap20"
+  ],
+  "notes": {
+    "cap17": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #17\nSkin-ഉം മുടിയും ഉള്ളിൽ നിന്നാണ് തുടങ്ങുന്നത്.\n\nAmla, seasonal fruits, ഇലക്കറികൾ, മിതമായ ghee — ഒപ്പം കുറയ്ക്കേണ്ടവ. ഒരു simple plate guide.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #AyurvedicDiet #HealthyEating #Amla #SkinFood #HairFood #KeralaFood #HolisticHealth",
+      "w": 900,
+      "x": 9360,
+      "y": 0
+    },
+    "cap18": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #18\nഏറ്റവും നല്ല beauty treatment ഫ്രീ ആണ് — നല്ല ഉറക്കം.\n\nLate nights dullness, dark circles, hair fall എന്നിവയായി കാണാം. Ayurveda-യിലെ ദിനചര്യയും ഒരു simple night routine-ഉം.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #BeautySleep #Dinacharya #SleepRoutine #HealthySkin #HealthyHair #AyurvedicLifestyle",
+      "w": 900,
+      "x": 8200,
+      "y": 1870
+    },
+    "cap19": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #19\nഒരേ skincare routine വർഷം മുഴുവൻ ഉപയോഗിക്കാറുണ്ടോ?\n\nAyurveda-യിലെ Ritucharya പറയുന്നു — season മാറുമ്പോൾ routine-ഉം മാറണം. വേനൽ, മഴക്കാലം, തണുപ്പുകാലം — ഓരോന്നിനും ലളിതമായ care.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #Ritucharya #SeasonalSkincare #MonsoonCare #SummerSkincare #AyurvedicLifestyle #SkincareMalayalam",
+      "w": 900,
+      "x": 9360,
+      "y": 3740
+    },
+    "cap20": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #20\nഈ beauty myths-ൽ ഏതാണ് നിങ്ങൾ വിശ്വസിച്ചിരുന്നത്? Comment ചെയ്യൂ.\n\nFair skin, natural products, haircuts, oily skin, melasma — 5 common myths, ഒപ്പം facts.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #BeautyMyths #SkincareMyths #MythVsFact #HealthySkin #AyurvedicSkincare #SkincareMalayalam",
+      "w": 900,
+      "x": 10520,
+      "y": 5610
+    },
+    "t17": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#17 Your Plate Shows Up on Your Face — Listicle · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t18": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#18 Sleep: The Free Beauty Treatment — Did You Know? · 7 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    },
+    "t19": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#19 Seasonal Skin Care: Ritucharya Explained — Know Your Skin · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "t20": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#20 Beauty Myths: True or False? — Myth vs Fact · 9 slides",
+      "w": 240,
+      "x": 0,
+      "y": 5310
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c17-02.dc.html",
+    "c17-03.dc.html",
+    "c17-04.dc.html",
+    "c17-05.dc.html",
+    "c17-06.dc.html",
+    "c17-07.dc.html",
+    "c17-08.dc.html",
+    "c18-01.dc.html",
+    "c18-02.dc.html",
+    "c18-03.dc.html",
+    "c18-04.dc.html",
+    "c18-05.dc.html",
+    "c18-06.dc.html",
+    "c18-07.dc.html",
+    "c19-01.dc.html",
+    "c19-02.dc.html",
+    "c19-03.dc.html",
+    "c19-04.dc.html",
+    "c19-05.dc.html",
+    "c19-06.dc.html",
+    "c19-07.dc.html",
+    "c19-08.dc.html",
+    "c20-01.dc.html",
+    "c20-02.dc.html",
+    "c20-03.dc.html",
+    "c20-04.dc.html",
+    "c20-05.dc.html",
+    "c20-06.dc.html",
+    "c20-07.dc.html",
+    "c20-08.dc.html",
+    "c20-09.dc.html"
+  ],
+  "pages": [],
+  "title": "Ayur Care Carousels — Lifestyle & Myths (#17–#20)"
+}

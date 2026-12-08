@@ -1,0 +1,94 @@
+{
+  "title": "Beauty myths",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C20-S01.jpg",
+      "kicker": "Beauty myths",
+      "title": "ഈ *beauty myths*\nനിങ്ങളും\nവിശ്വസിച്ചിരുന്നോ?",
+      "sub": "True or false — swipe ചെയ്ത് നോക്കൂ.",
+      "titleSize": 98
+    },
+    {
+      "type": "myth",
+      "image": "C20-S02.jpg",
+      "title": "True or *False?*",
+      "myth": "Fair skin = healthy skin.",
+      "fact": "Healthy skin-ന് ഒരു നിറമില്ല. Even tone-ഉം glow-ഉം ആണ് പ്രധാനം."
+    },
+    {
+      "type": "myth",
+      "image": "C20-S03.jpg",
+      "title": "True or *False?*",
+      "myth": "Natural products-ന് reaction ഉണ്ടാകില്ല.",
+      "fact": "Natural ingredients-ഉം allergy ഉണ്ടാക്കാം. Patch test നിർബന്ധം."
+    },
+    {
+      "type": "myth",
+      "image": "C20-S04.jpg",
+      "title": "True or *False?*",
+      "myth": "മുടി വെട്ടിയാൽ വേഗം വളരും.",
+      "fact": "മുടി വളരുന്നത് scalp-ൽ നിന്നാണ്. Trim അറ്റം പൊട്ടുന്നത് കുറയ്ക്കും."
+    },
+    {
+      "type": "myth",
+      "title": "True or *False?*",
+      "myth": "Oily skin-ന് moisturiser വേണ്ട.",
+      "fact": "Oily skin-നും light moisturiser വേണം."
+    },
+    {
+      "type": "myth",
+      "image": "C20-S06.jpg",
+      "title": "True or *False?*",
+      "myth": "Melasma ഒറ്റ രാത്രി കൊണ്ട് മാറ്റാം.",
+      "fact": "Melasma-ക്ക് patience-ഉം long-term care-ഉം വേണം."
+    },
+    {
+      "type": "list",
+      "image": "C20-S07.jpg",
+      "focus": "50% 25%",
+      "kicker": "What to remember",
+      "title": "ഇതിൽ ഏതാണ് *നിങ്ങൾ*\nവിശ്വസിച്ചിരുന്നത്?",
+      "items": [
+        {
+          "h": "Healthy > Fair",
+          "t": "നിറമല്ല, skin-ന്റെ ആരോഗ്യം."
+        },
+        {
+          "h": "Test first",
+          "t": "Natural ആയാലും patch test."
+        },
+        {
+          "h": "Be patient",
+          "t": "Quick fixes-ന് പിന്നാലെ പോകരുത്."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "Healthy skin-ന് ഒരു നിറമില്ല."
+        },
+        {
+          "h": "Natural-ഉം reaction ഉണ്ടാക്കാം."
+        },
+        {
+          "h": "Trim മുടി വളർച്ച കൂട്ടില്ല."
+        },
+        {
+          "h": "Oily skin-നും moisturiser."
+        },
+        {
+          "h": "Melasma-ക്ക് patience വേണം."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക."
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

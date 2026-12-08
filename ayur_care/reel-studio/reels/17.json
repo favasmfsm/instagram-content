@@ -1,0 +1,107 @@
+{
+  "title": "Your plate shows on your face",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C17-S01.jpg",
+      "kicker": "Food · Skin & Hair",
+      "title": "നിങ്ങളുടെ *plate*\nമുഖത്ത് കാണാം.",
+      "sub": "Skin-നും മുടിക്കും വേണ്ട ഭക്ഷണ ശീലങ്ങൾ."
+    },
+    {
+      "type": "point",
+      "kicker": "Indian gooseberry",
+      "title": "*Amla*",
+      "body": "Skin-നും മുടിക്കും വേണ്ടി Ayurveda പരമ്പരാഗതമായി ഉപയോഗിക്കുന്ന ഫലം. Vitamin C ധാരാളം.",
+      "tip": "Fresh ആയോ juice ആയോ, മിതമായി."
+    },
+    {
+      "type": "point",
+      "image": "C17-S03.jpg",
+      "kicker": "Seasonal fruits",
+      "title": "*Seasonal* fruits",
+      "body": "ഓരോ കാലത്തും കിട്ടുന്ന പഴങ്ങൾ — മാങ്ങ, പേരക്ക, പപ്പായ, ചക്ക.",
+      "body2": "ഋതുവിനനുസരിച്ചുള്ള ഭക്ഷണമാണ് Ayurveda നിർദ്ദേശിക്കുന്നത്.",
+      "chips": [
+        "Guava",
+        "Papaya",
+        "Mango"
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C17-S04.jpg",
+      "kicker": "Ghee",
+      "title": "*Ghee* — മിതമായി",
+      "body": "ചെറിയ അളവിൽ ghee വരണ്ട Vata skin-ന് നല്ലതാണെന്ന് Ayurveda പറയുന്നു.",
+      "tip": "അളവ് മിതമായി മതി."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "image": "C17-S05.jpg",
+      "kicker": "Basics",
+      "title": "*Greens*, protein & water",
+      "items": [
+        {
+          "h": "ഇലക്കറികൾ",
+          "t": "ചീര, മുരിങ്ങയില — iron-ഉം vitamins-ഉം."
+        },
+        {
+          "h": "Protein",
+          "t": "പരിപ്പ്, പയർ, മുട്ട, മീൻ."
+        },
+        {
+          "h": "വെള്ളം",
+          "t": "ദിവസം മുഴുവൻ ആവശ്യത്തിന്."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "image": "C17-S06.jpg",
+      "kicker": "Go easy on",
+      "title": "ഇവ *കുറയ്ക്കുക*",
+      "items": [
+        {
+          "h": "Fried food",
+          "t": "എണ്ണ കൂടിയ snacks."
+        },
+        {
+          "h": "Too spicy",
+          "t": "അധിക എരിവ് Pitta കൂട്ടാം."
+        },
+        {
+          "h": "Sugar",
+          "t": "Sweets, soft drinks."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "Amla, seasonal fruits."
+        },
+        {
+          "h": "ഇലക്കറികൾ, protein."
+        },
+        {
+          "h": "Ghee — മിതമായി."
+        },
+        {
+          "h": "ആവശ്യത്തിന് വെള്ളം."
+        },
+        {
+          "h": "Fried, spicy, sugary — കുറയ്ക്കുക."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക."
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Sun protection, Ayurveda + modern",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C10-S01.jpg",
+      "focus": "50% 30%",
+      "kicker": "Sun care · Ayurveda + Modern",
+      "title": "വെയിലിൽ നിന്ന്\n*Ayurveda + Modern*\nസംരക്ഷണം",
+      "sub": "പഴയ ശീലങ്ങളും sunscreen-ഉം ഒരുമിച്ച്."
+    },
+    {
+      "type": "point",
+      "image": "C10-S02.jpg",
+      "kicker": "Habit 01",
+      "title": "*Cover* ചെയ്യുക",
+      "body": "Cotton dupatta, കുട, cap, sunglasses — ലളിതവും ഫലപ്രദവുമായ സംരക്ഷണം.",
+      "body2": "Light cotton full sleeves ചൂടും കുറയ്ക്കും.",
+      "chips": [
+        "Umbrella",
+        "Cap",
+        "Dupatta"
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C10-S03.jpg",
+      "kicker": "Habit 02",
+      "title": "*Timing* ശ്രദ്ധിക്കുക",
+      "body": "രാവിലെ 10 മുതൽ വൈകിട്ട് 4 വരെ വെയിൽ ഏറ്റവും ശക്തമാണ്.",
+      "tip": "പുറം ജോലികൾ രാവിലെയോ വൈകിട്ടോ ആക്കുക."
+    },
+    {
+      "type": "point",
+      "image": "C10-S04.jpg",
+      "kicker": "Habit 03 · Pitta care",
+      "title": "Hydration & *cooling foods*",
+      "body": "ഇളനീർ, മോര്, cucumber, തണ്ണിമത്തൻ — ചൂടുകാലത്ത് Pitta തണുപ്പിക്കാൻ Ayurveda നിർദ്ദേശിക്കുന്നു.",
+      "tip": "ആവശ്യത്തിന് വെള്ളം കുടിക്കുക."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "image": "C10-S05.jpg",
+      "kicker": "Habit 04",
+      "title": "*Sunscreen*",
+      "items": [
+        {
+          "h": "SPF 30+",
+          "t": "Broad-spectrum sunscreen തിരഞ്ഞെടുക്കുക."
+        },
+        {
+          "h": "ആവശ്യത്തിന് അളവ്",
+          "t": "മുഖത്തിനും കഴുത്തിനും രണ്ട് വിരൽ നീളം."
+        },
+        {
+          "h": "Reapply",
+          "t": "പുറത്താണെങ്കിൽ 2 മണിക്കൂറിൽ."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "image": "C10-S07.jpg",
+      "kicker": "Together",
+      "title": "ഒരു *simple* sun routine",
+      "items": [
+        {
+          "h": "Morning",
+          "t": "Sunscreen + മോര് / വെള്ളം."
+        },
+        {
+          "h": "Outdoors",
+          "t": "കുട, cap, cotton clothes."
+        },
+        {
+          "h": "Evening",
+          "t": "തണുത്ത വെള്ളത്തിൽ മുഖം കഴുകി light moisturiser."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "10am–4pm വെയിൽ ഒഴിവാക്കുക."
+        },
+        {
+          "h": "കുട, cap, cotton clothes."
+        },
+        {
+          "h": "SPF 30+, രണ്ട് വിരൽ അളവ്."
+        },
+        {
+          "h": "2 മണിക്കൂറിൽ reapply."
+        },
+        {
+          "h": "ഇളനീർ, മോര്, ധാരാളം വെള്ളം."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C10-S07.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

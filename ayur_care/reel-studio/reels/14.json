@@ -1,0 +1,94 @@
+{
+  "title": "Oiling done right",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C14-S01.jpg",
+      "kicker": "Hair oiling · Hair",
+      "title": "Hair *oiling*\nശരിയായാണോ\nചെയ്യുന്നത്?",
+      "sub": "എത്ര, എങ്ങനെ, എത്ര നേരം."
+    },
+    {
+      "type": "point",
+      "image": "C14-S07.jpg",
+      "kicker": "How much",
+      "title": "*എത്ര* എണ്ണ?",
+      "body": "Scalp-ന് 1–2 tablespoon മതി. നീളമുള്ള മുടിക്ക് അറ്റത്ത് കുറച്ച് കൂടി.",
+      "body2": "കൂടുതൽ എണ്ണ കഴുകി കളയാൻ കൂടുതൽ shampoo വേണ്ടിവരും.",
+      "chips": [
+        "1–2 tbsp"
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C14-S05.jpg",
+      "kicker": "Warm or cold?",
+      "title": "*ഇളം ചൂട്* ആണ് നല്ലത്",
+      "body": "എണ്ണ ചെറുതായി ചൂടാക്കിയാൽ എളുപ്പം പടരും. നല്ല ചൂട് scalp പൊള്ളിക്കും.",
+      "tip": "കൈയിൽ തൊട്ട് ചൂട് test ചെയ്യുക."
+    },
+    {
+      "type": "point",
+      "theme": "dark",
+      "kicker": "Gently, with fingertips",
+      "title": "*Massage*",
+      "body": "വിരൽത്തുമ്പ് കൊണ്ട് 5–10 മിനിറ്റ് മൃദുവായി, വട്ടത്തിൽ massage. നഖം കൊണ്ട് ഉരയ്ക്കരുത്.",
+      "tip": "ശക്തമായി ഉരച്ചാൽ മുടി പൊട്ടും.",
+      "tipLabel": "Note"
+    },
+    {
+      "type": "myth",
+      "image": "C14-S05.jpg",
+      "focus": "50% 80%",
+      "myth": "രാത്രി മുഴുവൻ എണ്ണ വെച്ചാലേ ഗുണമുള്ളൂ.",
+      "fact": "പലർക്കും 1–2 മണിക്കൂർ മതി. അധിക എണ്ണ scalp-ൽ അഴുക്ക് കൂട്ടും."
+    },
+    {
+      "type": "list",
+      "image": "C14-S06.jpg",
+      "kicker": "Watch out",
+      "title": "Dandruff ഉണ്ടെങ്കിൽ *ശ്രദ്ധിക്കുക*",
+      "items": [
+        {
+          "h": "Oily flakes",
+          "t": "കട്ടിയുള്ള എണ്ണ dandruff കൂട്ടാം."
+        },
+        {
+          "h": "Less, lighter",
+          "t": "കുറച്ച് എണ്ണ, കുറഞ്ഞ സമയം."
+        },
+        {
+          "h": "Wash well",
+          "t": "എണ്ണ നന്നായി കഴുകി കളയുക."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday hair reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "1–2 tbsp എണ്ണ മതി."
+        },
+        {
+          "h": "ഇളം ചൂട് — നല്ല ചൂട് വേണ്ട."
+        },
+        {
+          "h": "വിരൽത്തുമ്പ് കൊണ്ട് മൃദുവായി massage."
+        },
+        {
+          "h": "1–2 മണിക്കൂർ മതി."
+        },
+        {
+          "h": "Dandruff ഉണ്ടെങ്കിൽ എണ്ണ കുറയ്ക്കുക."
+        }
+      ],
+      "note": "Everyone's hair is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C14-S07.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

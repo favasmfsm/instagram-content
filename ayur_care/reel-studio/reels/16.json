@@ -1,0 +1,103 @@
+{
+  "title": "Dandruff habits",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C16-S01.jpg",
+      "kicker": "Dandruff · Habits",
+      "title": "ഈ *ശീലങ്ങൾ*\ndandruff കൂട്ടും.",
+      "sub": "6 habits — ഒപ്പം better choices."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "image": "C16-S02.jpg",
+      "kicker": "Habit 01 & 02",
+      "title": "Comb & *shampoo*",
+      "items": [
+        {
+          "h": "Comb share ചെയ്യുന്നു",
+          "t": "സ്വന്തം comb മാത്രം; ഇടയ്ക്ക് കഴുകി ഉണക്കുക."
+        },
+        {
+          "h": "Shampoo നന്നായി കഴുകാത്തത്",
+          "t": "ബാക്കിയാകുന്ന shampoo scalp-ൽ irritation ഉണ്ടാക്കും."
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C16-S03.jpg",
+      "kicker": "Habit 03",
+      "title": "Flaky scalp-ൽ\n*കട്ടി എണ്ണ*",
+      "body": "Oily dandruff ഉള്ളപ്പോൾ ധാരാളം എണ്ണ yeast-ന് വളരാൻ സഹായിക്കാം.",
+      "body2": "Better: കുറച്ച്, light ആയ എണ്ണ, കുറഞ്ഞ സമയം.",
+      "chips": [
+        "Less oil",
+        "Light oil"
+      ]
+    },
+    {
+      "type": "point",
+      "kicker": "Habit 04",
+      "title": "*ചൂടുവെള്ളം* തലയിൽ",
+      "body": "നല്ല ചൂടുവെള്ളം scalp വരണ്ടതാക്കി flakes കൂട്ടും.",
+      "tip": "ഇളം ചൂടുവെള്ളം മാത്രം."
+    },
+    {
+      "type": "point",
+      "image": "C16-S05.jpg",
+      "focus": "50% 30%",
+      "kicker": "Habit 05",
+      "title": "Wet hair at *bedtime*",
+      "body": "നനഞ്ഞ മുടിയുമായി ഉറങ്ങിയാൽ ഈർപ്പത്തിൽ yeast വളരാൻ സാധ്യത കൂടും.",
+      "tip": "ഉറങ്ങുന്നതിന് മുൻപ് നന്നായി ഉണക്കുക."
+    },
+    {
+      "type": "list",
+      "kicker": "Habit 06",
+      "title": "*Stress*-ഉം ഒരു കാരണം",
+      "items": [
+        {
+          "h": "Stress",
+          "t": "Stress കൂടുമ്പോൾ dandruff flare ആകാം."
+        },
+        {
+          "h": "Sleep",
+          "t": "നല്ല ഉറക്കം scalp-നും നല്ലത്."
+        },
+        {
+          "h": "Unwind",
+          "t": "നടത്തം, pranayama, hobbies."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday hair reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "സ്വന്തം comb മാത്രം."
+        },
+        {
+          "h": "Shampoo നന്നായി കഴുകി കളയുക."
+        },
+        {
+          "h": "ഇളം ചൂടുവെള്ളം."
+        },
+        {
+          "h": "നനഞ്ഞ മുടിയുമായി ഉറങ്ങരുത്."
+        },
+        {
+          "h": "Stress-ഉം ഉറക്കവും ശ്രദ്ധിക്കുക."
+        }
+      ],
+      "note": "Everyone's hair is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C16-S07.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

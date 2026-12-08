@@ -1,0 +1,8 @@
+{
+  "account": "edtechsalesmaster",
+  "name": "EdTech Sales Master",
+  "ideas_csv": "carousel-ideas.csv",
+  "formats": {
+    "carousel": {"dir": ".", "slides": "png/*.png", "caption": "caption.txt", "daily": true}
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "title": "Melasma triggers in daily life",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C08-S01.jpg",
+      "kicker": "Melasma · Triggers",
+      "title": "Melasma കൂട്ടുന്ന\n*daily habits*",
+      "sub": "ഇവ നിങ്ങളുടെ ദിവസത്തിലും ഉണ്ടാകാം."
+    },
+    {
+      "type": "point",
+      "image": "C08-S02.jpg",
+      "kicker": "Trigger 01",
+      "title": "Car *window*-ലൂടെ വെയിൽ",
+      "body": "Glass-ലൂടെ UVA rays കടക്കും. Drive ചെയ്യുമ്പോഴും skin-ൽ വെയിൽ കൊള്ളുന്നു.",
+      "body2": "Car-ലും sunscreen-ഉം sleeve-ഉം.",
+      "chips": [
+        "Driving",
+        "Window seat"
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C08-S03.jpg",
+      "kicker": "Trigger 02",
+      "title": "അടുക്കളയിലെ *ചൂട്*",
+      "body": "ചൂടും Melasma patches കൂട്ടാം എന്നാണ് പഠനങ്ങൾ സൂചിപ്പിക്കുന്നത്.",
+      "tip": "Exhaust fan, ventilation, ഇടയ്ക്ക് മുഖം തണുപ്പിക്കുക."
+    },
+    {
+      "type": "point",
+      "image": "C08-S04.jpg",
+      "kicker": "Trigger 03 · Emerging research",
+      "title": "Screens & *light*",
+      "body": "Phone, laptop light Melasma-യെ ബാധിക്കുമോ എന്ന് പഠനങ്ങൾ നടക്കുന്നു. തെളിവ് ഇപ്പോഴും പരിമിതമാണ്.",
+      "tip": "Tinted sunscreen visible light-ൽ നിന്ന് സംരക്ഷണം നൽകാം."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "image": "C08-S05.jpg",
+      "kicker": "Trigger 04 & 05",
+      "title": "Stress & *hormones*",
+      "items": [
+        {
+          "h": "Stress",
+          "t": "Stress pigmentation കൂട്ടാൻ സാധ്യതയുണ്ട്."
+        },
+        {
+          "h": "Hormonal changes",
+          "t": "Pregnancy, pills, thyroid മാറ്റങ്ങൾ."
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C08-S06.jpg",
+      "kicker": "Trigger 06",
+      "title": "*Harsh* scrubbing",
+      "body": "Patches ഉരച്ച് കളയാൻ ശ്രമിക്കുന്നത് skin irritate ചെയ്ത് pigmentation കൂട്ടും.",
+      "body2": "Gentle cleanser, soft towel — ഒപ്പിയെടുക്കുക.",
+      "chips": [
+        "Scrubs",
+        "Rough towels",
+        "DIY peels"
+      ]
+    },
+    {
+      "type": "list",
+      "image": "C08-S07.jpg",
+      "kicker": "Small fixes",
+      "title": "ചെറിയ *മാറ്റങ്ങൾ*",
+      "items": [
+        {
+          "h": "Sunscreen",
+          "t": "വീട്ടിലും car-ലും — 2 മണിക്കൂറിൽ reapply."
+        },
+        {
+          "h": "Cool down",
+          "t": "ചൂടിൽ നിന്ന് ഇടവേള."
+        },
+        {
+          "h": "Be gentle",
+          "t": "Scrub വേണ്ട; മൃദുവായി കഴുകുക."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "Car-ലും വീട്ടിലും sunscreen."
+        },
+        {
+          "h": "അടുക്കളയിൽ നല്ല ventilation."
+        },
+        {
+          "h": "Tinted sunscreen visible light-ന്."
+        },
+        {
+          "h": "Stress-ഉം ഉറക്കവും ശ്രദ്ധിക്കുക."
+        },
+        {
+          "h": "Scrub വേണ്ട; മൃദുവായി കഴുകുക."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C08-S08.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "h": 1350,
+      "title": "07 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "c07-02.dc.html": {
+      "h": 1350,
+      "title": "07 · 02 What is it",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "c07-03.dc.html": {
+      "h": 1350,
+      "title": "07 · 03 Causes",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "c07-04.dc.html": {
+      "h": 1350,
+      "title": "07 · 04 Sunscreen mistake",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "c07-05.dc.html": {
+      "h": 1350,
+      "title": "07 · 05 Myth vs fact",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "c07-06.dc.html": {
+      "h": 1350,
+      "title": "07 · 06 Why it returns",
+      "w": 1080,
+      "x": 5800,
+      "y": 0
+    },
+    "c07-07.dc.html": {
+      "h": 1350,
+      "title": "07 · 07 Routine",
+      "w": 1080,
+      "x": 6960,
+      "y": 0
+    },
+    "c07-08.dc.html": {
+      "h": 1350,
+      "title": "07 · 08 Save",
+      "w": 1080,
+      "x": 8120,
+      "y": 0
+    },
+    "c07-09.dc.html": {
+      "h": 1350,
+      "title": "07 · 09 Follow",
+      "w": 1080,
+      "x": 9280,
+      "y": 0
+    },
+    "c08-01.dc.html": {
+      "h": 1350,
+      "title": "08 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 1870
+    },
+    "c08-02.dc.html": {
+      "h": 1350,
+      "title": "08 · 02 Car window",
+      "w": 1080,
+      "x": 1160,
+      "y": 1870
+    },
+    "c08-03.dc.html": {
+      "h": 1350,
+      "title": "08 · 03 Kitchen heat",
+      "w": 1080,
+      "x": 2320,
+      "y": 1870
+    },
+    "c08-04.dc.html": {
+      "h": 1350,
+      "title": "08 · 04 Screens",
+      "w": 1080,
+      "x": 3480,
+      "y": 1870
+    },
+    "c08-05.dc.html": {
+      "h": 1350,
+      "title": "08 · 05 Stress & hormones",
+      "w": 1080,
+      "x": 4640,
+      "y": 1870
+    },
+    "c08-06.dc.html": {
+      "h": 1350,
+      "title": "08 · 06 Scrubbing",
+      "w": 1080,
+      "x": 5800,
+      "y": 1870
+    },
+    "c08-07.dc.html": {
+      "h": 1350,
+      "title": "08 · 07 Small fixes",
+      "w": 1080,
+      "x": 6960,
+      "y": 1870
+    },
+    "c08-08.dc.html": {
+      "h": 1350,
+      "title": "08 · 08 Save",
+      "w": 1080,
+      "x": 8120,
+      "y": 1870
+    },
+    "c08-09.dc.html": {
+      "h": 1350,
+      "title": "08 · 09 Follow",
+      "w": 1080,
+      "x": 9280,
+      "y": 1870
+    },
+    "c09-01.dc.html": {
+      "h": 1350,
+      "title": "09 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 3740
+    },
+    "c09-02.dc.html": {
+      "h": 1350,
+      "title": "09 · 02 The process",
+      "w": 1080,
+      "x": 1160,
+      "y": 3740
+    },
+    "c09-03.dc.html": {
+      "h": 1350,
+      "title": "09 · 03 A defence",
+      "w": 1080,
+      "x": 2320,
+      "y": 3740
+    },
+    "c09-04.dc.html": {
+      "h": 1350,
+      "title": "09 · 04 Timeline",
+      "w": 1080,
+      "x": 3480,
+      "y": 3740
+    },
+    "c09-05.dc.html": {
+      "h": 1350,
+      "title": "09 · 05 No scrubbing",
+      "w": 1080,
+      "x": 4640,
+      "y": 3740
+    },
+    "c09-06.dc.html": {
+      "h": 1350,
+      "title": "09 · 06 Save",
+      "w": 1080,
+      "x": 5800,
+      "y": 3740
+    },
+    "c09-07.dc.html": {
+      "h": 1350,
+      "title": "09 · 07 Follow",
+      "w": 1080,
+      "x": 6960,
+      "y": 3740
+    },
+    "c10-01.dc.html": {
+      "h": 1350,
+      "title": "10 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 5610
+    },
+    "c10-02.dc.html": {
+      "h": 1350,
+      "title": "10 · 02 Cover up",
+      "w": 1080,
+      "x": 1160,
+      "y": 5610
+    },
+    "c10-03.dc.html": {
+      "h": 1350,
+      "title": "10 · 03 Timing",
+      "w": 1080,
+      "x": 2320,
+      "y": 5610
+    },
+    "c10-04.dc.html": {
+      "h": 1350,
+      "title": "10 · 04 Cooling foods",
+      "w": 1080,
+      "x": 3480,
+      "y": 5610
+    },
+    "c10-05.dc.html": {
+      "h": 1350,
+      "title": "10 · 05 Sunscreen",
+      "w": 1080,
+      "x": 4640,
+      "y": 5610
+    },
+    "c10-06.dc.html": {
+      "h": 1350,
+      "title": "10 · 06 Routine",
+      "w": 1080,
+      "x": 5800,
+      "y": 5610
+    },
+    "c10-07.dc.html": {
+      "h": 1350,
+      "title": "10 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 5610
+    },
+    "c10-08.dc.html": {
+      "h": 1350,
+      "title": "10 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 5610
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-15T19:12:27Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "copiedAt": "2026-11-15T19:12:27Z",
+      "namespace": "dr-farsanas-ayur-care",
+      "title": "Dr Farsana's Ayur Care",
+      "version": null
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "t07",
+    "cap07",
+    "t08",
+    "cap08",
+    "t09",
+    "cap09",
+    "t10",
+    "cap10"
+  ],
+  "notes": {
+    "cap07": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #7\nകവിളിലും നെറ്റിയിലും brown patches? ഇത് Melasma ആകാം.\n\nSun, hormones, heat — triggers അറിഞ്ഞാൽ care എളുപ്പമാകും. Quick fixes അല്ല, patience-ഉം expert guidance-ഉം ആണ് വേണ്ടത്.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #Melasma #Pigmentation #DarkPatches #Sunscreen #AyurvedicSkincare #SkincareMalayalam #KeralaSkincare",
+      "w": 900,
+      "x": 10520,
+      "y": 0
+    },
+    "cap08": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #8\nMelasma triggers നിങ്ങളുടെ ദിവസത്തിൽ ഒളിഞ്ഞിരിപ്പുണ്ടാകാം.\n\nCar window, അടുക്കളയിലെ ചൂട്, stress, harsh scrubbing — ചെറിയ മാറ്റങ്ങൾ വലിയ വ്യത്യാസം ഉണ്ടാക്കും.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #Melasma #MelasmaTriggers #Pigmentation #SunProtection #AyurvedicSkincare #SkincareMalayalam",
+      "w": 900,
+      "x": 10520,
+      "y": 1870
+    },
+    "cap09": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #9\nTan എന്നത് skin-ന്റെ ഒരു defence ആണെന്ന് അറിയാമോ?\n\nUV → melanin → tan. എങ്ങനെ ഉണ്ടാകുന്നു, എത്ര നാൾ നിൽക്കും, എന്തുകൊണ്ട് scrub ചെയ്യരുത് — എല്ലാം ഇവിടെ.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #Tan #SunTan #DTan #SunProtection #SkinScience #AyurvedicSkincare #SkincareMalayalam",
+      "w": 900,
+      "x": 8200,
+      "y": 3740
+    },
+    "cap10": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #10\nSunscreen മാത്രം മതിയോ? Ayurveda-യുടെ പഴയ ശീലങ്ങളും കൂടെ ചേർക്കാം.\n\nCover ചെയ്യുക, timing ശ്രദ്ധിക്കുക, Pitta തണുപ്പിക്കുന്ന ഭക്ഷണം, പിന്നെ sunscreen — traditional-ഉം modern-ഉം ഒരുമിച്ച്.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #SunProtection #Sunscreen #Ritucharya #Pitta #SummerSkincare #AyurvedicSkincare #SkincareMalayalam",
+      "w": 900,
+      "x": 9360,
+      "y": 5610
+    },
+    "t07": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#7 What Is Melasma, Really? — Problem → Solution · 9 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t08": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#8 Melasma Triggers Hiding in Your Daily Life — Listicle · 9 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    },
+    "t09": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#9 How Tanning Actually Happens — Did You Know? · 7 slides",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "t10": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#10 Sun Protection the Ayurvedic + Modern Way — Step-by-Step · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 5310
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c07-02.dc.html",
+    "c07-03.dc.html",
+    "c07-04.dc.html",
+    "c07-05.dc.html",
+    "c07-06.dc.html",
+    "c07-07.dc.html",
+    "c07-08.dc.html",
+    "c07-09.dc.html",
+    "c08-01.dc.html",
+    "c08-02.dc.html",
+    "c08-03.dc.html",
+    "c08-04.dc.html",
+    "c08-05.dc.html",
+    "c08-06.dc.html",
+    "c08-07.dc.html",
+    "c08-08.dc.html",
+    "c08-09.dc.html",
+    "c09-01.dc.html",
+    "c09-02.dc.html",
+    "c09-03.dc.html",
+    "c09-04.dc.html",
+    "c09-05.dc.html",
+    "c09-06.dc.html",
+    "c09-07.dc.html",
+    "c10-01.dc.html",
+    "c10-02.dc.html",
+    "c10-03.dc.html",
+    "c10-04.dc.html",
+    "c10-05.dc.html",
+    "c10-06.dc.html",
+    "c10-07.dc.html",
+    "c10-08.dc.html"
+  ],
+  "pages": [],
+  "title": "Ayur Care Carousels — Tan & Pigmentation (#7–#10)"
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<title>16 · 08 Follow</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;family=Manjari:wght@400;700&amp;family=Noto+Sans+Malayalam:wght@400;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap">
+<style>
+body{margin:0}
+:root{--forest-900:#234b35;--botanical-600:#477a50;--sage-400:#8baf83;--mint-100:#dcebdd;--green-white-50:#f3f7ef;--sand-300:#d5b78d;--white:#ffffff;--ink:#344238;--muted-green:#e8efe5;
+--surface-page:#f3f7ef;--surface-card:#ffffff;--surface-panel:#dcebdd;--surface-quiet:#e8efe5;--surface-dark:#234b35;--text-headline:#234b35;--text-body:#344238;--text-emphasis:#477a50;--text-on-dark:#f3f7ef;--highlight:#d5b78d;--photo-scrim:rgba(35,75,53,.62);
+--font-display:"Playfair Display","Manjari","Noto Sans Malayalam",Georgia,serif;--font-sans:"DM Sans","Noto Sans Malayalam",system-ui,sans-serif;--font-malayalam:"Manjari","Noto Sans Malayalam","DM Sans",sans-serif;
+--space-1:8px;--space-2:16px;--space-3:24px;--space-4:40px;--space-5:64px;--space-safe:88px;--radius-sm:12px;--radius-md:28px;--radius-lg:48px;--radius-pill:999px;--shadow-card:0 18px 48px rgba(35,75,53,.14)}
+.ac-slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--surface-page);color:var(--text-body);font-family:var(--font-sans);box-sizing:border-box;-webkit-font-smoothing:antialiased}
+.ac-slide *,.ac-slide *::before,.ac-slide *::after{box-sizing:border-box}
+.ac-slide h1,.ac-slide h2,.ac-slide h3,.ac-slide p,.ac-slide ul,.ac-slide ol{margin:0;padding:0}
+.ac-slide--mint{background:var(--surface-panel)}
+.ac-slide--dark{background:var(--surface-dark);color:var(--text-on-dark)}
+.hook-title{font:600 96px/1.12 var(--font-display);letter-spacing:-.01em;color:var(--text-headline)}
+.slide-title{font:600 68px/1.18 var(--font-display);color:var(--text-headline)}
+.card-title{font:600 44px/1.25 var(--font-display);color:var(--text-headline)}
+.numeral{font:500 88px/1 var(--font-display);color:var(--text-emphasis)}
+.body-lg{font:400 36px/1.55 var(--font-sans)}
+.body{font:400 30px/1.6 var(--font-sans)}
+.label{font:700 22px/1.3 var(--font-sans);letter-spacing:.14em}
+.button{font:500 28px/1.2 var(--font-sans)}
+.ml-headline{font:700 80px/1.3 var(--font-malayalam);color:var(--text-headline)}
+.ml-body{font:400 32px/1.7 var(--font-malayalam)}
+.ac-slide em{font-style:italic;color:var(--text-emphasis)}
+.ac-slide--dark .slide-title,.ac-slide--dark .card-title{color:var(--text-on-dark)}
+.ac-slide--dark em{color:var(--highlight)}
+.ac-slide--dark .numeral{color:var(--highlight)}
+.ac-eyebrow{display:inline-block;text-transform:uppercase;color:var(--text-emphasis);margin-bottom:var(--space-3)}
+.ac-slide--dark .ac-eyebrow{color:var(--highlight)}
+.ac-top{position:absolute;top:56px;left:88px;right:88px;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.ac-brand{text-transform:uppercase;color:var(--text-headline)}
+.ac-count{color:var(--text-emphasis)}
+.ac-slide--dark .ac-brand,.ac-on-dark .ac-brand{color:var(--text-on-dark)}
+.ac-slide--dark .ac-count,.ac-on-dark .ac-count{color:var(--highlight)}
+.ac-swipe{position:absolute;right:88px;bottom:64px;display:flex;align-items:center;gap:16px;color:var(--text-on-dark);z-index:3}
+.ac-swipe svg{width:56px;height:24px}
+.ac-swipe path{stroke:currentColor;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.ac-photo{position:relative;overflow:hidden;background:var(--sage-400)}
+.ac-photo .ac-leaf{position:absolute;width:70%;height:70%;right:-8%;bottom:-10%}
+.ac-photo .ac-leaf path{fill:var(--mint-100);opacity:.55}
+.ac-photo .ac-leaf .vein{fill:none;stroke:var(--sage-400);stroke-width:6;opacity:1}
+.ac-photo--dark{background:var(--forest-900)}
+.ac-photo--dark .ac-leaf path{fill:var(--botanical-600);opacity:.7}
+.ac-photo--dark .ac-leaf .vein{stroke:var(--forest-900)}
+.ac-photo-note{position:absolute;left:32px;top:32px;max-width:70%;background:var(--surface-card);color:var(--text-headline);border-radius:12px;padding:14px 20px;font:600 20px/1.35 var(--font-sans);z-index:2}
+.ac-photo-note::before{content:"PHOTO  ";letter-spacing:.14em;color:var(--text-emphasis)}
+.ac-fill{position:absolute;inset:0}
+.ac-scrim{position:absolute;inset:0;background:linear-gradient(to top,var(--photo-scrim) 0%,var(--photo-scrim) 38%,rgba(35,75,53,0) 78%);z-index:1}
+.ac-hook{position:absolute;left:88px;right:88px;bottom:170px;z-index:2;color:var(--text-on-dark)}
+.ac-hook .hook-title{color:var(--text-on-dark);margin-bottom:40px}
+.ac-hook em{color:var(--highlight)}
+.ac-hook .ac-eyebrow{color:var(--highlight)}
+.ac-logo{position:absolute;top:44px;left:88px;width:140px;height:140px;border-radius:50%;z-index:3;object-fit:cover;display:block}
+.ac-fill .ac-photo-note{left:auto;right:88px;top:56px;max-width:520px}
+.ac-side{position:absolute;inset:0;display:grid;grid-template-columns:1fr 420px}
+.ac-top--narrow{right:508px}
+.ac-side .ac-photo{height:100%;border-radius:48px 0 0 48px}
+.ac-side .ac-photo-note{top:auto;bottom:40px}
+.ac-side-text{padding:200px 64px 140px 88px;display:flex;flex-direction:column}
+.ac-side-text .slide-title{margin-bottom:40px}
+.ac-rule{width:96px;height:6px;background:var(--highlight);border-radius:999px;margin:40px 0}
+.ac-tags{display:flex;flex-wrap:wrap;gap:16px;margin-top:auto}
+.ac-tag{background:var(--surface-panel);color:var(--text-headline);border-radius:999px;padding:14px 26px;font:500 26px/1.2 var(--font-sans)}
+.ac-bottom-text{position:absolute;top:200px;left:88px;right:88px}
+.ac-bottom-text .slide-title{margin-bottom:40px}
+.ac-bottom-photo{position:absolute;left:0;right:0;bottom:0;height:38%;border-radius:48px 48px 0 0}
+.ac-callout{display:inline-flex;gap:16px;align-items:baseline;margin-top:40px;padding:22px 30px;background:var(--surface-card);border-radius:28px;color:var(--text-headline)}
+.ac-callout strong{color:var(--text-emphasis)}
+.ac-band{position:absolute;top:0;left:0;right:0;height:30%;border-radius:0 0 48px 48px}
+.ac-list-wrap{position:absolute;top:33%;left:88px;right:88px;bottom:120px;display:flex;flex-direction:column}
+.ac-list-wrap .slide-title{margin-bottom:40px;font-size:60px}
+.ac-list{list-style:none;display:flex;flex-direction:column;gap:24px}
+.ac-list li{display:grid;grid-template-columns:96px 1fr;gap:24px;align-items:start;padding-bottom:24px;border-bottom:2px solid var(--muted-green)}
+.ac-list li:last-child{border-bottom:0}
+.ac-list .numeral{font-size:56px;padding-top:4px}
+.ac-list h3{font:700 32px/1.3 var(--font-sans);color:var(--text-headline);margin-bottom:4px}
+.ac-list p{font-size:28px;line-height:1.5}
+.ac-card-float{position:absolute;left:88px;right:88px;bottom:120px;background:var(--surface-card);border-radius:28px;padding:64px 64px 40px;box-shadow:var(--shadow-card);z-index:2}
+.ac-card-float .card-title{font-size:64px}
+.ac-card-float .ac-latin{font:italic 500 30px/1.3 var(--font-display);color:var(--text-emphasis);margin:6px 0 24px}
+.ac-card-float .body{margin-bottom:24px}
+.ac-note{display:flex;gap:16px;align-items:center;padding-top:24px;border-top:2px solid var(--muted-green);font:500 24px/1.4 var(--font-sans);color:var(--text-headline)}
+.ac-note::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--highlight);flex:none}
+.ac-steps-wrap{position:absolute;top:200px;left:88px;width:560px;bottom:120px;display:flex;flex-direction:column}
+.ac-steps-wrap .slide-title{margin-bottom:64px;font-size:64px}
+.ac-arch{position:absolute;right:88px;top:260px;width:300px;height:760px;border-radius:999px 999px 28px 28px}
+.ac-steps{list-style:none;display:flex;flex-direction:column;gap:40px}
+.ac-steps li{display:grid;grid-template-columns:88px 1fr;gap:16px}
+.ac-steps .numeral{font-size:52px}
+.ac-steps h3{font:600 34px/1.35 var(--font-sans);color:var(--text-on-dark)}
+.ac-steps p{font-size:26px;line-height:1.5;color:var(--mint-100)}
+.ac-table{position:absolute;top:400px;left:88px;right:88px;display:flex;flex-direction:column;gap:24px}
+.ac-trow{display:grid;grid-template-columns:300px 1fr;gap:32px;padding:32px 0;border-top:2px solid var(--botanical-600)}
+.ac-trow .card-title{color:var(--highlight)}
+.ac-tcell{display:grid;grid-template-columns:170px 1fr;row-gap:10px;column-gap:16px;align-items:baseline}
+.ac-tcell .label{color:var(--sage-400)}
+.ac-tcell span.v{font:400 28px/1.45 var(--font-sans);color:var(--text-on-dark)}
+.ac-tablehead{position:absolute;top:200px;left:88px;right:88px}
+.ac-save-head{position:absolute;top:170px;left:88px;right:360px}
+.ac-save-head .ml-headline{font-size:60px;line-height:1.3}
+.ac-save-photo{position:absolute;top:150px;right:88px;width:260px;height:260px;border-radius:50%}
+.ac-save-photo .ac-photo-note{left:24px;top:96px;max-width:210px;font-size:18px}
+.ac-save-card{position:absolute;left:88px;right:88px;top:540px;bottom:140px;background:var(--surface-card);border-radius:28px;padding:40px 64px}
+.ac-checks{list-style:none;display:flex;flex-direction:column}
+.ac-checks li{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start;padding:16px 0;border-bottom:2px solid var(--muted-green);color:var(--text-body)}
+.ac-checks li:last-child{border-bottom:0}
+.ac-check{width:40px;height:40px;border-radius:50%;background:var(--botanical-600);display:grid;place-items:center;margin-top:6px}
+.ac-check svg{width:22px;height:22px}
+.ac-check path{fill:none;stroke:var(--white);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ac-save-cue{position:absolute;left:88px;bottom:64px;display:flex;gap:16px;align-items:center;color:var(--text-headline)}
+.ac-save-cue svg{width:30px;height:34px}
+.ac-save-cue path{fill:var(--botanical-600)}
+.ac-disclaim{position:absolute;right:88px;bottom:70px;font:400 22px/1.3 var(--font-sans);color:var(--text-body);max-width:520px;text-align:right}
+.ac-strip{position:absolute;top:0;left:0;right:0;height:26%}
+.ac-compare-wrap{position:absolute;top:30%;left:88px;right:88px;bottom:110px;display:flex;flex-direction:column}
+.ac-compare-wrap .slide-title{margin-bottom:40px;font-size:60px}
+.ac-compare{display:grid;grid-template-columns:1fr 1fr;gap:24px;flex:1}
+.ac-col{border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:40px}
+.ac-col--myth{background:var(--surface-quiet)}
+.ac-col--fact{background:var(--surface-dark);color:var(--text-on-dark)}
+.ac-col-head{display:flex;align-items:center;gap:16px;text-transform:uppercase;color:var(--text-headline)}
+.ac-col--fact .ac-col-head{color:var(--highlight)}
+.ac-col-head svg{width:32px;height:32px}
+.ac-col-head path{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ac-col p{font-size:34px;line-height:1.55}
+.ac-col--myth p{text-decoration:line-through;text-decoration-color:var(--sage-400);text-decoration-thickness:3px}
+.ac-col p + p{padding-top:40px;border-top:2px solid var(--muted-green)}
+.ac-col--fact p + p{border-top-color:var(--botanical-600)}
+.ac-final{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 88px}
+.ac-final .ac-logo-big{width:280px;height:280px;border-radius:50%;margin-bottom:64px;object-fit:cover;display:block}
+.ac-final .ml-headline{font-size:64px;max-width:820px}
+.ac-final .ac-sub{font:400 40px/1.5 var(--font-malayalam);color:var(--text-emphasis);margin:24px 0 64px}
+.ac-pill{display:inline-flex;align-items:center;gap:16px;background:var(--botanical-600);color:var(--white);border-radius:999px;padding:26px 56px}
+.ac-final-sign{position:absolute;left:0;right:0;bottom:88px;text-align:center}
+.ac-final-sign .name{font:600 30px/1.3 var(--font-display);color:var(--text-headline)}
+.ac-final-sign .tag{text-transform:uppercase;color:var(--text-emphasis);margin-top:8px;display:block}
+</style>
+</helmet>
+<div class="ac-slide ">
+<div class="ac-final"><img class="ac-logo-big" src="/_blob/210777ed7a1e05995eb203c23c134bb2" alt="Dr Farsana's Ayur Care logo"><h2 class="ml-headline">ഇനി ഈ Page വീണ്ടും കണ്ടെന്ന് വരില്ല.</h2><p class="ac-sub">Follow ചെയ്ത് വെച്ചോളൂ.</p><span class="ac-pill button">Follow ചെയ്യൂ</span></div><div class="ac-final-sign"><div class="name">Dr Farsana's Ayur Care</div><span class="label tag">Skin. Hair. Ayurveda.</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

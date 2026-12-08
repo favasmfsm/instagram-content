@@ -1,0 +1,286 @@
+{
+ "31-01": {
+  "q": "diya oil lamp dark",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "31-02": {
+  "q": "woman washing face",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "31-03": {
+  "q": "foot massage oil",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "31-04": {
+  "q": "rice porridge bowl",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "32-06": {
+  "same": "31-04"
+ },
+ "31-05": {
+  "q": "phone bedside table night",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "31-06": {
+  "q": "turmeric milk",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "31-07": {
+  "q": "oil in small bowl",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "37-04": {
+  "same": "31-07"
+ },
+ "32-01": {
+  "q": "kerala rain",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "32-02": {
+  "q": "raindrops green leaf",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "32-03": {
+  "q": "rainy window",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "32-07": {
+  "same": "32-03"
+ },
+ "32-04": {
+  "q": "hair towel wrap",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "39-04": {
+  "same": "32-04"
+ },
+ "32-05": {
+  "q": "hair oil bottle",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "35-02": {
+  "q": "wooden comb",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "39-06": {
+  "same": "35-02"
+ },
+ "39-07": {
+  "same": "35-02"
+ },
+ "33-01": {
+  "q": "indian woman natural skin portrait",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "33-02": {
+  "q": "woman face skin close up",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "33-03": {
+  "same": "33-02"
+ },
+ "33-04": {
+  "same": "33-02"
+ },
+ "33-05": {
+  "same": "33-02"
+ },
+ "33-07": {
+  "q": "skincare jar mirror",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "34-01": {
+  "q": "turmeric face pack",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "34-07": {
+  "same": "34-01"
+ },
+ "34-02": {
+  "q": "gram flour bowl",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "34-03": {
+  "q": "turmeric powder",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "34-05": {
+  "q": "lemon",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "38-05": {
+  "same": "34-05"
+ },
+ "34-06": {
+  "q": "woman applying face mask",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "35-01": {
+  "q": "hair loss brush",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "35-03": {
+  "q": "scalp hair parting",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "35-05": {
+  "same": "35-03"
+ },
+ "39-02": {
+  "same": "35-03"
+ },
+ "35-04": {
+  "q": "indian gooseberry",
+  "n": 20,
+  "orientation": "landscape"
+ },
+ "35-07": {
+  "q": "healthy food spinach nuts seeds",
+  "n": 20,
+  "orientation": "landscape"
+ },
+ "35-06": {
+  "q": "braid dark hair",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "36-01": {
+  "q": "copper water jug",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "36-02": {
+  "q": "glass of water",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "36-03": {
+  "same": "36-02"
+ },
+ "36-04": {
+  "q": "herbal tea glasses",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "36-07": {
+  "same": "36-04"
+ },
+ "36-05": {
+  "q": "banana leaf meal kerala",
+  "n": 20
+ },
+ "40-01": {
+  "same": "36-05"
+ },
+ "40-07": {
+  "same": "36-05"
+ },
+ "37-01": {
+  "q": "amber dropper bottle herbs",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "37-03": {
+  "same": "37-01"
+ },
+ "37-07": {
+  "same": "37-01"
+ },
+ "37-02": {
+  "q": "dried herbs roots bowl",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "37-05": {
+  "q": "neem aloe vera leaves",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "38-01": {
+  "q": "bare feet floor",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "38-02": {
+  "q": "dry skin elbow",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "38-03": {
+  "q": "body oil massage legs",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "38-04": {
+  "q": "sugar scrub jar",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "38-06": {
+  "q": "foot soak bowl",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "39-01": {
+  "q": "woman long dark hair back",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "39-03": {
+  "q": "hair washing water",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "39-05": {
+  "q": "henna powder",
+  "n": 20,
+  "orientation": "portrait"
+ },
+ "40-02": {
+  "q": "vegetable stew bowl",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "40-03": {
+  "q": "tender coconut",
+  "orientation": "portrait",
+  "n": 20
+ },
+ "40-04": {
+  "q": "lentils bowl",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "40-06": {
+  "q": "chips and soda",
+  "orientation": "landscape",
+  "n": 20
+ },
+ "38-07": {
+  "same": "38-04"
+ }
+}

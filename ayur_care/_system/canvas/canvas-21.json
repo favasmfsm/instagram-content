@@ -1,0 +1,275 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-18T13:10:00Z"
+  },
+  "title": "Ayur Care Carousels — Daily Rituals (#21–#23)",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 01 Hook"
+    },
+    "c21-02.dc.html": {
+      "x": 1160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 02 Skin"
+    },
+    "c21-03.dc.html": {
+      "x": 2320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 03 Hair"
+    },
+    "c21-04.dc.html": {
+      "x": 3480,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 04 Digestion"
+    },
+    "c21-05.dc.html": {
+      "x": 4640,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 05 Sleep & energy"
+    },
+    "c21-06.dc.html": {
+      "x": 5800,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 06 Your result"
+    },
+    "c21-07.dc.html": {
+      "x": 6960,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 07 Save"
+    },
+    "c21-08.dc.html": {
+      "x": 8120,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "21 · 08 Follow"
+    },
+    "c22-01.dc.html": {
+      "x": 0,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 01 Hook"
+    },
+    "c22-02.dc.html": {
+      "x": 1160,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 02 Warm water"
+    },
+    "c22-03.dc.html": {
+      "x": 2320,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 03 Tongue scraping"
+    },
+    "c22-04.dc.html": {
+      "x": 3480,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 04 Oil pulling"
+    },
+    "c22-05.dc.html": {
+      "x": 4640,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 05 Face massage"
+    },
+    "c22-06.dc.html": {
+      "x": 5800,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 06 Sunlight & breath"
+    },
+    "c22-07.dc.html": {
+      "x": 6960,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 07 Save"
+    },
+    "c22-08.dc.html": {
+      "x": 8120,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "22 · 08 Follow"
+    },
+    "c23-01.dc.html": {
+      "x": 0,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 01 Hook"
+    },
+    "c23-02.dc.html": {
+      "x": 1160,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 02 Turmeric"
+    },
+    "c23-03.dc.html": {
+      "x": 2320,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 03 Fenugreek"
+    },
+    "c23-04.dc.html": {
+      "x": 3480,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 04 Coconut oil"
+    },
+    "c23-05.dc.html": {
+      "x": 4640,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 05 Curry leaves"
+    },
+    "c23-06.dc.html": {
+      "x": 5800,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 06 Rice water & ghee"
+    },
+    "c23-07.dc.html": {
+      "x": 6960,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 07 Save"
+    },
+    "c23-08.dc.html": {
+      "x": 8120,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "23 · 08 Follow"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c21-02.dc.html",
+    "c21-03.dc.html",
+    "c21-04.dc.html",
+    "c21-05.dc.html",
+    "c21-06.dc.html",
+    "c21-07.dc.html",
+    "c21-08.dc.html",
+    "c22-01.dc.html",
+    "c22-02.dc.html",
+    "c22-03.dc.html",
+    "c22-04.dc.html",
+    "c22-05.dc.html",
+    "c22-06.dc.html",
+    "c22-07.dc.html",
+    "c22-08.dc.html",
+    "c23-01.dc.html",
+    "c23-02.dc.html",
+    "c23-03.dc.html",
+    "c23-04.dc.html",
+    "c23-05.dc.html",
+    "c23-06.dc.html",
+    "c23-07.dc.html",
+    "c23-08.dc.html"
+  ],
+  "notes": {
+    "t21": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#21 Find Your Dosha in 5 Swipes — Quiz · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "cap21": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 0,
+      "text": "CAPTION — #21\nനിങ്ങളുടെ dosha ഏതാണ്? 5 swipes-ൽ കണ്ടുപിടിക്കൂ.\n\nSkin, hair, digestion, sleep — ഓരോ ചോദ്യത്തിനും A, B, C. Result comment ചെയ്യൂ!\n\nSave ചെയ്യൂ, friends-ന് share ചെയ്യൂ.\nThis is a fun guide, not a diagnosis.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #DoshaQuiz #Vata #Pitta #Kapha #Prakriti #KnowYourBody"
+    },
+    "t22": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#22 A 10-Minute Ayurvedic Morning Routine — Steps · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    },
+    "cap22": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 1870,
+      "text": "CAPTION — #22\nനിങ്ങളുടെ ദിവസം phone-ൽ ആണോ തുടങ്ങുന്നത്?\n\nAyurveda-യിലെ ദിനചര്യയിൽ നിന്ന് 5 simple steps — 10 മിനിറ്റ് മാത്രം.\n\nSave ചെയ്യൂ, നാളെ രാവിലെ try ചെയ്യൂ.\nEveryone's body is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #Dinacharya #MorningRoutine #OilPulling #TongueScraping #AyurvedicLifestyle #SelfCare #HealthyHabits"
+    },
+    "t23": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#23 Your Kitchen Shelf, Ayurveda-Approved — Listicle · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "cap23": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 3740,
+      "text": "CAPTION — #23\nExpensive products വേണ്ട — നിങ്ങളുടെ അടുക്കളയിൽ തന്നെ ഉണ്ട്.\n\nമഞ്ഞൾ, ഉലുവ, വെളിച്ചെണ്ണ, കറിവേപ്പില, അരിവെള്ളം, നെയ്യ് — എങ്ങനെ ശരിയായി ഉപയോഗിക്കാം.\n\nSave ചെയ്യൂ, share ചെയ്യൂ. Patch test മറക്കരുത്!\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #KitchenRemedies #Turmeric #CurryLeaves #RiceWater #NaturalHairCare #DIYSkincare"
+    }
+  },
+  "noteOrder": [
+    "t21",
+    "cap21",
+    "t22",
+    "cap22",
+    "t23",
+    "cap23"
+  ],
+  "designSystems": [
+    {
+      "title": "Dr Farsana's Ayur Care",
+      "namespace": "dr-farsanas-ayur-care",
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "version": null,
+      "copiedAt": "2026-11-18T13:10:00Z"
+    }
+  ]
+}

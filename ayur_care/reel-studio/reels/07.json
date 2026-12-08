@@ -1,0 +1,124 @@
+{
+  "title": "What is melasma",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C07-S01.jpg",
+      "kicker": "Melasma · Skin",
+      "title": "മുഖത്തെ ഈ *dark patches*\nശ്രദ്ധിച്ചിട്ടുണ്ടോ?",
+      "sub": "ഇത് Melasma ആകാം. അറിയേണ്ടതെല്ലാം ഇവിടെ."
+    },
+    {
+      "type": "point",
+      "image": "C07-S02.jpg",
+      "kicker": "Understand it",
+      "title": "എന്താണ് *Melasma?*",
+      "body": "കവിൾ, നെറ്റി, മേൽചുണ്ട് എന്നിവിടങ്ങളിൽ കാണുന്ന brown അല്ലെങ്കിൽ grey-brown patches.",
+      "body2": "ഇത് പകരുന്ന ഒന്നല്ല. പക്ഷേ ശ്രദ്ധിച്ചില്ലെങ്കിൽ പതിയെ കൂടിവരാം.",
+      "chips": [
+        "Cheeks",
+        "Forehead",
+        "Upper lip"
+      ]
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "image": "C07-S03.jpg",
+      "kicker": "Causes",
+      "title": "Melasma കൂടാനുള്ള *4 കാരണങ്ങൾ*",
+      "items": [
+        {
+          "h": "Sun & visible light",
+          "t": "UV മാത്രമല്ല, സാധാരണ light-ഉം."
+        },
+        {
+          "h": "Hormones",
+          "t": "Pregnancy, pills, thyroid മാറ്റങ്ങൾ."
+        },
+        {
+          "h": "Heat",
+          "t": "അടുക്കളയിലെ ചൂടും ഒരു trigger."
+        },
+        {
+          "h": "Family history",
+          "t": "വീട്ടിൽ ആർക്കെങ്കിലും ഉണ്ടെങ്കിൽ."
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C07-S04.jpg",
+      "kicker": "The common mistake",
+      "title": "*Sunscreen* ഉപയോഗിച്ചിട്ടും\npigmentation കൂടുന്നുണ്ടോ?",
+      "body": "കുറച്ച് മാത്രം തേക്കുന്നതും reapply ചെയ്യാത്തതുമാണ് പലപ്പോഴും കാരണം.",
+      "tip": "മുഖത്തിനും കഴുത്തിനും രണ്ട് വിരൽ നീളത്തിൽ sunscreen."
+    },
+    {
+      "type": "myth",
+      "image": "C07-S05.jpg",
+      "myth": "വീട്ടിൽ ഇരിക്കുമ്പോൾ Sunscreen വേണ്ട.",
+      "fact": "ജനലിലൂടെ വരുന്ന light-ഉം patches കൂട്ടാം. Lemon skin irritate ചെയ്ത് pigmentation കൂട്ടിയേക്കാം."
+    },
+    {
+      "type": "point",
+      "image": "C07-S06.jpg",
+      "kicker": "Patience, not quick fixes",
+      "title": "തിരിച്ചുവരുന്നത് *എന്തുകൊണ്ട്?*",
+      "body": "Melasma-ക്ക് ഒറ്റ രാത്രിയിലെ cure ഇല്ല. Triggers തുടർന്നാൽ patches തിരിച്ചുവരാം.",
+      "tip": "Expert guidance-ഓടെയുള്ള long-term care ആണ് വഴി.",
+      "tipLabel": "Note"
+    },
+    {
+      "type": "list",
+      "image": "C07-S07.jpg",
+      "kicker": "Daily routine",
+      "title": "Melasma-ക്ക് ഒരു *simple routine*",
+      "items": [
+        {
+          "h": "Gentle cleanser",
+          "t": "Scrub വേണ്ട, മൃദുവായി കഴുകുക."
+        },
+        {
+          "h": "Sunscreen SPF 30+",
+          "t": "Tinted ആണെങ്കിൽ visible light-ൽ നിന്നും സംരക്ഷണം."
+        },
+        {
+          "h": "2 മണിക്കൂറിൽ reapply",
+          "t": "Cap അല്ലെങ്കിൽ കുടയും കൂടെ."
+        },
+        {
+          "h": "Cleanse + moisturise",
+          "t": "Treatment products doctor-നോട് ചോദിച്ച് മാത്രം."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "എല്ലാ ദിവസവും Sunscreen — മഴയുള്ള ദിവസവും."
+        },
+        {
+          "h": "പുറത്താണെങ്കിൽ 2 മണിക്കൂറിൽ reapply."
+        },
+        {
+          "h": "Lemon, toothpaste പോലുള്ള DIY hacks വേണ്ട."
+        },
+        {
+          "h": "Patches scrub ചെയ്ത് കളയാൻ ശ്രമിക്കരുത്."
+        },
+        {
+          "h": "Patches കൂടുന്നുണ്ടെങ്കിൽ doctor-നെ കാണുക."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C07-S08.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

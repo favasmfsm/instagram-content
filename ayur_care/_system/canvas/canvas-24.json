@@ -1,0 +1,349 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-18T13:10:00Z"
+  },
+  "title": "Ayur Care Carousels — Skin Concerns (#24–#27)",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 01 Hook"
+    },
+    "c24-02.dc.html": {
+      "x": 1160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 02 Phone & pillowcase"
+    },
+    "c24-03.dc.html": {
+      "x": 2320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 03 Touching face"
+    },
+    "c24-04.dc.html": {
+      "x": 3480,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 04 Food"
+    },
+    "c24-05.dc.html": {
+      "x": 4640,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 05 Over-washing"
+    },
+    "c24-06.dc.html": {
+      "x": 5800,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 06 Simple swaps"
+    },
+    "c24-07.dc.html": {
+      "x": 6960,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 07 Save"
+    },
+    "c24-08.dc.html": {
+      "x": 8120,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "24 · 08 Follow"
+    },
+    "c25-01.dc.html": {
+      "x": 0,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "25 · 01 Hook"
+    },
+    "c25-02.dc.html": {
+      "x": 1160,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "25 · 02 Why they form"
+    },
+    "c25-03.dc.html": {
+      "x": 2320,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "25 · 03 Screens"
+    },
+    "c25-04.dc.html": {
+      "x": 3480,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "25 · 04 Sleep & water"
+    },
+    "c25-05.dc.html": {
+      "x": 4640,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "25 · 05 Gentle care"
+    },
+    "c25-06.dc.html": {
+      "x": 5800,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "25 · 06 Save"
+    },
+    "c25-07.dc.html": {
+      "x": 6960,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "25 · 07 Follow"
+    },
+    "c26-01.dc.html": {
+      "x": 0,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 01 Hook"
+    },
+    "c26-02.dc.html": {
+      "x": 1160,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 02 Stress–skin link"
+    },
+    "c26-03.dc.html": {
+      "x": 2320,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 03 Flare-ups"
+    },
+    "c26-04.dc.html": {
+      "x": 3480,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 04 Hair shedding"
+    },
+    "c26-05.dc.html": {
+      "x": 4640,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 05 2-min reset"
+    },
+    "c26-06.dc.html": {
+      "x": 5800,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 06 Self-abhyanga"
+    },
+    "c26-07.dc.html": {
+      "x": 6960,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 07 Save"
+    },
+    "c26-08.dc.html": {
+      "x": 8120,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "26 · 08 Follow"
+    },
+    "c27-01.dc.html": {
+      "x": 0,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 01 Hook"
+    },
+    "c27-02.dc.html": {
+      "x": 1160,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 02 Buzzwords"
+    },
+    "c27-03.dc.html": {
+      "x": 2320,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 03 Ingredient order"
+    },
+    "c27-04.dc.html": {
+      "x": 3480,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 04 Fragrance & alcohol"
+    },
+    "c27-05.dc.html": {
+      "x": 4640,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 05 What Ayurvedic means"
+    },
+    "c27-06.dc.html": {
+      "x": 5800,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 06 3-step check"
+    },
+    "c27-07.dc.html": {
+      "x": 6960,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 07 Save"
+    },
+    "c27-08.dc.html": {
+      "x": 8120,
+      "y": 5610,
+      "w": 1080,
+      "h": 1350,
+      "title": "27 · 08 Follow"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c24-02.dc.html",
+    "c24-03.dc.html",
+    "c24-04.dc.html",
+    "c24-05.dc.html",
+    "c24-06.dc.html",
+    "c24-07.dc.html",
+    "c24-08.dc.html",
+    "c25-01.dc.html",
+    "c25-02.dc.html",
+    "c25-03.dc.html",
+    "c25-04.dc.html",
+    "c25-05.dc.html",
+    "c25-06.dc.html",
+    "c25-07.dc.html",
+    "c26-01.dc.html",
+    "c26-02.dc.html",
+    "c26-03.dc.html",
+    "c26-04.dc.html",
+    "c26-05.dc.html",
+    "c26-06.dc.html",
+    "c26-07.dc.html",
+    "c26-08.dc.html",
+    "c27-01.dc.html",
+    "c27-02.dc.html",
+    "c27-03.dc.html",
+    "c27-04.dc.html",
+    "c27-05.dc.html",
+    "c27-06.dc.html",
+    "c27-07.dc.html",
+    "c27-08.dc.html"
+  ],
+  "notes": {
+    "t24": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#24 Acne: 6 Daily Habits That Make It Worse — Listicle · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "cap24": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 0,
+      "text": "CAPTION — #24\nPimples മാറുന്നില്ലേ? ചിലപ്പോൾ problem products അല്ല — daily habits ആണ്.\n\nPhone, pillowcase, ഞെക്കൽ, diet, over-washing — 6 habits, ഒപ്പം simple swaps.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #AcneTips #Pimples #AcneHabits #ClearSkin #SkincareMalayalam #HealthySkin"
+    },
+    "t25": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#25 Dark Circles: What Actually Helps — Know Your Skin · 7 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    },
+    "cap25": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 8200,
+      "y": 1870,
+      "text": "CAPTION — #25\nDark circles മറയ്ക്കാൻ concealer, കുറയ്ക്കാൻ habits.\n\nഎന്തുകൊണ്ട് വരുന്നു, എന്ത് ശരിക്കും സഹായിക്കും — screens, sleep, gentle care.\n\nSave ചെയ്യൂ, share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #DarkCircles #UnderEyeCare #EyeCare #BeautySleep #ScreenTime #SkincareMalayalam"
+    },
+    "t26": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#26 Stress Shows Up on Your Face — Did You Know? · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "cap26": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 3740,
+      "text": "CAPTION — #26\nExams, deadlines, family stress — എല്ലാം മുഖത്ത് കാണാം.\n\nStress എങ്ങനെ skin-നെയും മുടിയെയും ബാധിക്കുന്നു, ഒപ്പം ഒരു 2-minute reset-ഉം രാത്രി self-abhyanga-യും.\n\nSave ചെയ്യൂ, stress ഉള്ള ഒരാൾക്ക് share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #StressAndSkin #Abhyanga #SelfCare #HairFall #Breathwork #AyurvedicLifestyle"
+    },
+    "t27": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#27 Decoding \"Herbal\" Labels — Myth vs Fact · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 5310
+    },
+    "cap27": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 5610,
+      "text": "CAPTION — #27\n\"100% Herbal\" എന്നെഴുതിയ product-ന്റെ back label നിങ്ങൾ വായിച്ചിട്ടുണ്ടോ?\n\nBuzzwords, ingredient order, fragrance, AYUSH licence — ഒരു 30-second label check.\n\nSave ചെയ്യൂ, അടുത്ത shopping-ന് മുൻപ് നോക്കൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #ReadTheLabel #HerbalProducts #SkincareIngredients #CleanBeauty #SkincareTips #SkincareMalayalam"
+    }
+  },
+  "noteOrder": [
+    "t24",
+    "cap24",
+    "t25",
+    "cap25",
+    "t26",
+    "cap26",
+    "t27",
+    "cap27"
+  ],
+  "designSystems": [
+    {
+      "title": "Dr Farsana's Ayur Care",
+      "namespace": "dr-farsanas-ayur-care",
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "version": null,
+      "copiedAt": "2026-11-18T13:10:00Z"
+    }
+  ]
+}

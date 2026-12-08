@@ -1,0 +1,283 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-18T13:10:00Z"
+  },
+  "title": "Ayur Care Carousels — Winter & Hair (#28–#30)",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 01 Hook"
+    },
+    "c28-02.dc.html": {
+      "x": 1160,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 02 Vata season"
+    },
+    "c28-03.dc.html": {
+      "x": 2320,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 03 Hot showers"
+    },
+    "c28-04.dc.html": {
+      "x": 3480,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 04 Abhyanga"
+    },
+    "c28-05.dc.html": {
+      "x": 4640,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 05 Flaky scalp"
+    },
+    "c28-06.dc.html": {
+      "x": 5800,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 06 Cracked heels"
+    },
+    "c28-07.dc.html": {
+      "x": 6960,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 07 Winter foods"
+    },
+    "c28-08.dc.html": {
+      "x": 8120,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 08 Save"
+    },
+    "c28-09.dc.html": {
+      "x": 9280,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "title": "28 · 09 Follow"
+    },
+    "c29-01.dc.html": {
+      "x": 0,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 01 Hook"
+    },
+    "c29-02.dc.html": {
+      "x": 1160,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 02 Cracked lips"
+    },
+    "c29-03.dc.html": {
+      "x": 2320,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 03 Stop licking"
+    },
+    "c29-04.dc.html": {
+      "x": 3480,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 04 Ghee lip balm"
+    },
+    "c29-05.dc.html": {
+      "x": 4640,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 05 Hand care & sunscreen"
+    },
+    "c29-06.dc.html": {
+      "x": 5800,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 06 Night routine"
+    },
+    "c29-07.dc.html": {
+      "x": 6960,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 07 Save"
+    },
+    "c29-08.dc.html": {
+      "x": 8120,
+      "y": 1870,
+      "w": 1080,
+      "h": 1350,
+      "title": "29 · 08 Follow"
+    },
+    "c30-01.dc.html": {
+      "x": 0,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 01 Hook"
+    },
+    "c30-02.dc.html": {
+      "x": 1160,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 02 Triggers"
+    },
+    "c30-03.dc.html": {
+      "x": 2320,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 03 Stress & Pitta"
+    },
+    "c30-04.dc.html": {
+      "x": 3480,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 04 Foods"
+    },
+    "c30-05.dc.html": {
+      "x": 4640,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 05 Harsh dyes"
+    },
+    "c30-06.dc.html": {
+      "x": 5800,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 06 Habits to start"
+    },
+    "c30-07.dc.html": {
+      "x": 6960,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 07 Save"
+    },
+    "c30-08.dc.html": {
+      "x": 8120,
+      "y": 3740,
+      "w": 1080,
+      "h": 1350,
+      "title": "30 · 08 Follow"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c28-02.dc.html",
+    "c28-03.dc.html",
+    "c28-04.dc.html",
+    "c28-05.dc.html",
+    "c28-06.dc.html",
+    "c28-07.dc.html",
+    "c28-08.dc.html",
+    "c28-09.dc.html",
+    "c29-01.dc.html",
+    "c29-02.dc.html",
+    "c29-03.dc.html",
+    "c29-04.dc.html",
+    "c29-05.dc.html",
+    "c29-06.dc.html",
+    "c29-07.dc.html",
+    "c29-08.dc.html",
+    "c30-01.dc.html",
+    "c30-02.dc.html",
+    "c30-03.dc.html",
+    "c30-04.dc.html",
+    "c30-05.dc.html",
+    "c30-06.dc.html",
+    "c30-07.dc.html",
+    "c30-08.dc.html"
+  ],
+  "notes": {
+    "t28": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#28 Winter Dryness Guide: Skin, Scalp & Heels — Know Your Skin · 9 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "cap28": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 10520,
+      "y": 0,
+      "text": "CAPTION — #28\nതണുപ്പ് തുടങ്ങിയതോടെ skin വരണ്ടു തുടങ്ങിയോ?\n\nAyurveda-യിൽ ഇത് Vata കൂടുന്ന കാലം. കുളിക്കു മുൻപ് abhyanga, ശരിയായ വെള്ളം, scalp, cracked heels, winter food — ഒരു complete guide.\n\nSave ചെയ്യൂ, ഈ winter മുഴുവൻ ഉപയോഗിക്കൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #WinterSkincare #DrySkin #CrackedHeels #Abhyanga #Ritucharya #WinterCare"
+    },
+    "t29": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#29 Lip & Hand Care Nobody Talks About — Listicle · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    },
+    "cap29": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 1870,
+      "text": "CAPTION — #29\nFace routine-ന് 5 steps, പക്ഷേ ചുണ്ടിനും കൈകൾക്കും?\n\nCracked lips, ചുണ്ട് നക്കൽ, നെയ്യ് lip balm, hand sunscreen, night routine — മറന്നു പോകുന്ന care.\n\nSave ചെയ്യൂ, share ചെയ്യൂ.\nEveryone's skin is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #LipCare #HandCare #ChappedLips #GheeForSkin #WinterSkincare #SelfCare"
+    },
+    "t30": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#30 Premature Greying: What Slows It Down — Did You Know? · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "cap30": {
+      "fill": "green",
+      "size": 40,
+      "w": 900,
+      "x": 9360,
+      "y": 3740,
+      "text": "CAPTION — #30\n20-കളിൽ തന്നെ നര കണ്ടു തുടങ്ങിയോ?\n\nGenetics, nutrition, stress, Pitta — കാരണങ്ങളും, നെല്ലിക്ക മുതൽ കറിവേപ്പില എണ്ണ വരെ simple habits-ഉം.\n\nSave ചെയ്യൂ, share ചെയ്യൂ.\nEveryone's hair is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliHaircare #PrematureGreying #GreyHair #Amla #CurryLeaves #HairCareTips #AyurvedicHairCare"
+    }
+  },
+  "noteOrder": [
+    "t28",
+    "cap28",
+    "t29",
+    "cap29",
+    "t30",
+    "cap30"
+  ],
+  "designSystems": [
+    {
+      "title": "Dr Farsana's Ayur Care",
+      "namespace": "dr-farsanas-ayur-care",
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "version": null,
+      "copiedAt": "2026-11-18T13:10:00Z"
+    }
+  ]
+}

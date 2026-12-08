@@ -1,0 +1,424 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "h": 1350,
+      "title": "11 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "c11-02.dc.html": {
+      "h": 1350,
+      "title": "11 · 02 Normal shedding",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "c11-03.dc.html": {
+      "h": 1350,
+      "title": "11 · 03 Too much?",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "c11-04.dc.html": {
+      "h": 1350,
+      "title": "11 · 04 Signs",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "c11-05.dc.html": {
+      "h": 1350,
+      "title": "11 · 05 See an expert",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "c11-06.dc.html": {
+      "h": 1350,
+      "title": "11 · 06 Save",
+      "w": 1080,
+      "x": 5800,
+      "y": 0
+    },
+    "c11-07.dc.html": {
+      "h": 1350,
+      "title": "11 · 07 Follow",
+      "w": 1080,
+      "x": 6960,
+      "y": 0
+    },
+    "c13-01.dc.html": {
+      "h": 1350,
+      "title": "13 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 1870
+    },
+    "c13-02.dc.html": {
+      "h": 1350,
+      "title": "13 · 02 Pitta",
+      "w": 1080,
+      "x": 1160,
+      "y": 1870
+    },
+    "c13-03.dc.html": {
+      "h": 1350,
+      "title": "13 · 03 Agni",
+      "w": 1080,
+      "x": 2320,
+      "y": 1870
+    },
+    "c13-04.dc.html": {
+      "h": 1350,
+      "title": "13 · 04 Sleep & stress",
+      "w": 1080,
+      "x": 3480,
+      "y": 1870
+    },
+    "c13-05.dc.html": {
+      "h": 1350,
+      "title": "13 · 05 Traditional care",
+      "w": 1080,
+      "x": 4640,
+      "y": 1870
+    },
+    "c13-06.dc.html": {
+      "h": 1350,
+      "title": "13 · 06 Daily rhythm",
+      "w": 1080,
+      "x": 5800,
+      "y": 1870
+    },
+    "c13-07.dc.html": {
+      "h": 1350,
+      "title": "13 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 1870
+    },
+    "c13-08.dc.html": {
+      "h": 1350,
+      "title": "13 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 1870
+    },
+    "c14-01.dc.html": {
+      "h": 1350,
+      "title": "14 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 3740
+    },
+    "c14-02.dc.html": {
+      "h": 1350,
+      "title": "14 · 02 How much",
+      "w": 1080,
+      "x": 1160,
+      "y": 3740
+    },
+    "c14-03.dc.html": {
+      "h": 1350,
+      "title": "14 · 03 Warm or cold",
+      "w": 1080,
+      "x": 2320,
+      "y": 3740
+    },
+    "c14-04.dc.html": {
+      "h": 1350,
+      "title": "14 · 04 Massage",
+      "w": 1080,
+      "x": 3480,
+      "y": 3740
+    },
+    "c14-05.dc.html": {
+      "h": 1350,
+      "title": "14 · 05 Myth vs fact",
+      "w": 1080,
+      "x": 4640,
+      "y": 3740
+    },
+    "c14-06.dc.html": {
+      "h": 1350,
+      "title": "14 · 06 Dandruff",
+      "w": 1080,
+      "x": 5800,
+      "y": 3740
+    },
+    "c14-07.dc.html": {
+      "h": 1350,
+      "title": "14 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 3740
+    },
+    "c14-08.dc.html": {
+      "h": 1350,
+      "title": "14 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 3740
+    },
+    "c15-01.dc.html": {
+      "h": 1350,
+      "title": "15 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 5610
+    },
+    "c15-02.dc.html": {
+      "h": 1350,
+      "title": "15 · 02 Two types",
+      "w": 1080,
+      "x": 1160,
+      "y": 5610
+    },
+    "c15-03.dc.html": {
+      "h": 1350,
+      "title": "15 · 03 Yeast",
+      "w": 1080,
+      "x": 2320,
+      "y": 5610
+    },
+    "c15-04.dc.html": {
+      "h": 1350,
+      "title": "15 · 04 Scratching",
+      "w": 1080,
+      "x": 3480,
+      "y": 5610
+    },
+    "c15-05.dc.html": {
+      "h": 1350,
+      "title": "15 · 05 Ayurveda view",
+      "w": 1080,
+      "x": 4640,
+      "y": 5610
+    },
+    "c15-06.dc.html": {
+      "h": 1350,
+      "title": "15 · 06 Save",
+      "w": 1080,
+      "x": 5800,
+      "y": 5610
+    },
+    "c15-07.dc.html": {
+      "h": 1350,
+      "title": "15 · 07 Follow",
+      "w": 1080,
+      "x": 6960,
+      "y": 5610
+    },
+    "c16-01.dc.html": {
+      "h": 1350,
+      "title": "16 · 01 Hook",
+      "w": 1080,
+      "x": 0,
+      "y": 7480
+    },
+    "c16-02.dc.html": {
+      "h": 1350,
+      "title": "16 · 02 Combs & rinsing",
+      "w": 1080,
+      "x": 1160,
+      "y": 7480
+    },
+    "c16-03.dc.html": {
+      "h": 1350,
+      "title": "16 · 03 Heavy oil",
+      "w": 1080,
+      "x": 2320,
+      "y": 7480
+    },
+    "c16-04.dc.html": {
+      "h": 1350,
+      "title": "16 · 04 Hot water",
+      "w": 1080,
+      "x": 3480,
+      "y": 7480
+    },
+    "c16-05.dc.html": {
+      "h": 1350,
+      "title": "16 · 05 Wet hair",
+      "w": 1080,
+      "x": 4640,
+      "y": 7480
+    },
+    "c16-06.dc.html": {
+      "h": 1350,
+      "title": "16 · 06 Stress",
+      "w": 1080,
+      "x": 5800,
+      "y": 7480
+    },
+    "c16-07.dc.html": {
+      "h": 1350,
+      "title": "16 · 07 Save",
+      "w": 1080,
+      "x": 6960,
+      "y": 7480
+    },
+    "c16-08.dc.html": {
+      "h": 1350,
+      "title": "16 · 08 Follow",
+      "w": 1080,
+      "x": 8120,
+      "y": 7480
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-15T19:14:08Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/GopVbq5TkXnyUTv5MfuF5L",
+      "copiedAt": "2026-11-15T19:14:08Z",
+      "namespace": "dr-farsanas-ayur-care",
+      "title": "Dr Farsana's Ayur Care",
+      "version": null
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "t11",
+    "cap11",
+    "t13",
+    "cap13",
+    "t14",
+    "cap14",
+    "t15",
+    "cap15",
+    "t16",
+    "cap16"
+  ],
+  "notes": {
+    "cap11": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #11\nദിവസവും കുറച്ച് മുടി കൊഴിയുന്നത് കണ്ട് പേടിക്കുന്നുണ്ടോ?\n\n50–100 മുടി സാധാരണമാണ്. പക്ഷേ parting വീതി കൂടുക, crown thinning, patches — ഇവ ശ്രദ്ധിക്കേണ്ട ലക്ഷണങ്ങളാണ്.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's hair is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #HairFall #HairFallMalayalam #HairLoss #HealthyHair #AyurvedicHairCare #HairCareTips",
+      "w": 900,
+      "x": 8200,
+      "y": 0
+    },
+    "cap13": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #13\nHair fall-ന് പുറമെയുള്ള care മാത്രം മതിയോ? Ayurveda പറയുന്നത് ഉള്ളിൽ നിന്ന് തുടങ്ങണം എന്നാണ്.\n\nPitta, ദഹനം, ഉറക്കം, stress — മുടിയുടെ ആരോഗ്യത്തെ Ayurveda കാണുന്ന രീതി ലളിതമായി.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's hair is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #HairFall #AyurvedicHairCare #Pitta #Bhringraj #Amla #HolisticHealth #HairFallMalayalam",
+      "w": 900,
+      "x": 9360,
+      "y": 1870
+    },
+    "cap14": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #14\nഎണ്ണ തേക്കുന്നത് എല്ലാവരും ചെയ്യും. പക്ഷേ ശരിയായ രീതി അറിയാമോ?\n\nഎത്ര എണ്ണ, ചൂട് എത്ര, massage എങ്ങനെ, എത്ര നേരം — ഒപ്പം dandruff ഉള്ളവർ ശ്രദ്ധിക്കേണ്ടതും.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's hair is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #HairOiling #CoconutOil #HairOil #HairCareTips #AyurvedicHairCare #KeralaHairCare",
+      "w": 900,
+      "x": 9360,
+      "y": 3740
+    },
+    "cap15": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #15\nDandruff എന്നാൽ dry scalp എന്ന് കരുതിയോ?\n\nDry flakes-ഉം oily flakes-ഉം വ്യത്യസ്തമാണ്. Yeast-ന്റെ പങ്ക്, scratching-ന്റെ ദോഷം, Ayurveda-യിലെ Darunaka — എല്ലാം ഇവിടെ.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's hair is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #Dandruff #DandruffMalayalam #ScalpCare #HairCare #AyurvedicHairCare #HealthyScalp",
+      "w": 900,
+      "x": 8200,
+      "y": 5610
+    },
+    "cap16": {
+      "fill": "green",
+      "size": 40,
+      "text": "CAPTION — #16\nDandruff മാറുന്നില്ലേ? ഈ ദിവസേനയുള്ള ശീലങ്ങൾ ആകാം കാരണം.\n\nComb share ചെയ്യുന്നത് മുതൽ നനഞ്ഞ മുടിയുമായി ഉറങ്ങുന്നത് വരെ — 6 habits, ഒപ്പം better choices.\n\nSave ചെയ്യൂ, ആവശ്യമുള്ളവർക്ക് share ചെയ്യൂ.\nEveryone's hair is different — personalised advice-ന് expert-നെ കാണുക.\n\n#DrFarsanasAyurCare #Ayurveda #AyurvedaKerala #MalayaliSkincare #Dandruff #ScalpCare #HairCareTips #HairHabits #AyurvedicHairCare #DandruffMalayalam",
+      "w": 900,
+      "x": 9360,
+      "y": 7480
+    },
+    "t11": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#11 Is Your Hair Fall Normal? — Know Your Hair · 7 slides",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t13": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#13 Hair Fall Through an Ayurvedic Lens — Problem → Solution · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 1570
+    },
+    "t14": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#14 Oiling: Are You Doing It Right? — Do's & Don'ts · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 3440
+    },
+    "t15": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#15 Dandruff Isn't Just Dry Scalp — Know Your Hair · 7 slides",
+      "w": 240,
+      "x": 0,
+      "y": 5310
+    },
+    "t16": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "#16 Dandruff Habits That Make It Worse — Do's & Don'ts · 8 slides",
+      "w": 240,
+      "x": 0,
+      "y": 7180
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "c11-02.dc.html",
+    "c11-03.dc.html",
+    "c11-04.dc.html",
+    "c11-05.dc.html",
+    "c11-06.dc.html",
+    "c11-07.dc.html",
+    "c13-01.dc.html",
+    "c13-02.dc.html",
+    "c13-03.dc.html",
+    "c13-04.dc.html",
+    "c13-05.dc.html",
+    "c13-06.dc.html",
+    "c13-07.dc.html",
+    "c13-08.dc.html",
+    "c14-01.dc.html",
+    "c14-02.dc.html",
+    "c14-03.dc.html",
+    "c14-04.dc.html",
+    "c14-05.dc.html",
+    "c14-06.dc.html",
+    "c14-07.dc.html",
+    "c14-08.dc.html",
+    "c15-01.dc.html",
+    "c15-02.dc.html",
+    "c15-03.dc.html",
+    "c15-04.dc.html",
+    "c15-05.dc.html",
+    "c15-06.dc.html",
+    "c15-07.dc.html",
+    "c16-01.dc.html",
+    "c16-02.dc.html",
+    "c16-03.dc.html",
+    "c16-04.dc.html",
+    "c16-05.dc.html",
+    "c16-06.dc.html",
+    "c16-07.dc.html",
+    "c16-08.dc.html"
+  ],
+  "pages": [],
+  "title": "Ayur Care Carousels — Hair & Scalp (#11, #13–#16)"
+}

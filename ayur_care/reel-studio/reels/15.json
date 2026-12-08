@@ -1,0 +1,90 @@
+{
+  "title": "Dandruff isn't just dry scalp",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C15-S01.jpg",
+      "kicker": "Dandruff · Scalp",
+      "title": "*Dandruff* = dry scalp\nമാത്രമല്ല.",
+      "sub": "എല്ലാ flakes-ഉം ഒരുപോലെയല്ല."
+    },
+    {
+      "type": "point",
+      "image": "C15-S01.jpg",
+      "focus": "50% 90%",
+      "kicker": "Two types",
+      "title": "*Dry* vs *Oily* flakes",
+      "body": "Dry flakes: ചെറുത്, വെളുത്തത്, എളുപ്പം പൊഴിയും.",
+      "body2": "Oily flakes: വലുത്, മഞ്ഞ കലർന്നത്, scalp-ൽ ഒട്ടിപ്പിടിക്കും.",
+      "chips": [
+        "Dry",
+        "Oily"
+      ]
+    },
+    {
+      "type": "point",
+      "kicker": "Why it happens",
+      "title": "പിന്നിൽ ഒരു *yeast*",
+      "body": "Scalp-ൽ സ്വാഭാവികമായി ഉള്ള Malassezia എന്ന yeast അധികമാകുമ്പോൾ dandruff കൂടാം.",
+      "tip": "ഇത് പകരുന്ന അസുഖമല്ല.",
+      "tipLabel": "Note"
+    },
+    {
+      "type": "point",
+      "image": "C15-S04.jpg",
+      "focus": "50% 25%",
+      "kicker": "Makes it worse",
+      "title": "*Scratching*",
+      "body": "ചൊറിയുമ്പോൾ scalp-ൽ ചെറിയ മുറിവുകൾ ഉണ്ടാകും; irritation-ഉം flakes-ഉം കൂടും.",
+      "tip": "ചൊറിച്ചിൽ കൂടുതലാണെങ്കിൽ expert-നെ കാണുക.",
+      "tipLabel": "Note"
+    },
+    {
+      "type": "list",
+      "image": "C15-S05.jpg",
+      "kicker": "Ayurveda view",
+      "title": "Ayurveda-യിൽ *Darunaka*",
+      "items": [
+        {
+          "h": "Kapha",
+          "t": "എണ്ണമയവും ചൊറിച്ചിലും."
+        },
+        {
+          "h": "Vata",
+          "t": "വരൾച്ചയും flakes-ഉം."
+        },
+        {
+          "h": "Balance",
+          "t": "Doctor-ന്റെ നിർദ്ദേശപ്രകാരമുള്ള care."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday hair reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "Dry flakes ≠ oily flakes."
+        },
+        {
+          "h": "Dandruff പകരുന്നതല്ല."
+        },
+        {
+          "h": "ചൊറിയരുത്."
+        },
+        {
+          "h": "Scalp വൃത്തിയായി, ഉണക്കി വെക്കുക."
+        },
+        {
+          "h": "കൂടുതലാണെങ്കിൽ expert-നെ കാണുക."
+        }
+      ],
+      "note": "Everyone's hair is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C15-S06.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

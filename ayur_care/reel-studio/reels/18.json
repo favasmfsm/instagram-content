@@ -1,0 +1,99 @@
+{
+  "title": "Sleep, the free beauty treatment",
+  "scenes": [
+    {
+      "type": "hook",
+      "image": "C18-S01.jpg",
+      "kicker": "Sleep · Skin & Hair",
+      "title": "*ഉറക്കം* — ഒരു free\nbeauty treatment.",
+      "sub": "Late nights മുഖത്തും മുടിയിലും കാണാം."
+    },
+    {
+      "type": "point",
+      "image": "C18-S02.jpg",
+      "kicker": "While you sleep",
+      "title": "ഉറങ്ങുമ്പോൾ *എന്ത്*\nസംഭവിക്കുന്നു?",
+      "body": "രാത്രിയിൽ skin സ്വയം repair ചെയ്യുന്നു; blood flow കൂടുന്നു.",
+      "body2": "Hair follicles-നും വിശ്രമവും പോഷണവും കിട്ടുന്നു.",
+      "chips": [
+        "Repair",
+        "Renewal"
+      ]
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Late nights",
+      "title": "Late nights *കാണിക്കുന്നത്*",
+      "items": [
+        {
+          "h": "Dullness",
+          "t": "മുഖത്തിന്റെ glow കുറയുന്നു."
+        },
+        {
+          "h": "Dark circles",
+          "t": "കണ്ണിന് താഴെ കറുപ്പ്."
+        },
+        {
+          "h": "Hair fall",
+          "t": "നീണ്ട ഉറക്കക്കുറവ് മുടിയെയും ബാധിക്കാം."
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "image": "C18-S04.jpg",
+      "kicker": "Ayurveda's daily routine",
+      "title": "*Dinacharya*",
+      "body": "നേരത്തെ ഉറങ്ങി നേരത്തെ ഉണരുന്നതാണ് Ayurveda-യിലെ ആദർശ ദിനചര്യ.",
+      "tip": "രാത്രി 10-ന് മുൻപ് ഉറങ്ങാൻ ശ്രമിക്കുക."
+    },
+    {
+      "type": "list",
+      "image": "C18-S06.jpg",
+      "kicker": "Bedtime routine",
+      "title": "ഒരു *simple* night routine",
+      "items": [
+        {
+          "h": "Screens off",
+          "t": "ഉറങ്ങുന്നതിന് 1 മണിക്കൂർ മുൻപ്."
+        },
+        {
+          "h": "Light dinner",
+          "t": "നേരത്തെ, ലഘുവായി."
+        },
+        {
+          "h": "Foot massage",
+          "t": "ഉള്ളംകാലിൽ ഇളം എണ്ണ — Ayurveda-യിലെ പതിവ്."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Your everyday skin reminder",
+      "title": "ഇനി ഈ കാര്യങ്ങൾ *മറക്കരുത്.*",
+      "items": [
+        {
+          "h": "നേരത്തെ ഉറങ്ങുക, നേരത്തെ ഉണരുക."
+        },
+        {
+          "h": "ഉറങ്ങുന്നതിന് മുൻപ് screens off."
+        },
+        {
+          "h": "Dinner നേരത്തെ, ലഘുവായി."
+        },
+        {
+          "h": "ഉള്ളംകാലിൽ ഇളം എണ്ണ."
+        },
+        {
+          "h": "ദിവസവും ഒരേ സമയം ഉറക്കം."
+        }
+      ],
+      "note": "Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "image": "C18-S06.jpg"
+    },
+    {
+      "type": "follow"
+    }
+  ]
+}

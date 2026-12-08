@@ -3,6 +3,7 @@
 Usage: python3 check_tokens.py
 """
 import json
+import time
 import urllib.parse
 import urllib.request
 import urllib.error
@@ -27,7 +28,17 @@ for name, acc in accounts.items():
         with urllib.request.urlopen(f"{api_for(token)}/{acc['ig_id']}?{qs}") as r:
             data = json.load(r)
         ok = data.get("id") == acc["ig_id"]
-        print(f"[{'ok' if ok else 'mismatch'}] {name}: @{data.get('username')} (id {data.get('id')})")
+        expiry = "never expires"
+        if not token.startswith("IG"):
+            qs2 = urllib.parse.urlencode({"input_token": token, "access_token": token})
+            with urllib.request.urlopen(f"{api_for(token)}/debug_token?{qs2}") as r:
+                exp = json.load(r).get("data", {}).get("expires_at") or 0
+            if exp:
+                days = (exp - time.time()) / 86400
+                expiry = f"expires {time.strftime('%Y-%m-%d', time.gmtime(exp))} ({days:.0f} days)"
+                if days < 14:
+                    expiry += " - RENEW SOON"
+        print(f"[{'ok' if ok else 'mismatch'}] {name}: @{data.get('username')} (id {data.get('id')}), token {expiry}")
     except urllib.error.HTTPError as e:
         err = json.loads(e.read() or b"{}").get("error", {})
         print(f"[error] {name}: {err.get('message', e)}")
