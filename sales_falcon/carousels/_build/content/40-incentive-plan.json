@@ -1,0 +1,103 @@
+{
+  "slug": "40-incentive-plan",
+  "photos": {
+    "cover": {
+      "file": "Q_Sei-TqSlc.jpg",
+      "credit": "Naassom Azevedo",
+      "url": "https://unsplash.com/photos/group-of-people-sitting-on-bench-near-trees-duting-daytime-Q_Sei-TqSlc"
+    },
+    "p1": {
+      "file": "q-Msf_F8naM.jpg",
+      "credit": "Annie Spratt",
+      "url": "https://unsplash.com/photos/person-writing-on-white-paper-q-Msf_F8naM"
+    },
+    "p2": {
+      "file": "2_l3lUpn4vE.jpg",
+      "credit": "Behnam Norouzi",
+      "url": "https://unsplash.com/photos/june-calendar-2_l3lUpn4vE"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Incentives",
+      "title": "Incentive ഉണ്ട്.\n*എന്നിട്ടും* effort ഇല്ല.",
+      "sub": "Rep-ന് calculate ചെയ്യാൻ പറ്റാത്ത incentive motivate ചെയ്യില്ല.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "6 slabs, 4 conditions, *year end* payout",
+      "line": "Rep-നോട് ചോദിച്ചാൽ ഈ മാസം എത്ര കിട്ടും എന്ന് അറിയില്ല. അറിയാത്തതിന് വേണ്ടി ആരും extra ശ്രമിക്കില്ല.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "നല്ല plan, *3 rules*",
+      "items": [
+        {
+          "h": "Simple",
+          "p": "ഒരു line-ൽ explain ചെയ്യാം."
+        },
+        {
+          "h": "Rep control ചെയ്യുന്നത്",
+          "p": "അവരുടെ sales, അവരുടെ collections."
+        },
+        {
+          "h": "വേഗം pay",
+          "p": "Monthly. Year end അല്ല."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Example numbers",
+      "title": "ഒരു line *plan*",
+      "body": "Monthly target ₹5L. അതിന് മുകളിലുള്ള ഓരോ sale-നും 5%. ₹7L sell ചെയ്താൽ ₹10,000 incentive, അടുത്ത മാസം 5-ന്."
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 02",
+      "title": "Rep-ന്റെ *കൈയിൽ* ഉള്ളത്",
+      "body": "Company profit-നോ മറ്റ് team-ന്റെ result-നോ incentive കെട്ടരുത്. Rep-ന് മാറ്റാൻ പറ്റുന്നതിന് മാത്രം pay ചെയ്യൂ."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "Payout *വേഗം*",
+      "body": "ഈ മാസത്തെ effort, അടുത്ത മാസം പണം. 12 മാസം കാത്തിരിക്കേണ്ട reward ആരെയും ഇന്ന് വിളിപ്പിക്കില്ല."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Incentive plan check",
+      "items": [
+        "ഒരു line-ൽ explain ചെയ്യാമോ?",
+        "Rep-ന് സ്വയം calculate ചെയ്യാമോ?",
+        "Rep control ചെയ്യുന്നതിന് മാത്രം pay",
+        "Monthly payout",
+        "Collections-ഉം count ചെയ്യൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Share this",
+      "title": "നിങ്ങളുടെ team lead-ന്\n*share* ചെയ്യൂ",
+      "sub": "അടുത്ത incentive plan-ന് മുൻപ് ഒരുമിച്ച് നോക്കൂ.",
+      "keyLabel": "",
+      "keyword": "SHARE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Incentive ഉണ്ട്. എന്നിട്ടും effort ഇല്ല.\n\nRep-ന് calculate ചെയ്യാൻ പറ്റാത്ത incentive motivate ചെയ്യില്ല. ഒരു line-ൽ explain ചെയ്യാവുന്ന plan, rep control ചെയ്യുന്നതിന് മാത്രം pay, payout monthly.\n(Example numbers.)\n\nനിങ്ങളുടെ team lead-ന് share ചെയ്യൂ.",
+  "hashtags": "#salestips #salesincentives #salesmanagement #salesleadership #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "37-call-recording-review",
+  "photos": {
+    "cover": {
+      "file": "tMsMCtFAh7o.jpg",
+      "credit": "Walls.io",
+      "url": "https://unsplash.com/photos/a-woman-sitting-at-a-desk-with-headphones-on-tMsMCtFAh7o"
+    },
+    "p1": {
+      "file": "Yk3diwJhgpU.jpg",
+      "credit": "Walling",
+      "url": "https://unsplash.com/photos/black-and-silver-laptop-computer-beside-black-headphones-Yk3diwJhgpU"
+    },
+    "p2": {
+      "file": "NXiIVnzBwZ8.jpg",
+      "credit": "Hannah Olinger",
+      "url": "https://unsplash.com/photos/woman-sitting-in-front-of-black-table-writing-on-white-book-near-window-NXiIVnzBwZ8"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Call review",
+      "title": "സ്വന്തം sales call\n*കേട്ടിട്ടുണ്ടോ?*",
+      "sub": "കേൾക്കാത്തത് fix ചെയ്യാൻ പറ്റില്ല.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "മിക്ക reps-ഉം *ഒരിക്കലും* കേട്ടിട്ടില്ല",
+      "line": "\"Call നന്നായി പോയി\" എന്ന് തോന്നും. Recording കേട്ടാൽ 80% സമയവും സംസാരിച്ചത് rep തന്നെ.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Checklist",
+      "title": "കേൾക്കുമ്പോൾ *3 കാര്യം*",
+      "items": [
+        {
+          "h": "ആര് കൂടുതൽ സംസാരിച്ചു?",
+          "p": "Customer പകുതിയിൽ കൂടുതൽ സംസാരിക്കണം."
+        },
+        {
+          "h": "എത്ര questions?",
+          "p": "Open questions എണ്ണി നോക്കൂ."
+        },
+        {
+          "h": "Next step book ചെയ്തോ?",
+          "p": "Date-ഉം time-ഉം ഉള്ള ഒന്ന്."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "ആഴ്ചയിൽ *ഒരു* call",
+      "body": "എല്ലാം കേൾക്കേണ്ട. ഒരു call, 15 മിനിറ്റ്. Rep തന്നെ തിരഞ്ഞെടുക്കട്ടെ: നന്നായതോ മോശമായതോ."
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "Manager-ഉം *ഒപ്പം* കേൾക്കൂ",
+      "body": "ആദ്യം rep പറയട്ടെ എന്ത് notice ചെയ്തു എന്ന്. പിന്നെ നിങ്ങൾ ഒരു നല്ലത്, ഒരു fix.",
+      "script": "\"ഈ call വീണ്ടും ചെയ്താൽ ഏത് ഭാഗം മാറ്റും?\""
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "ഒരു fix മാത്രം, *ഒരാഴ്ച*",
+      "body": "\"ഈ ആഴ്ച ഓരോ call-ഉം next step date-ഓടെ അവസാനിപ്പിക്കും.\" അടുത്ത recording-ൽ check ചെയ്യൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Call review",
+      "items": [
+        "ആഴ്ചയിൽ ഒരു call",
+        "Talk ratio: customer കൂടുതൽ",
+        "Questions എണ്ണൂ",
+        "Next step book ചെയ്തോ?",
+        "ഒരു fix, അടുത്ത ആഴ്ച check"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Call review\n*checklist* വേണോ?",
+      "sub": "Rep-ഉം manager-ഉം ഒരുമിച്ച് use ചെയ്യാൻ ഒരു page.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "സ്വന്തം sales call കേട്ടിട്ടുണ്ടോ?\n\nആഴ്ചയിൽ ഒരു call കേൾക്കൂ. 3 കാര്യം നോക്കൂ: ആര് കൂടുതൽ സംസാരിച്ചു, എത്ര questions, next step book ചെയ്തോ. പിന്നെ ഒരു fix മാത്രം, ഒരാഴ്ചത്തേക്ക്.\n\nCall review checklist വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #salescoaching #salescalls #salestraining #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

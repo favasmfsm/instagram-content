@@ -1,0 +1,111 @@
+{
+  "slug": "34-one-page-proposal",
+  "photos": {
+    "cover": {
+      "file": "Hx-4TbpsoIw.jpg",
+      "credit": "Justin Morgan",
+      "url": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw"
+    },
+    "p1": {
+      "file": "flRm0z3MEoA.jpg",
+      "credit": "Marissa Grootes",
+      "url": "https://unsplash.com/photos/person-holding-notepad-and-pen-flat-lay-photography-flRm0z3MEoA"
+    },
+    "p2": {
+      "file": "nNMBa7Y1Ymk.jpg",
+      "credit": "Priscilla Du Preez 🇨🇦",
+      "url": "https://unsplash.com/photos/two-people-sitting-at-a-table-with-laptops-nNMBa7Y1Ymk"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Proposals",
+      "title": "20 page proposal\n*ആരും* വായിക്കില്ല.",
+      "sub": "Customer നോക്കുന്നത് price-ഉം അവസാന page-ഉം മാത്രം.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Proposal അയച്ചു. *Silence.*",
+      "line": "Company history, 12 features, 6 case studies. Boss-നോട് explain ചെയ്യാൻ customer-ന് പറ്റുന്നില്ല.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "photo": "p1",
+      "eyebrow": "Framework",
+      "title": "ഒരു page, *4 ഭാഗം*",
+      "items": [
+        {
+          "h": "അവരുടെ problem",
+          "p": "അവർ പറഞ്ഞ വാക്കുകളിൽ."
+        },
+        {
+          "h": "നിങ്ങളുടെ fix",
+          "p": "3 points-ൽ കൂടരുത്."
+        },
+        {
+          "h": "Price",
+          "p": "ഒരു number, hidden costs ഇല്ല."
+        },
+        {
+          "h": "Next step + date",
+          "p": "\"15-ന് മുൻപ് confirm ചെയ്താൽ 1-ന് start.\""
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Tip 01",
+      "title": "അവരുടെ *വാക്കുകൾ* use ചെയ്യൂ",
+      "body": "Discovery call-ൽ അവർ പറഞ്ഞ problem അതേപടി ആദ്യ line-ൽ. \"ഇവർ കേട്ടിരുന്നു\" എന്ന് അവർക്ക് തോന്നണം."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "അയച്ചിട്ട് *walk through*",
+      "body": "Email-ൽ മാത്രം അയക്കരുത്. 15 മിനിറ്റ് call-ൽ ഒരുമിച്ച് നോക്കൂ. Questions അവിടെ തന്നെ തീരും."
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script",
+      "title": "Proposal *അയക്കുമ്പോൾ*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Proposal attach ചെയ്തിട്ടുണ്ട്. Doubts ഉണ്ടെങ്കിൽ പറയൂ.\""
+      ],
+      "after": [
+        "\"ഒരു page മാത്രം. നാളെ 11-ന് 15 മിനിറ്റ് ഒരുമിച്ച് നോക്കാമോ?\""
+      ]
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "One-page proposal",
+      "items": [
+        "അവരുടെ problem, അവരുടെ വാക്കുകളിൽ",
+        "Fix: 3 points മാത്രം",
+        "ഒരു clear price",
+        "Next step-ഉം date-ഉം",
+        "Call-ൽ ഒരുമിച്ച് walk through"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "One-page proposal\n*template* വേണോ?",
+      "sub": "Word-ൽ edit ചെയ്യാം. നിങ്ങളുടെ team-ന് copy ചെയ്യാം.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "20 page proposal ആരും വായിക്കില്ല.\n\nഒരു page: അവരുടെ problem അവരുടെ വാക്കുകളിൽ, നിങ്ങളുടെ fix, price, next step, date. പിന്നെ email-ൽ ഇട്ട് കാത്തിരിക്കരുത്, call-ൽ ഒരുമിച്ച് നോക്കൂ.\n\nOne-page proposal template വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #salesproposal #b2bsales #closingdeals #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

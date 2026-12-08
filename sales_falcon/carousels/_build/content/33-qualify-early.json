@@ -1,0 +1,106 @@
+{
+  "slug": "33-qualify-early",
+  "photos": {
+    "cover": {
+      "file": "0G2ZxV31kk4.jpg",
+      "credit": "Kazi Mizan",
+      "url": "https://unsplash.com/photos/man-in-gray-and-white-checkered-dress-shirt-0G2ZxV31kk4"
+    },
+    "p1": {
+      "file": "8eSrC43qdro.jpg",
+      "credit": "Hannah Olinger",
+      "url": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-with-a-pen-8eSrC43qdro"
+    },
+    "p2": {
+      "file": "FXYgbtMI418.jpg",
+      "credit": "Quaritsch Photography",
+      "url": "https://unsplash.com/photos/woman-pointing-yellow-sticky-paper-with-person-holding-pen-and-writing-on-paper-on-whiteboard-FXYgbtMI418"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Qualifying",
+      "title": "എല്ലാ lead-ഉം\n*customer* അല്ല.",
+      "sub": "ആദ്യ call-ൽ തന്നെ അറിയാൻ 4 questions.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Pipeline നിറയെ *maybe*",
+      "line": "3 മാസം follow-up ചെയ്തു. പിന്നെ അറിഞ്ഞു: budget ഇല്ല, decide ചെയ്യുന്നത് വേറെ ആൾ.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "4 *questions*",
+      "items": [
+        {
+          "h": "Problem",
+          "p": "\"ഇപ്പോൾ എന്താണ് പ്രശ്നം?\""
+        },
+        {
+          "h": "Budget range",
+          "p": "\"ഇതിന് ഏകദേശം എത്ര കണ്ടിട്ടുണ്ട്?\""
+        },
+        {
+          "h": "Decider",
+          "p": "\"നിങ്ങളെ കൂടാതെ ആരൊക്കെ decide ചെയ്യും?\""
+        },
+        {
+          "h": "Timeline",
+          "p": "\"എപ്പോഴേക്ക് start ചെയ്യണം?\""
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Budget *നേരത്തെ* ചോദിക്കൂ",
+      "body": "Exact number വേണ്ട, ഒരു range മതി. \"₹2L-ന് അടുത്തോ, ₹10L-ന് അടുത്തോ?\" എന്ന് ചോദിക്കാം."
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "Answer *ഇല്ലെങ്കിൽ*, അതും answer",
+      "body": "Problem പറയാൻ പറ്റുന്നില്ല, timeline ഇല്ല: ഇപ്പോൾ ready അല്ല. Nurture list-ലേക്ക് മാറ്റൂ.",
+      "script": "\"ഇപ്പോൾ ശരിയായ സമയം അല്ലെന്ന് തോന്നുന്നു. March-ൽ ഒന്ന് വിളിക്കട്ടേ?\""
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "Drop ചെയ്യുന്നത് *politely*",
+      "body": "Lead കളയുകയല്ല, സമയം ശരിയാക്കുകയാണ്. ഒരു date note ചെയ്യൂ, പിന്നെ അന്ന് വിളിക്കൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Qualify early",
+      "items": [
+        "ഇപ്പോൾ എന്താണ് പ്രശ്നം?",
+        "Budget range എത്ര?",
+        "ആരൊക്കെ decide ചെയ്യും?",
+        "എപ്പോഴേക്ക് വേണം?",
+        "Ready അല്ലെങ്കിൽ ഒരു date വെച്ച് മാറ്റൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "4 qualifying\n*questions* വേണോ?",
+      "sub": "Follow-up questions-ഉം, ഓരോ answer-ഉം എന്ത് പറയുന്നു എന്നും.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "എല്ലാ lead-ഉം customer അല്ല.\n\nആദ്യ call-ൽ 4 കാര്യം അറിയൂ: problem, budget range, ആരൊക്കെ decide ചെയ്യും, എപ്പോഴേക്ക്. Real buyers-ന്റെ ചെറിയ pipeline, maybe-കളുടെ നീണ്ട list-നേക്കാൾ നല്ലത്.\n\n4 qualifying questions വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #leadqualification #salespipeline #salesmanagement #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "36-one-on-one-coaching",
+  "photos": {
+    "cover": {
+      "file": "rRWiVQzLm7k.jpg",
+      "credit": "charlesdeluvio",
+      "url": "https://unsplash.com/photos/person-sitting-in-a-chair-in-front-of-a-man-rRWiVQzLm7k"
+    },
+    "p1": {
+      "file": "SLy10dQcFsc.jpg",
+      "credit": "Harkirt singh",
+      "url": "https://unsplash.com/photos/two-men-sitting-on-a-curb-looking-at-a-piece-of-paper-SLy10dQcFsc"
+    },
+    "p2": {
+      "file": "Dj5HnHMtkH0.jpg",
+      "credit": "Daria Pimkina",
+      "url": "https://unsplash.com/photos/woman-in-brown-coat-using-macbook-air-Dj5HnHMtkH0"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Coaching",
+      "title": "Rep-ഉമായി 1:1\n*number review* മാത്രമോ?",
+      "sub": "Numbers എന്ത് സംഭവിച്ചു എന്ന് പറയും. 1:1 അടുത്തത് മാറ്റണം.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "1:1 ഒരു *scolding* ആയി",
+      "line": "\"Target-ന് ഇനിയും ₹6L വേണം.\" Rep-ന് അത് അറിയാം. എങ്ങനെ എന്നാണ് അറിയാത്തത്.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "photo": "p1",
+      "eyebrow": "Framework",
+      "title": "20 മിനിറ്റ്, *3 ഭാഗം*",
+      "items": [
+        {
+          "h": "ഒരു deal (10 min)",
+          "p": "Stuck ആയ ഒന്ന്. എവിടെയാണ് നിന്നത്?"
+        },
+        {
+          "h": "ഒരു skill (7 min)",
+          "p": "ഒരു objection, ഒരു role play."
+        },
+        {
+          "h": "ഒരു commitment (3 min)",
+          "p": "അടുത്ത ആഴ്ച എന്ത് ചെയ്യും?"
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Tip 01",
+      "title": "Rep *ആദ്യം* സംസാരിക്കട്ടെ",
+      "body": "നിങ്ങൾ solution പറയും മുൻപ് ചോദിക്കൂ. Rep തന്നെ കണ്ടെത്തുന്ന fix അവർ ചെയ്യും.",
+      "script": "\"ഈ deal-ൽ നീ എന്ത് വേറെ ചെയ്യുമായിരുന്നു?\""
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "Commitment *എഴുതി* വെക്കൂ",
+      "body": "ഒരു line മതി: \"Vijay Traders-നെ വ്യാഴാഴ്ച വിളിച്ച് decider-നെ ചോദിക്കും.\" അടുത്ത 1:1 അത് കൊണ്ട് തുടങ്ങൂ."
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script",
+      "title": "1:1 *തുടങ്ങുമ്പോൾ*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Numbers എന്താ ഇങ്ങനെ? ഈ മാസം എന്താ plan?\""
+      ],
+      "after": [
+        "\"കഴിഞ്ഞ ആഴ്ച Vijay Traders-നെ വിളിക്കുമെന്ന് പറഞ്ഞു. എന്തായി?\""
+      ]
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "20-minute 1:1",
+      "items": [
+        "ഒരു stuck deal",
+        "ഒരു skill, ഒരു role play",
+        "Rep ആദ്യം സംസാരിക്കട്ടെ",
+        "ഒരു commitment എഴുതൂ",
+        "അടുത്ത 1:1 അത് കൊണ്ട് തുടങ്ങൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Save this",
+      "title": "അടുത്ത 1:1-ന്\n*മുൻപ്* നോക്കൂ",
+      "sub": "Save ചെയ്ത് മറ്റ് managers-ന് share ചെയ്യൂ.",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Rep-ഉമായി 1:1 വെറും number review ആണോ?\n\n20 മിനിറ്റ്: ഒരു stuck deal, ഒരു skill, ഒരു commitment. Rep ആദ്യം സംസാരിക്കട്ടെ, commitment എഴുതി വെക്കൂ, അടുത്ത 1:1 അത് കൊണ്ട് തുടങ്ങൂ.\n(Illustrative example.)\n\nSave ചെയ്ത് അടുത്ത 1:1-ന് മുൻപ് നോക്കൂ.",
+  "hashtags": "#salestips #salescoaching #salesmanagement #salesleadership #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

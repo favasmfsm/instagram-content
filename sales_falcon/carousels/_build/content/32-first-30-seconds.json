@@ -1,0 +1,109 @@
+{
+  "slug": "32-first-30-seconds",
+  "photos": {
+    "cover": {
+      "file": "5Hl5reICevY.jpg",
+      "credit": "Nathan Dumlao",
+      "url": "https://unsplash.com/photos/clear-hour-glass-5Hl5reICevY"
+    },
+    "p1": {
+      "file": "3fiztRMJPr8.jpg",
+      "credit": "Juan Hilario",
+      "url": "https://unsplash.com/photos/man-in-blue-crew-neck-shirt-wearing-black-framed-eyeglasses-holding-green-ceramic-mug-3fiztRMJPr8"
+    },
+    "p2": {
+      "file": "YamtliLQg2o.jpg",
+      "credit": "Ravi Sharma",
+      "url": "https://unsplash.com/photos/a-person-using-a-cell-phone-YamtliLQg2o"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Cold calling",
+      "title": "Call എടുത്തു.\n*ആദ്യ 30 seconds?*",
+      "sub": "അടുത്ത 5 മിനിറ്റ് കിട്ടുമോ എന്ന് ഇവിടെ തീരും.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "\"Sir, how are you?\" *call* കളയും",
+      "line": "Customer-ന് അറിയാം ഇത് sales call ആണെന്ന്. Small talk കൂടുന്തോറും patience കുറയും.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "photo": "p1",
+      "eyebrow": "Framework",
+      "title": "30 seconds, *3 ഭാഗം*",
+      "items": [
+        {
+          "h": "ആര് (5 sec)",
+          "p": "പേര്, company. ഒറ്റ line."
+        },
+        {
+          "h": "എന്തിന് ഇവരെ (15 sec)",
+          "p": "അവരെ തന്നെ വിളിക്കാൻ ഒരു reason."
+        },
+        {
+          "h": "Permission (10 sec)",
+          "p": "\"2 മിനിറ്റ് സംസാരിക്കാമോ?\""
+        }
+      ]
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script · Illustrative example",
+      "title": "Opening *ഇങ്ങനെ*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Sir, how are you? ഞാൻ ഒരു leading company-യിൽ നിന്നാണ്...\""
+      ],
+      "after": [
+        "\"Hi Rajesh, Arun from Northwind Foods. Kakkanad-ൽ പുതിയ outlet തുറന്നു എന്ന് കണ്ടു. 2 മിനിറ്റ് ഉണ്ടോ?\""
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Tip 01",
+      "title": "Reason *അവരുടേത്* ആകണം",
+      "body": "പുതിയ branch, ഒരു LinkedIn post, ഒരു common customer. \"ഞങ്ങൾ offer തരുന്നു\" ഒരു reason അല്ല."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "ചോദിച്ചിട്ട് *നിർത്തൂ*",
+      "body": "Permission ചോദിച്ച ശേഷം ഒന്നും പറയരുത്. Silence uncomfortable ആണ്, പക്ഷേ അവർ answer ചെയ്യട്ടെ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "ആദ്യ 30 seconds",
+      "items": [
+        "How are you, small talk വേണ്ട",
+        "പേരും company-യും ഒറ്റ line-ൽ",
+        "അവരെ വിളിക്കാൻ ഒരു real reason",
+        "\"2 മിനിറ്റ് ഉണ്ടോ?\" എന്ന് ചോദിക്കൂ",
+        "ചോദിച്ചിട്ട് നിർത്തൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Save this",
+      "title": "അടുത്ത calling-ന്\n*മുൻപ്* നോക്കൂ",
+      "sub": "Save ചെയ്ത് calling team-ന് share ചെയ്യൂ.",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Call എടുത്തു. ആദ്യ 30 seconds-ൽ എന്ത് പറയും?\n\n\"Sir, how are you?\" വേണ്ട. പേര്, അവരെ തന്നെ വിളിക്കാൻ ഒരു real reason, പിന്നെ \"2 മിനിറ്റ് ഉണ്ടോ?\" ചോദിച്ചിട്ട് നിർത്തൂ.\n(Illustrative example.)\n\nSave ചെയ്ത് അടുത്ത calling session-ന് മുൻപ് നോക്കൂ.",
+  "hashtags": "#salestips #coldcalling #salescalls #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

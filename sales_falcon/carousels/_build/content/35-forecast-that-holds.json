@@ -1,0 +1,105 @@
+{
+  "slug": "35-forecast-that-holds",
+  "photos": {
+    "cover": {
+      "file": "741iShluYhk.jpg",
+      "credit": "FIN",
+      "url": "https://unsplash.com/photos/a-calculator-sitting-on-top-of-a-pile-of-papers-741iShluYhk"
+    },
+    "p1": {
+      "file": "r1CDF8HXgJY.jpg",
+      "credit": "Road Ahead",
+      "url": "https://unsplash.com/photos/a-close-up-of-a-calendar-on-a-table-r1CDF8HXgJY"
+    },
+    "p2": {
+      "file": "-68PdYVLh3U.jpg",
+      "credit": "ThisisEngineering",
+      "url": "https://unsplash.com/photos/man-in-black-shirt-writing-on-white-board--68PdYVLh3U"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Forecasting",
+      "title": "\"ഈ മാസം close ആകും.\"\n*എല്ലാ* മാസവും.",
+      "sub": "Forecast hope-ൽ അല്ല, evidence-ൽ ആകണം.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Forecast ₹40L. *Actual* ₹18L.",
+      "line": "Rep-ന് deal ഇഷ്ടമാണ്, അതുകൊണ്ട് \"commit\". Customer ഇതുവരെ ഒന്നും പറഞ്ഞിട്ടില്ല. (Example numbers.)",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "3 *buckets*",
+      "items": [
+        {
+          "h": "Commit",
+          "p": "Decider-നെ കണ്ടു, price OK, date പറഞ്ഞു."
+        },
+        {
+          "h": "Likely",
+          "p": "Need clear, പക്ഷേ ഒരു കാര്യം ബാക്കി."
+        },
+        {
+          "h": "Maybe",
+          "p": "Interest ഉണ്ട്. Evidence ഇല്ല."
+        }
+      ],
+      "why": "ഒരു deal \"commit\" ആകാൻ 3 evidence-ഉം വേണം. ഒന്ന് കുറഞ്ഞാൽ likely."
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Evidence *ചോദിക്കൂ*",
+      "body": "\"Close ആകും\" എന്ന് rep പറയുമ്പോൾ ഒറ്റ question: \"Customer എന്ത് പറഞ്ഞു, എന്ന്?\""
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "Close date *customer* പറയണം",
+      "body": "Rep-ന്റെ target date അല്ല, customer പറഞ്ഞ date. ഇല്ലെങ്കിൽ ചോദിക്കാം:",
+      "script": "\"നിങ്ങളുടെ side-ൽ ഇത് എപ്പോൾ final ആകും?\""
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "എല്ലാ *തിങ്കളാഴ്ച*",
+      "body": "Commit list മാത്രം 15 മിനിറ്റ് review. Date രണ്ട് തവണ മാറിയ deal likely-ലേക്ക് മാറ്റൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Forecast that holds",
+      "items": [
+        "Commit, likely, maybe: 3 buckets",
+        "Commit = decider, price, date",
+        "\"Customer എന്ത് പറഞ്ഞു?\" ചോദിക്കൂ",
+        "Close date customer-ന്റേത്",
+        "തിങ്കളാഴ്ച 15 മിനിറ്റ് review"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Share this",
+      "title": "നിങ്ങളുടെ team lead-ന്\n*share* ചെയ്യൂ",
+      "sub": "അടുത്ത തിങ്കളാഴ്ച ഈ 3 buckets try ചെയ്യൂ.",
+      "keyLabel": "",
+      "keyword": "SHARE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "\"ഈ മാസം close ആകും.\" എല്ലാ മാസവും.\n\nForecast hope-ന്റെ list അല്ല, evidence-ന്റെ list ആണ്. Decider-നെ കണ്ടു, price OK, customer date പറഞ്ഞു: ഇത് മൂന്നും ഉണ്ടെങ്കിൽ മാത്രം commit.\n(Example numbers.)\n\nനിങ്ങളുടെ team lead-ന് share ചെയ്യൂ.",
+  "hashtags": "#salestips #salesforecast #salesmanagement #salesleadership #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

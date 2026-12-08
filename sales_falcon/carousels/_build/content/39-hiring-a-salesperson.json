@@ -1,0 +1,106 @@
+{
+  "slug": "39-hiring-a-salesperson",
+  "photos": {
+    "cover": {
+      "file": "b3AYk8HKCl0.jpg",
+      "credit": "Amy Hirschi",
+      "url": "https://unsplash.com/photos/woman-standing-by-wall-holding-mug-b3AYk8HKCl0"
+    },
+    "p1": {
+      "file": "8TCkE5KoXQo.jpg",
+      "credit": "Flipsnack",
+      "url": "https://unsplash.com/photos/a-woman-sitting-at-a-table-with-a-laptop-8TCkE5KoXQo"
+    },
+    "p2": {
+      "file": "0QvTyp0gH3A.jpg",
+      "credit": "LinkedIn Sales Solutions",
+      "url": "https://unsplash.com/photos/person-typing-on-macbook-pro-on-brown-wooden-table-during-daytime-photo-0QvTyp0gH3A"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Hiring",
+      "title": "Interview-ൽ നല്ല സംസാരം.\n*Field-ൽ zero.*",
+      "sub": "നന്നായി സംസാരിക്കുന്നവർ എല്ലാവരും നന്നായി sell ചെയ്യില്ല.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "ഒരു തെറ്റായ hire, *6 മാസം*",
+      "line": "Salary, training, നഷ്ടമായ leads. പിന്നെ വീണ്ടും hiring. Interview-ൽ കുറച്ച് കൂടി test ചെയ്യാമായിരുന്നു.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "4 *tests*",
+      "items": [
+        {
+          "h": "Numbers",
+          "p": "Last job-ലെ target-ഉം achievement-ഉം."
+        },
+        {
+          "h": "Role play",
+          "p": "10 മിനിറ്റ്, ഒരു real objection."
+        },
+        {
+          "h": "Follow-through",
+          "p": "ഒരു task അയക്കൂ, time-ന് reply വരുമോ?"
+        },
+        {
+          "h": "Reference",
+          "p": "Last manager-നെ ഒരു call."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Interview-ൽ *role play*",
+      "body": "നിങ്ങൾ customer. \"ഇത് expensive ആണ്\" എന്ന് പറയൂ. Answer-നേക്കാൾ നോക്കേണ്ടത്: അവർ ചോദ്യം ചോദിക്കുന്നുണ്ടോ?"
+    },
+    {
+      "type": "tip",
+      "n": "02",
+      "eyebrow": "Tip 02",
+      "title": "Numbers *specific* ആയി ചോദിക്കൂ",
+      "body": "\"Target achieve ചെയ്തിരുന്നു\" മതിയാവില്ല. Number ഓർമ്മയില്ലാത്തവർ track ചെയ്തിട്ടില്ല.",
+      "script": "\"കഴിഞ്ഞ വർഷം target എത്ര, achieve ചെയ്തത് എത്ര?\""
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "*Follow-up* test ചെയ്യൂ",
+      "body": "Interview കഴിഞ്ഞ് ഒരു ചെറിയ task: \"നാളെ 5-ന് മുൻപ് ഒരു follow-up email എഴുതി അയക്കൂ.\" Late ആണെങ്കിൽ അതാണ് answer."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Hiring a salesperson",
+      "items": [
+        "Last job numbers ചോദിക്കൂ",
+        "10 മിനിറ്റ് role play",
+        "ഒരു task, ഒരു deadline",
+        "Last manager-നെ വിളിക്കൂ",
+        "Talker-നെ അല്ല, follow-up ചെയ്യുന്നവരെ hire ചെയ്യൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Sales interview\n*questions* വേണോ?",
+      "sub": "Role play scripts-ഉം reference call questions-ഉം.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Interview-ൽ നല്ല സംസാരം. Field-ൽ zero.\n\nLast job-ലെ numbers ചോദിക്കൂ, interview-ൽ ഒരു role play, പിന്നെ ഒരു ചെറിയ task deadline-ഓടെ. നന്നായി സംസാരിക്കുന്നവരെയല്ല, follow-up ചെയ്യുന്നവരെ hire ചെയ്യൂ.\n\nSales interview questions വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #saleshiring #salesmanagement #salesleadership #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

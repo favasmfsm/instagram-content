@@ -1,0 +1,112 @@
+{
+  "slug": "41-expo-leads",
+  "photos": {
+    "cover": {
+      "file": "MSKqOpeNSt4.jpg",
+      "credit": "Jake Weirick",
+      "url": "https://unsplash.com/photos/man-in-hoodie-MSKqOpeNSt4"
+    },
+    "p1": {
+      "file": "oqY09oVTa3k.jpg",
+      "credit": "Rasheed Kemy",
+      "url": "https://unsplash.com/photos/man-in-train-holding-smartphone-oqY09oVTa3k"
+    },
+    "p2": {
+      "file": "MChSQHxGZrQ.jpg",
+      "credit": "Annie Spratt",
+      "url": "https://unsplash.com/photos/men-sitting-in-front-of-their-laptop-computer-MChSQHxGZrQ"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Expo leads",
+      "title": "Expo-ൽ 200 visiting cards.\n*പിന്നെ?*",
+      "sub": "Expo ഞായറാഴ്ച തീരും. Selling തിങ്കളാഴ്ച തുടങ്ങും.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "ഒരാഴ്ച കഴിഞ്ഞാൽ *cold*",
+      "line": "Cards ഒരു box-ൽ. ആര് വിളിക്കും എന്ന് ആർക്കും അറിയില്ല. Customer നിങ്ങളുടെ stall മറന്നു.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "അന്ന് രാത്രി *sort* ചെയ്യൂ",
+      "items": [
+        {
+          "h": "Hot",
+          "p": "Need, budget, date പറഞ്ഞു. 48 മണിക്കൂറിൽ call."
+        },
+        {
+          "h": "Warm",
+          "p": "Interest ഉണ്ട്. 24 മണിക്കൂറിൽ message."
+        },
+        {
+          "h": "Cold",
+          "p": "Card തന്നു, അത്ര മാത്രം. Monthly update."
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "eyebrow": "WhatsApp · Illustrative example",
+      "title": "24 മണിക്കൂറിൽ *message*",
+      "messages": [
+        {
+          "who": "you",
+          "label": "You",
+          "text": "Hi Sunil, ഇന്നലെ Kochi expo-ൽ സംസാരിച്ച Priya ആണ്. Cold storage-ന്റെ power bill കുറയ്ക്കുന്ന കാര്യം പറഞ്ഞിരുന്നല്ലോ. Details അയക്കട്ടേ?"
+        },
+        {
+          "who": "them",
+          "label": "Sunil K.",
+          "text": "Yes, അയക്കൂ. Thursday വിളിക്കൂ."
+        }
+      ],
+      "why": "അവർ പറഞ്ഞ കാര്യം mention ചെയ്താൽ അവർ നിങ്ങളെ ഓർക്കും."
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Generic *message* വേണ്ട",
+      "body": "\"Thank you for visiting our stall\" 200 പേർക്കും ഒരേ message. Stall-ൽ സംസാരിച്ച ഒരു കാര്യം card-ന്റെ പുറകിൽ എഴുതൂ."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "ഓരോ card-നും *ഒരു owner*",
+      "body": "Expo കഴിഞ്ഞ് തിങ്കളാഴ്ച cards reps-ന് വീതിക്കൂ. Owner ഇല്ലാത്ത lead ആരും വിളിക്കില്ല."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Expo follow-up",
+      "items": [
+        "Card-ന്റെ പുറകിൽ ഒരു note",
+        "അന്ന് രാത്രി hot, warm, cold",
+        "24 മണിക്കൂറിൽ personal message",
+        "Hot leads-നെ 48 മണിക്കൂറിൽ call",
+        "ഓരോ card-നും ഒരു owner"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Expo follow-up\n*messages* വേണോ?",
+      "sub": "Hot, warm, cold: ഓരോന്നിനും ready message.",
+      "keyword": "playbook"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Expo-ൽ 200 visiting cards. പിന്നെ?\n\nഅന്ന് രാത്രി തന്നെ hot, warm, cold ആയി sort ചെയ്യൂ. 24 മണിക്കൂറിൽ, stall-ൽ സംസാരിച്ച കാര്യം mention ചെയ്ത് ഒരു message. Hot leads-നെ 48 മണിക്കൂറിൽ call ചെയ്യൂ. ഓരോ card-നും ഒരു owner.\n(Illustrative example.)\n\nExpo follow-up messages വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+  "hashtags": "#salestips #tradeshow #leadfollowup #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

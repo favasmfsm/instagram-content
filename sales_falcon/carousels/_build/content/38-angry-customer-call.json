@@ -1,0 +1,113 @@
+{
+  "slug": "38-angry-customer-call",
+  "photos": {
+    "cover": {
+      "file": "jUh3oAczfak.jpg",
+      "credit": "Colin Lloyd",
+      "url": "https://unsplash.com/photos/man-in-black-jacket-holding-black-and-white-ceramic-mug-jUh3oAczfak"
+    },
+    "p1": {
+      "file": "wXJViXxHP44.jpg",
+      "credit": "Jessica Da Rosa",
+      "url": "https://unsplash.com/photos/woman-sitting-on-the-chair-wXJViXxHP44"
+    },
+    "p2": {
+      "file": "ebvCsRypmxM.jpg",
+      "credit": "Renáta-Adrienn",
+      "url": "https://unsplash.com/photos/grey-and-black-pen-on-calendar-book-ebvCsRypmxM"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Customer care",
+      "title": "Customer\n*ദേഷ്യത്തിലാണ്.* ഇനി?",
+      "sub": "ആദ്യ മിനിറ്റിൽ defend ചെയ്യരുത്.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "\"അത് ഞങ്ങളുടെ *mistake* അല്ല\"",
+      "line": "ഈ ഒരു വാചകം മതി customer പോകാൻ. ആദ്യം വേണ്ടത് explanation അല്ല, കേൾക്കലാണ്.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "photo": "p1",
+      "eyebrow": "Framework",
+      "title": "Angry call, *4 steps*",
+      "items": [
+        {
+          "h": "മുഴുവൻ കേൾക്കൂ",
+          "p": "ഇടയിൽ കയറരുത്."
+        },
+        {
+          "h": "തിരിച്ച് പറയൂ",
+          "p": "\"ഞാൻ മനസ്സിലാക്കിയത് ഇതാണ്...\""
+        },
+        {
+          "h": "Own ചെയ്യൂ",
+          "p": "വേറെ team-നെ blame ചെയ്യരുത്."
+        },
+        {
+          "h": "Fix + date",
+          "p": "എന്ത്, എപ്പോൾ എന്ന് പറയൂ."
+        }
+      ]
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script · Illustrative example",
+      "title": "Own *ചെയ്യുന്നത്*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"അത് delivery team-ന്റെ പ്രശ്നമാണ് sir.\""
+      ],
+      "after": [
+        "\"Delay ഞങ്ങളുടെ side-ൽ നിന്നാണ്, sorry. Replacement വെള്ളിയാഴ്ച 12-ന് മുൻപ് എത്തും.\""
+      ]
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Tip 01",
+      "title": "*Specific* fix മാത്രം",
+      "body": "\"ഞങ്ങൾ നോക്കാം\" ഒരു fix അല്ല. എന്ത് ചെയ്യും, ആര് ചെയ്യും, ഏത് date: മൂന്നും പറയൂ."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "Date-ന് *മുൻപ്* വിളിക്കൂ",
+      "body": "Customer വീണ്ടും വിളിക്കേണ്ടി വരരുത്. Fix തീർന്നാൽ നിങ്ങൾ തന്നെ വിളിച്ച് confirm ചെയ്യൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Angry customer call",
+      "items": [
+        "മുഴുവൻ കേൾക്കൂ, defend ചെയ്യരുത്",
+        "കേട്ടത് തിരിച്ച് പറയൂ",
+        "വേറെ team-നെ blame ചെയ്യരുത്",
+        "Fix: എന്ത്, ആര്, ഏത് date",
+        "Date-ന് മുൻപ് നിങ്ങൾ വിളിക്കൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Share this",
+      "title": "Sales, support team-ന്\n*share* ചെയ്യൂ",
+      "sub": "അടുത്ത complaint call-ന് മുൻപ് എല്ലാവരും കാണട്ടെ.",
+      "keyLabel": "",
+      "keyword": "SHARE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Customer ദേഷ്യത്തിലാണ്. ഇനി?\n\nമുഴുവൻ കേൾക്കൂ, കേട്ടത് തിരിച്ച് പറയൂ, വേറെ team-നെ blame ചെയ്യാതെ own ചെയ്യൂ, ഒരു specific fix-ഉം date-ഉം പറയൂ. പെട്ടെന്ന് honest fix കിട്ടുന്ന customer പലപ്പോഴും കൂടുതൽ കാലം നിൽക്കും.\n(Illustrative example.)\n\nനിങ്ങളുടെ sales, support team-ന് share ചെയ്യൂ.",
+  "hashtags": "#salestips #customerservice #customerretention #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}
