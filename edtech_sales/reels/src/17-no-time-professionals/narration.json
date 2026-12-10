@@ -1,0 +1,55 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "I don't have time means I can't see where it fits.",
+      "cap": "\"I don't have time\" means \"I can't see where it fits.\""
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "It's only 2 hours a day! Arguing that it's possible never works.",
+      "cap": "\"It's only 2 hours a day!\" Arguing that it's possible never works."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Don't argue. Show them their week.",
+      "cap": "Don't argue. Show them their week."
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Ask: Walk me through a normal weekday. Where's the quietest 45 minutes?",
+      "cap": "Ask: \"Walk me through a normal weekday. Where's the quietest 45 minutes?\""
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Listen for the slot: the 40-minute train ride, or after the kids sleep at 9:30.",
+      "cap": "Listen for the slot: the 40-minute train ride, or after the kids sleep at 9:30."
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Then the plan: 45 minutes on weekdays, one weekend block, recordings for missed days.",
+      "cap": "Then the plan: 45 minutes on weekdays, one weekend block, recordings for missed days."
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "They find the time themselves, so the objection is gone.",
+      "cap": "They find the time themselves, so the objection is gone."
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "On your next career call, ask for their weekday before you pitch. Follow for one script a day.",
+      "cap": "On your next career call, ask for their weekday before you pitch. Follow for one script a day."
+    }
+  ]
+}

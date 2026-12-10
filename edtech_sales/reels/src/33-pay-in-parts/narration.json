@@ -1,0 +1,55 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.05,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "Can we pay in instalments? They're asking how, not whether.",
+      "cap": "\"Can we pay in instalments?\" They're asking how, not whether."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "EMI is available, details in the PDF. A confusing answer brings the doubt back.",
+      "cap": "\"EMI is available, details in the PDF.\" A confusing answer brings the doubt back."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Be clear, be honest, and finish on the same call.",
+      "cap": "Be clear, be honest, and finish on the same call."
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Confirm first: Is this the batch you want for Aman?",
+      "cap": "Confirm first: \"Is this the batch you want for Aman?\""
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Then two options, not five: full payment, or 3 parts with exact dates.",
+      "cap": "Then two options, not five: full payment, or 3 parts with exact dates."
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Say every amount and charge out loud. Then send the link and stay on while they pay.",
+      "cap": "Say every amount and charge out loud. Then send the link and stay on while they pay."
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "The talk is about how to pay, not whether to join.",
+      "cap": "The talk is about how to pay, not whether to join."
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "Same day, send each amount, date and the refund rule in writing. Save this.",
+      "cap": "Same day, send each amount, date and the refund rule in writing. Save this."
+    }
+  ]
+}

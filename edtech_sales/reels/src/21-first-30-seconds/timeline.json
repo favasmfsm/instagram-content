@@ -1,0 +1,77 @@
+{
+  "duration": 43.26,
+  "scenes": {
+    "A": 0,
+    "B": 3.696,
+    "C": 9.584,
+    "D": 14.322,
+    "E": 19.505,
+    "F": 25.236,
+    "G": 31.046,
+    "H": 35.34
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "You lose most sales calls in the first 30 seconds.",
+      "start": 0.25,
+      "dur": 3.396
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"We have a great new batch with top faculty…\" Features before they know why you called.",
+      "start": 3.996,
+      "dur": 5.538
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Name, reason, permission. Then one easy question.",
+      "speaker": "counsellor",
+      "start": 9.884,
+      "dur": 4.389
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Their name first: \"Hi Priya, this is Rahul from ABC Academy.\"",
+      "speaker": "counsellor",
+      "start": 14.622,
+      "dur": 4.833
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Say why: \"You filled in our NEET form yesterday. Is now a good time for 2 minutes?\"",
+      "speaker": "counsellor",
+      "start": 19.805,
+      "dur": 5.381
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Then ask: \"Which class are you in right now?\" Leads who talk stay on the call.",
+      "speaker": "counsellor",
+      "start": 25.536,
+      "dur": 5.46
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "No fee, no pitch, and they're still listening at minute two.",
+      "speaker": "counsellor",
+      "start": 31.346,
+      "dur": 3.944
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Busy? Don't squeeze the pitch in. Say: \"Shall I call at 7 pm today?\" Save this.",
+      "speaker": "counsellor",
+      "start": 35.64,
+      "dur": 6.217
+    }
+  ]
+}

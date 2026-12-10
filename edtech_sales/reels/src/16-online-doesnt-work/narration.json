@@ -1,0 +1,62 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "My child can't focus in online classes. Here's how to answer.",
+      "cap": "\"My child can't focus in online classes.\" Here's how to answer."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Our classes are very interactive! Defending makes the parent dig in.",
+      "cap": "\"Our classes are very interactive!\" Defending makes the parent dig in.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Most parents aren't against online. They're against not knowing what's happening.",
+      "cap": "Most parents aren't against online. They're against not knowing what's happening.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Ask first: That's a fair worry. What happened in the online classes before?",
+      "cap": "Ask first: \"That's a fair worry. What happened in the online classes before?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Then show what they'll see: attendance alerts, camera-on tracking, a weekly report.",
+      "cap": "Then show what they'll see: attendance alerts, camera-on tracking, a weekly report.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Offer a trial week, and call the parent on day 4.",
+      "cap": "Offer a trial week, and call the parent on day 4.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "The worry was never online. It was not knowing. Now they'll know.",
+      "cap": "The worry was never online. It was not knowing. Now they'll know.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "Send a sample attendance alert on WhatsApp before the trial starts. Save this.",
+      "cap": "Send a sample attendance alert on WhatsApp before the trial starts. Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

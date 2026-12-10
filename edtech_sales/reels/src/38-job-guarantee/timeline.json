@@ -1,0 +1,78 @@
+{
+  "duration": 44.07,
+  "scenes": {
+    "A": 0,
+    "B": 4.088,
+    "C": 10.394,
+    "D": 16.073,
+    "E": 22.457,
+    "F": 28.606,
+    "G": 34.102,
+    "H": 38.005
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"Is there a job guarantee?\" Never promise a job.",
+      "start": 0.25,
+      "dur": 3.788
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"100% placement\" closes the sale today and brings angry reviews in six months.",
+      "speaker": "counsellor",
+      "start": 4.388,
+      "dur": 5.956
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "No institute controls who an employer hires. Say what you do control.",
+      "speaker": "counsellor",
+      "start": 10.694,
+      "dur": 5.329
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Say: \"No one can guarantee a job, and I won't. Here's what we do guarantee.\"",
+      "speaker": "counsellor",
+      "start": 16.373,
+      "dur": 6.034
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Portfolio projects, mock interviews, resume help and referrals to hiring partners.",
+      "speaker": "counsellor",
+      "start": 22.757,
+      "dur": 5.799
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Then ask: \"Which role are you aiming for?\" Show where the course covers it.",
+      "speaker": "counsellor",
+      "start": 28.906,
+      "dur": 5.146
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Honesty builds trust. Specifics sell.",
+      "speaker": "counsellor",
+      "start": 34.402,
+      "dur": 3.553
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "If it isn't in writing, don't say it on the call. Save this.",
+      "speaker": "counsellor",
+      "start": 38.305,
+      "dur": 4.362
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "duration": 39.42,
+  "scenes": {
+    "A": 0,
+    "B": 2.39,
+    "C": 6.998,
+    "D": 10.3,
+    "E": 14.62,
+    "F": 19.803,
+    "G": 26.945,
+    "H": 33.747
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Voice note അയക്കണോ, text അയക്കണോ?",
+      "start": 0.25,
+      "dur": 2.09
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "Price ഒരു 2 മിനിറ്റ് voice note-ൽ. Customer-ന് പിന്നെ അത് തിരയാൻ പറ്റില്ല.",
+      "start": 2.69,
+      "dur": 4.258
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Channel-ഉം message ആണ്. രണ്ടിനും ഒരു സമയമുണ്ട്.",
+      "start": 7.298,
+      "dur": 2.952
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Price, quotation, date, address: എപ്പോഴും text.",
+      "start": 10.6,
+      "dur": 3.971
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Sorry പറയാൻ, ഒരു കാര്യം explain ചെയ്യാൻ, deal തിരിച്ചുപിടിക്കാൻ: voice note.",
+      "start": 14.92,
+      "dur": 4.833
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Voice note 30 seconds-ൽ കൂടരുത്. അതിന് ശേഷം ഒരു line text summary: date, price, next step.",
+      "start": 20.103,
+      "dur": 6.792
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Voice note-ൽ sorry, text-ൽ \"Delivery 12th, extra charge ഇല്ല.\" Customer: \"OK, thanks!\"",
+      "start": 27.245,
+      "dur": 6.452
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "നിങ്ങൾ ഏതാണ് prefer ചെയ്യുന്നത്? \"voice\" or \"text\" എന്ന് comment ചെയ്യൂ.",
+      "start": 34.047,
+      "dur": 3.971
+    }
+  ]
+}

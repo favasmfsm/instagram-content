@@ -1,0 +1,77 @@
+{
+  "duration": 37.01,
+  "scenes": {
+    "A": 0,
+    "B": 2.39,
+    "C": 6.789,
+    "D": 11.971,
+    "E": 18.539,
+    "F": 22.702,
+    "G": 27.754,
+    "H": 32.284
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "ഒന്നും വാങ്ങാതെ ഒന്നും കൊടുക്കരുത്.",
+      "start": 0.25,
+      "dur": 2.09
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"ശരി sir, 10% കുറയ്ക്കാം.\" Customer ചിന്തിക്കും: \"ഇനിയും കുറയും.\"",
+      "speaker": "falcon",
+      "start": 2.69,
+      "dur": 4.049
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ഓരോ discount-നും പകരം ഒന്ന് ചോദിക്കൂ. അപ്പോൾ അത് ഒരു trade ആണ്, surrender അല്ല.",
+      "speaker": "falcon",
+      "start": 7.089,
+      "dur": 4.833
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "പകരം ചോദിക്കാൻ: advance payment, longer contract, ഒരു referral, അല്ലെങ്കിൽ ഒരു case study.",
+      "speaker": "falcon",
+      "start": 12.271,
+      "dur": 6.217
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"10% ചെയ്യാം, 12 മാസത്തെ contract ആണെങ്കിൽ. OK ആണോ?\"",
+      "speaker": "falcon",
+      "start": 18.839,
+      "dur": 3.814
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Discount ചോദിച്ചാൽ ഉടനെ yes പറയരുത്. ആദ്യം \"പകരം എന്ത്?\" എന്ന് ചിന്തിക്കൂ.",
+      "speaker": "falcon",
+      "start": 23.002,
+      "dur": 4.702
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Advance-ന് പകരം 5%. Cash flow-ഉം കിട്ടി, respect-ഉം കിട്ടി.",
+      "speaker": "falcon",
+      "start": 28.054,
+      "dur": 4.18
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Save ചെയ്യൂ. അടുത്ത negotiation-ന് മുൻപ് ഒന്ന് നോക്കൂ.",
+      "start": 32.584,
+      "dur": 3.03
+    }
+  ]
+}

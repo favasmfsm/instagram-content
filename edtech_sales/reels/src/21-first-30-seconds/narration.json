@@ -1,0 +1,61 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.05,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "You lose most sales calls in the first 30 seconds.",
+      "cap": "You lose most sales calls in the first 30 seconds."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "We have a great new batch with top faculty… Features before they know why you called.",
+      "cap": "\"We have a great new batch with top faculty…\" Features before they know why you called."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Name, reason, permission. Then one easy question.",
+      "cap": "Name, reason, permission. Then one easy question.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Their name first: Hi Priya, this is Rahul from ABC Academy.",
+      "cap": "Their name first: \"Hi Priya, this is Rahul from ABC Academy.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Say why: You filled in our NEET form yesterday. Is now a good time for 2 minutes?",
+      "cap": "Say why: \"You filled in our NEET form yesterday. Is now a good time for 2 minutes?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Then ask: Which class are you in right now? Leads who talk stay on the call.",
+      "cap": "Then ask: \"Which class are you in right now?\" Leads who talk stay on the call.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "No fee, no pitch, and they're still listening at minute two.",
+      "cap": "No fee, no pitch, and they're still listening at minute two.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "Busy? Don't squeeze the pitch in. Say: Shall I call at 7 pm today? Save this.",
+      "cap": "Busy? Don't squeeze the pitch in. Say: \"Shall I call at 7 pm today?\" Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

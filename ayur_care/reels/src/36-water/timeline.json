@@ -1,0 +1,74 @@
+{
+  "duration": 52.14,
+  "scenes": {
+    "A": 0,
+    "B": 3.33,
+    "C": 9.009,
+    "D": 15.942,
+    "E": 22.718,
+    "F": 30.069,
+    "G": 36.297,
+    "H": 43.726
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "ദിവസവും 8 glass ഐസ് വെള്ളം. നല്ലതാണോ?",
+      "start": 0.25,
+      "dur": 3.03
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "True or false? ഓരോന്നും guess ചെയ്ത് നോക്കൂ. A fun guide, not a diagnosis.",
+      "start": 3.63,
+      "dur": 5.329
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ഐസ് വെള്ളം കൂടുതൽ നല്ലത്? False. Ayurveda-യിൽ ഇളം ചൂടോ room temperature-ഓ ആണ് നല്ലത്.",
+      "speaker": "doctor",
+      "start": 9.309,
+      "dur": 6.583
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "ഒറ്റയടിക്ക് ഒരു bottle മതി? False. ഇരുന്ന്, പതുക്കെ, ദിവസം മുഴുവൻ കുറേശ്ശെ sip ചെയ്യുക.",
+      "speaker": "doctor",
+      "start": 16.242,
+      "dur": 6.426
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "ഭക്ഷണത്തോടൊപ്പം ധാരാളം വെള്ളം? False. Small sips മാത്രം. 30 മിനിറ്റ് മുൻപോ ശേഷമോ കുടിക്കുക.",
+      "speaker": "doctor",
+      "start": 23.018,
+      "dur": 7.001
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Try ചെയ്യൂ: ദഹനത്തിന് ജീരകവെള്ളം, cooling-ന് പതിമുഖം, തണുപ്പിൽ ചുക്കുവെള്ളം.",
+      "start": 30.369,
+      "dur": 5.878
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "ഇളം മഞ്ഞ urine, soft lips, steady energy. ആവശ്യം ഓരോരുത്തർക്കും വ്യത്യസ്തം. ശരീരം കേൾക്കൂ.",
+      "start": 36.597,
+      "dur": 7.079
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 44.026,
+      "dur": 6.713
+    }
+  ]
+}

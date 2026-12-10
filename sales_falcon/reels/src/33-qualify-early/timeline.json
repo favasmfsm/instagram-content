@@ -1,0 +1,76 @@
+{
+  "duration": 32.26,
+  "scenes": {
+    "A": 0,
+    "B": 2.024,
+    "C": 7.572,
+    "D": 10.378,
+    "E": 13.523,
+    "F": 18.497,
+    "G": 22.948,
+    "H": 27.478
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "എല്ലാ lead-ഉം customer അല്ല.",
+      "start": 0.25,
+      "dur": 1.724
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "3 മാസം follow-up ചെയ്തു. പിന്നെ അറിഞ്ഞു: budget ഇല്ല, decide ചെയ്യുന്നത് വേറെ ആൾ.",
+      "start": 2.324,
+      "dur": 5.198
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ആദ്യ call-ൽ തന്നെ 4 questions ചോദിക്കൂ.",
+      "speaker": "falcon",
+      "start": 7.872,
+      "dur": 2.456
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "\"ഇപ്പോൾ എന്താണ് പ്രശ്നം?\" \"എപ്പോഴേക്ക് start ചെയ്യണം?\"",
+      "speaker": "falcon",
+      "start": 10.678,
+      "dur": 2.795
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"₹2L-ന് അടുത്തോ, ₹10L-ന് അടുത്തോ?\" \"നിങ്ങളെ കൂടാതെ ആരൊക്കെ decide ചെയ്യും?\"",
+      "speaker": "falcon",
+      "start": 13.823,
+      "dur": 4.624
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Problem ഇല്ല, timeline ഇല്ല: ഇപ്പോൾ ready അല്ല. \"March-ൽ ഒന്ന് വിളിക്കട്ടേ?\"",
+      "speaker": "falcon",
+      "start": 18.797,
+      "dur": 4.101
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "ചെറിയ, real pipeline. നിറഞ്ഞ maybe list-നേക്കാൾ നല്ലത്.",
+      "speaker": "falcon",
+      "start": 23.248,
+      "dur": 4.18
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "4 qualifying questions വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 27.778,
+      "dur": 3.082
+    }
+  ]
+}

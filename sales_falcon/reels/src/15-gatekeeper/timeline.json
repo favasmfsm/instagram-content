@@ -1,0 +1,76 @@
+{
+  "duration": 34.85,
+  "scenes": {
+    "A": 0,
+    "B": 2.155,
+    "C": 6.763,
+    "D": 12.024,
+    "E": 16.71,
+    "F": 20.743,
+    "G": 25.639,
+    "H": 30.038
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"Sir busy ആണ്, പിന്നെ വിളിക്കൂ.\"",
+      "start": 0.25,
+      "dur": 1.855
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Sir-നോട് ഒരു കാര്യം സംസാരിക്കാനാണ്.\" ഇങ്ങനെ പറഞ്ഞാൽ വാതിൽ അടയും.",
+      "speaker": "falcon",
+      "start": 2.455,
+      "dur": 4.258
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Gatekeeper ഒരു wall അല്ല. Boss-ന്റെ calendar നോക്കുന്നത് അവരാണ്. അവരെ ally ആക്കൂ.",
+      "speaker": "falcon",
+      "start": 7.063,
+      "dur": 4.911
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "അവരുടെ പേര് ചോദിക്കൂ. അടുത്ത call \"Hello\" അല്ല, \"Hi Deepa\" എന്ന് തുടങ്ങൂ.",
+      "speaker": "falcon",
+      "start": 12.324,
+      "dur": 4.336
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"Last month-ലെ dispatch delay-യെ കുറിച്ച് 5 മിനിറ്റ് സംസാരിക്കാനാണ്.\"",
+      "speaker": "falcon",
+      "start": 17.01,
+      "dur": 3.683
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"Sir-നെ കിട്ടാൻ ഏറ്റവും നല്ല സമയം ഏതാണ്, Deepa?\" \"Free ആണോ?\" എന്ന് ചോദിക്കരുത്.",
+      "speaker": "falcon",
+      "start": 21.043,
+      "dur": 4.545
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "\"Deepa പറഞ്ഞതുപോലെ Thursday വിളിക്കുന്നു.\" ഇപ്പോൾ അവർ നിങ്ങളുടെ side-ൽ ആണ്.",
+      "start": 25.939,
+      "dur": 4.049
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Gatekeeper opener വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 30.338,
+      "dur": 3.109
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "duration": 41.09,
+  "scenes": {
+    "A": 0,
+    "B": 3.696,
+    "C": 7.442,
+    "D": 11.58,
+    "E": 17.729,
+    "F": 22.833,
+    "G": 28.486,
+    "H": 33.59
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Great call, no admission? You never asked.",
+      "start": 0.25,
+      "dur": 3.396
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Let me know if you're interested.\" Then nothing.",
+      "start": 3.996,
+      "dur": 3.396
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Summarise, recommend one batch, then ask.",
+      "speaker": "counsellor",
+      "start": 7.742,
+      "dur": 3.788
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Summarise: \"So Kabir wants 90+ in maths, and evenings suit him.\"",
+      "speaker": "counsellor",
+      "start": 11.88,
+      "dur": 5.799
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Recommend one: \"I'd recommend the Tuesday-Thursday evening batch.\"",
+      "speaker": "counsellor",
+      "start": 18.029,
+      "dur": 4.754
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Ask: \"Shall I reserve his seat in that batch today?\" Then stop talking.",
+      "speaker": "counsellor",
+      "start": 23.133,
+      "dur": 5.303
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Every call ends with a yes, a no, or a fixed next date.",
+      "speaker": "counsellor",
+      "start": 28.786,
+      "dur": 4.754
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "They hesitate? Ask: \"What would you need to feel sure?\" Save this.",
+      "speaker": "counsellor",
+      "start": 33.89,
+      "dur": 5.799
+    }
+  ]
+}

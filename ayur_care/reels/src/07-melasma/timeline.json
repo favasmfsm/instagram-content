@@ -1,0 +1,76 @@
+{
+  "duration": 46.63,
+  "scenes": {
+    "A": 0,
+    "B": 4.715,
+    "C": 7.886,
+    "D": 16.935,
+    "E": 21.778,
+    "F": 27.326,
+    "G": 32.822,
+    "H": 38.031
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "മുഖത്തെ ഈ dark patches ശ്രദ്ധിച്ചിട്ടുണ്ടോ? ഇത് Melasma ആകാം.",
+      "start": 0.25,
+      "dur": 4.415
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "Sunscreen ഉപയോഗിച്ചിട്ടും patches കൂടുന്നുണ്ടോ?",
+      "start": 5.015,
+      "dur": 2.821
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "കവിൾ, നെറ്റി, മേൽചുണ്ട്. Sun, hormones, അടുക്കളയിലെ ചൂട്, family history: ഇവയാണ് പ്രധാന triggers.",
+      "speaker": "doctor",
+      "start": 8.186,
+      "dur": 8.699
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "വീട്ടിൽ ഇരിക്കുമ്പോഴും sunscreen. ജനലിലൂടെ വരുന്ന light-ഉം patches കൂട്ടാം.",
+      "speaker": "doctor",
+      "start": 17.235,
+      "dur": 4.493
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "മുഖത്തിനും കഴുത്തിനും രണ്ട് വിരൽ നീളത്തിൽ. പുറത്താണെങ്കിൽ 2 മണിക്കൂറിൽ reapply.",
+      "speaker": "doctor",
+      "start": 22.078,
+      "dur": 5.198
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Lemon, toothpaste പോലുള്ള DIY hacks വേണ്ട. Patches scrub ചെയ്യരുത്.",
+      "speaker": "doctor",
+      "start": 27.626,
+      "dur": 5.146
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Melasma-ക്ക് ഒറ്റ രാത്രിയിലെ cure ഇല്ല. Patches കൂടുന്നുണ്ടെങ്കിൽ doctor-നെ കാണുക.",
+      "speaker": "doctor",
+      "start": 33.122,
+      "dur": 4.859
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 38.331,
+      "dur": 6.896
+    }
+  ]
+}

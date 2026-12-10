@@ -1,0 +1,71 @@
+{
+  "duration": 43.78,
+  "scenes": {
+    "A": 0,
+    "B": 4.166,
+    "C": 9.349,
+    "D": 12.442,
+    "E": 18.512,
+    "F": 24.975,
+    "G": 31.908,
+    "H": 35.889
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"I don't have time\" means \"I can't see where it fits.\"",
+      "start": 0.25,
+      "dur": 3.866
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"It's only 2 hours a day!\" Arguing that it's possible never works.",
+      "start": 4.466,
+      "dur": 4.833
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Don't argue. Show them their week.",
+      "start": 9.649,
+      "dur": 2.743
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Ask: \"Walk me through a normal weekday. Where's the quietest 45 minutes?\"",
+      "start": 12.742,
+      "dur": 5.721
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Listen for the slot: the 40-minute train ride, or after the kids sleep at 9:30.",
+      "start": 18.812,
+      "dur": 6.113
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Then the plan: 45 minutes on weekdays, one weekend block, recordings for missed days.",
+      "start": 25.275,
+      "dur": 6.583
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "They find the time themselves, so the objection is gone.",
+      "start": 32.208,
+      "dur": 3.631
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "On your next career call, ask for their weekday before you pitch. Follow for one script a day.",
+      "start": 36.189,
+      "dur": 6.191
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.05,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "It's all free on YouTube. Agree, then ask this.",
+      "cap": "\"It's all free on YouTube.\" Agree, then ask this."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "YouTube teachers aren't qualified. That sounds defensive, and the student likes those videos.",
+      "cap": "\"YouTube teachers aren't qualified.\" That sounds defensive, and the student likes those videos."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "You can't beat free on price. You don't need to.",
+      "cap": "You can't beat free on price. You don't need to.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Agree, then ask: True, there's great content there. How's it going so far?",
+      "cap": "Agree, then ask: \"True, there's great content there. How's it going so far?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Listen: I keep jumping between channels. Their own answer shows the gap.",
+      "cap": "Listen: \"I keep jumping between channels.\" Their own answer shows the gap.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Name it: a plan, regular tests, doubt support, and someone who checks.",
+      "cap": "Name it: a plan, regular tests, doubt support, and someone who checks.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "Keep the videos they like. You add what free can't give.",
+      "cap": "Keep the videos they like. You add what free can't give.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "Offer a free test first, and let the result make the case. Follow for one script a day.",
+      "cap": "Offer a free test first, and let the result make the case. Follow for one script a day.",
+      "speaker": "counsellor"
+    }
+  ]
+}

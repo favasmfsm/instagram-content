@@ -1,0 +1,75 @@
+{
+  "duration": 47.62,
+  "scenes": {
+    "A": 0,
+    "B": 3.173,
+    "C": 7.207,
+    "D": 13.278,
+    "E": 18.826,
+    "F": 25.471,
+    "G": 32.77,
+    "H": 38.762
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Dark circles-ന് concealer അല്ല ഉത്തരം.",
+      "start": 0.25,
+      "dur": 2.873
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "മറയ്ക്കാൻ concealer. പക്ഷേ എന്തുകൊണ്ട് വരുന്നു എന്ന് അറിയാമോ?",
+      "start": 3.473,
+      "dur": 3.683
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Genetic ആകാം. പലപ്പോഴും ഉറക്കക്കുറവ്, screen, dehydration, കണ്ണ് തിരുമ്മൽ.",
+      "speaker": "doctor",
+      "start": 7.507,
+      "dur": 5.721
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "20-20-20 rule: ഓരോ 20 മിനിറ്റിലും 20 seconds ദൂരേക്ക് നോക്കുക.",
+      "speaker": "doctor",
+      "start": 13.578,
+      "dur": 5.198
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "7–8 മണിക്കൂർ ഉറക്കം, ഒപ്പം ആവശ്യത്തിന് വെള്ളം. രാത്രി 10:30-നുള്ളിൽ ഉറങ്ങാൻ ശ്രമിക്കൂ.",
+      "speaker": "doctor",
+      "start": 19.126,
+      "dur": 6.296
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "5 മിനിറ്റ് cold compress. ഒരു തുള്ളി ബദാം എണ്ണ, മോതിരവിരൽ കൊണ്ട്. പുതിയ എണ്ണ ആണെങ്കിൽ patch test ആദ്യം.",
+      "speaker": "doctor",
+      "start": 25.771,
+      "dur": 6.949
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "കണ്ണ് തിരുമ്മരുത്. Genetic dark circles പൂർണ്ണമായി മാറില്ല, പക്ഷേ habits സഹായിക്കും.",
+      "start": 33.07,
+      "dur": 5.642
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 39.062,
+      "dur": 7.158
+    }
+  ]
+}

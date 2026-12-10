@@ -1,0 +1,75 @@
+{
+  "duration": 35.66,
+  "scenes": {
+    "A": 0,
+    "B": 2.39,
+    "C": 6.632,
+    "D": 12.99,
+    "E": 18.042,
+    "F": 21.919,
+    "G": 27.101,
+    "H": 30.926
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Happy customer ഉണ്ട്. Referral ചോദിച്ചോ?",
+      "start": 0.25,
+      "dur": 2.09
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"ആരെങ്കിലും ഉണ്ടെങ്കിൽ പറയണേ sir.\" ഇതിന് ആരും ഒരു പേര് പോലും പറയില്ല.",
+      "speaker": "falcon",
+      "start": 2.69,
+      "dur": 3.892
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ചോദിക്കാത്തത് pushy ആകുമോ എന്ന ഭയം കൊണ്ടാണ്. പക്ഷേ happy customer-ന് help ചെയ്യാൻ സന്തോഷമേ ഉള്ളൂ.",
+      "speaker": "falcon",
+      "start": 6.932,
+      "dur": 6.008
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Customer \"super\" എന്ന് പറയുന്ന ദിവസം ചോദിക്കൂ. Billing സമയത്തോ complaint-ന് ശേഷമോ അല്ല.",
+      "speaker": "falcon",
+      "start": 13.29,
+      "dur": 4.702
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"നിങ്ങളെപ്പോലെ ഈ problem ഉള്ള ഒരാളെ അറിയാമോ? ഒരു intro മതി.\"",
+      "speaker": "falcon",
+      "start": 18.342,
+      "dur": 3.527
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Forward ചെയ്യാൻ ഒരു ready message അയച്ചു കൊടുക്കൂ. Type ചെയ്യാനുള്ള പണി customer-ന് കൊടുക്കരുത്.",
+      "start": 22.219,
+      "dur": 4.833
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "\"Done, 2 പേർക്ക് അയച്ചു.\" Referral വന്നാൽ ഉടനെ നന്ദി പറയൂ.",
+      "start": 27.401,
+      "dur": 3.474
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Referral request message വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 31.226,
+      "dur": 3.03
+    }
+  ]
+}

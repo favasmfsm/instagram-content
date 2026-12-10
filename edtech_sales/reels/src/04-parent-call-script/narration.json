@@ -1,0 +1,62 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "The student says yes. The parent pays.",
+      "cap": "The student says yes. The parent pays."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Pitch to only one of them, and the other says no for both.",
+      "cap": "Pitch to only one of them, and the other says no for both.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "The student decides if they want it. The parent decides if it's worth it.",
+      "cap": "The student decides if they want it. The parent decides if it's worth it.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Ask the student early: Who usually decides on classes at home?",
+      "cap": "Ask the student early: \"Who usually decides on classes at home?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Then: Could we get her on the call for 5 minutes? I'd like her to hear the plan too.",
+      "cap": "Then: \"Could we get her on the call for 5 minutes? I'd like her to hear the plan too.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Ask the parent: What worries you most about this year? Then show one plan that answers both.",
+      "cap": "Ask the parent: \"What worries you most about this year?\" Then show one plan that answers both.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "One call, two yeses, and nothing heard second-hand.",
+      "cap": "One call, two yeses, and nothing heard second-hand.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "After the call, WhatsApp the parent three lines: the goal, the worry, the plan. Save this.",
+      "cap": "After the call, WhatsApp the parent three lines: the goal, the worry, the plan. Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

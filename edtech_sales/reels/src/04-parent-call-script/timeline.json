@@ -1,0 +1,78 @@
+{
+  "duration": 44.04,
+  "scenes": {
+    "A": 0,
+    "B": 3.461,
+    "C": 7.677,
+    "D": 12.624,
+    "E": 17.65,
+    "F": 23.225,
+    "G": 30.55,
+    "H": 34.949
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "The student says yes. The parent pays.",
+      "start": 0.25,
+      "dur": 3.161
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "Pitch to only one of them, and the other says no for both.",
+      "speaker": "counsellor",
+      "start": 3.761,
+      "dur": 3.866
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "The student decides if they want it. The parent decides if it's worth it.",
+      "speaker": "counsellor",
+      "start": 7.977,
+      "dur": 4.598
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Ask the student early: \"Who usually decides on classes at home?\"",
+      "speaker": "counsellor",
+      "start": 12.924,
+      "dur": 4.676
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Then: \"Could we get her on the call for 5 minutes? I'd like her to hear the plan too.\"",
+      "speaker": "counsellor",
+      "start": 17.95,
+      "dur": 5.224
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Ask the parent: \"What worries you most about this year?\" Then show one plan that answers both.",
+      "speaker": "counsellor",
+      "start": 23.525,
+      "dur": 6.975
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "One call, two yeses, and nothing heard second-hand.",
+      "speaker": "counsellor",
+      "start": 30.85,
+      "dur": 4.049
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "After the call, WhatsApp the parent three lines: the goal, the worry, the plan. Save this.",
+      "speaker": "counsellor",
+      "start": 35.249,
+      "dur": 7.393
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "duration": 35.47,
+  "scenes": {
+    "A": 0,
+    "B": 2.311,
+    "C": 6.841,
+    "D": 10.143,
+    "E": 15.195,
+    "F": 20.9,
+    "G": 25.795,
+    "H": 31.265
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Customer ദേഷ്യത്തിലാണ്. ഇനി?",
+      "start": 0.25,
+      "dur": 2.011
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"അത് delivery team-ന്റെ പ്രശ്നമാണ് sir.\" ഈ ഒരു വാചകം മതി customer പോകാൻ.",
+      "speaker": "falcon",
+      "start": 2.611,
+      "dur": 4.18
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ആദ്യം വേണ്ടത് explanation അല്ല, കേൾക്കലാണ്.",
+      "speaker": "falcon",
+      "start": 7.141,
+      "dur": 2.952
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "ഇടയിൽ കയറാതെ മുഴുവൻ കേൾക്കൂ. പിന്നെ: \"ഞാൻ മനസ്സിലാക്കിയത് ഇതാണ്...\"",
+      "speaker": "falcon",
+      "start": 10.443,
+      "dur": 4.702
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"Delay ഞങ്ങളുടെ side-ൽ നിന്നാണ്, sorry. Replacement വെള്ളിയാഴ്ച 12-ന് മുൻപ് എത്തും.\"",
+      "speaker": "falcon",
+      "start": 15.495,
+      "dur": 5.355
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"ഞങ്ങൾ നോക്കാം\" ഒരു fix അല്ല. എന്ത്, ആര്, ഏത് date: മൂന്നും പറയൂ.",
+      "speaker": "falcon",
+      "start": 21.2,
+      "dur": 4.545
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Date-ന് മുൻപ് നിങ്ങൾ തന്നെ വിളിച്ച് confirm ചെയ്യൂ. ദേഷ്യപ്പെട്ട customer loyal customer ആകും.",
+      "speaker": "falcon",
+      "start": 26.095,
+      "dur": 5.12
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "നിങ്ങളുടെ sales, support team-ന് share ചെയ്യൂ.",
+      "start": 31.565,
+      "dur": 2.508
+    }
+  ]
+}

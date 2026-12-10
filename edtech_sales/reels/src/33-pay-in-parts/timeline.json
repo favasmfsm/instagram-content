@@ -1,0 +1,71 @@
+{
+  "duration": 43.99,
+  "scenes": {
+    "A": 0,
+    "B": 4.453,
+    "C": 11.386,
+    "D": 15.576,
+    "E": 19.374,
+    "F": 26.386,
+    "G": 32.404,
+    "H": 36.229
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"Can we pay in instalments?\" They're asking how, not whether.",
+      "start": 0.25,
+      "dur": 4.153
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"EMI is available, details in the PDF.\" A confusing answer brings the doubt back.",
+      "start": 4.753,
+      "dur": 6.583
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Be clear, be honest, and finish on the same call.",
+      "start": 11.686,
+      "dur": 3.84
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Confirm first: \"Is this the batch you want for Aman?\"",
+      "start": 15.876,
+      "dur": 3.448
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Then two options, not five: full payment, or 3 parts with exact dates.",
+      "start": 19.674,
+      "dur": 6.661
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Say every amount and charge out loud. Then send the link and stay on while they pay.",
+      "start": 26.686,
+      "dur": 5.669
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "The talk is about how to pay, not whether to join.",
+      "start": 32.704,
+      "dur": 3.474
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Same day, send each amount, date and the refund rule in writing. Save this.",
+      "start": 36.529,
+      "dur": 6.06
+    }
+  ]
+}

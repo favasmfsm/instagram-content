@@ -1,0 +1,76 @@
+{
+  "duration": 37.9,
+  "scenes": {
+    "A": 0,
+    "B": 3.905,
+    "C": 9.035,
+    "D": 13.042,
+    "E": 16.423,
+    "F": 22.128,
+    "G": 29.061,
+    "H": 33.46
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"Partner-നോട് ഒന്ന് ചോദിക്കണം.\" പിന്നെ ഒരു മാസം reply ഇല്ല.",
+      "start": 0.25,
+      "dur": 3.605
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "നിങ്ങളുടെ pitch partner-ലേക്ക് എത്തുന്നത് രണ്ട് വരിയിൽ. അതും നിങ്ങൾ പറഞ്ഞതുപോലെ ആകില്ല.",
+      "start": 4.205,
+      "dur": 4.78
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "നിങ്ങൾ decision maker-നോടല്ല സംസാരിക്കുന്നത്. അത് ആദ്യം അറിയണം.",
+      "speaker": "falcon",
+      "start": 9.335,
+      "dur": 3.657
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "\"ഇതുപോലൊരു decision-ൽ നിങ്ങളെ കൂടാതെ ആരൊക്കെ ഉണ്ടാകും?\"",
+      "speaker": "falcon",
+      "start": 13.342,
+      "dur": 3.03
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"തീർച്ചയായും. അദ്ദേഹത്തിന് doubts ഉണ്ടാകും. 15 മിനിറ്റ് മൂന്നുപേരും കൂടി ഒരു call ആയാലോ?\"",
+      "speaker": "falcon",
+      "start": 16.723,
+      "dur": 5.355
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Forward ചെയ്യാൻ ഒരു 3-line summary അയക്കൂ: problem, solution, cost. Partner 30 seconds-ൽ വായിക്കും.",
+      "speaker": "falcon",
+      "start": 22.428,
+      "dur": 6.583
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "\"പിന്നെ പറയാം\" open ആയി വിടരുത്. Answer-ന് ഒരു date fix ചെയ്യൂ.",
+      "speaker": "falcon",
+      "start": 29.361,
+      "dur": 4.049
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Summary template വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 33.76,
+      "dur": 2.743
+    }
+  ]
+}

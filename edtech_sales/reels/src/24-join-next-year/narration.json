@@ -1,0 +1,61 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "We'll join next year often costs a student a year.",
+      "cap": "\"We'll join next year\" often costs a student a year."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Seats are filling fast! Pressure makes later feel even safer.",
+      "cap": "\"Seats are filling fast!\" Pressure makes \"later\" feel even safer."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Don't argue. Count the weeks together.",
+      "cap": "Don't argue. Count the weeks together.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Ask: If the exam is in May and he starts in April, that's about 4 weeks. How long does the syllabus need?",
+      "cap": "Ask: \"If the exam is in May and he starts in April, that's about 4 weeks. How long does the syllabus need?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Then offer a middle path: a weekend batch, or one plan for boards and entrance.",
+      "cap": "Then offer a middle path: a weekend batch, or one plan for boards and entrance.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Still later? Fix the date: Shall I call you on 20 March, after his last board paper?",
+      "cap": "Still \"later\"? Fix the date: \"Shall I call you on 20 March, after his last board paper?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "The parent does the math, so it's their decision, not your pressure.",
+      "cap": "The parent does the math, so it's their decision, not your pressure.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "No fake urgency. Use the real calendar. Save this.",
+      "cap": "No fake urgency. Use the real calendar. Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

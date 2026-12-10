@@ -1,0 +1,78 @@
+{
+  "duration": 44.72,
+  "scenes": {
+    "A": 0,
+    "B": 4.741,
+    "C": 10.812,
+    "D": 15.838,
+    "E": 21.908,
+    "F": 27.587,
+    "G": 32.613,
+    "H": 36.986
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"What if my child doesn't get selected?\" That's a buying signal.",
+      "start": 0.25,
+      "dur": 4.441
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Don't worry, selection is guaranteed.\" Promise a rank, and you lose their trust.",
+      "speaker": "counsellor",
+      "start": 5.041,
+      "dur": 5.721
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "They're already picturing joining. They need to know they won't be surprised.",
+      "speaker": "counsellor",
+      "start": 11.112,
+      "dur": 4.676
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Say: \"No one can honestly promise a selection. Here's what I can promise.\"",
+      "speaker": "counsellor",
+      "start": 16.138,
+      "dur": 5.721
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Every class in writing, regular tests with feedback, and a named mentor.",
+      "speaker": "counsellor",
+      "start": 22.208,
+      "dur": 5.329
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"You'll see his scores every month. If something isn't working, we'll change the plan.\"",
+      "speaker": "counsellor",
+      "start": 27.887,
+      "dur": 4.676
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "No guarantee needed. The parent knows they'll find out early.",
+      "speaker": "counsellor",
+      "start": 32.913,
+      "dur": 4.023
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Send your refund policy on WhatsApp before they pay, even if they don't ask. Save this.",
+      "speaker": "counsellor",
+      "start": 37.286,
+      "dur": 6.034
+    }
+  ]
+}

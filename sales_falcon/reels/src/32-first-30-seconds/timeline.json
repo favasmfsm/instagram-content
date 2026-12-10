@@ -1,0 +1,77 @@
+{
+  "duration": 38.35,
+  "scenes": {
+    "A": 0,
+    "B": 3.252,
+    "C": 9.323,
+    "D": 14.218,
+    "E": 16.867,
+    "F": 22.284,
+    "G": 28.355,
+    "H": 33.982
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Call എടുത്തു. ആദ്യ 30 seconds-ൽ എന്ത് പറയും?",
+      "start": 0.25,
+      "dur": 2.952
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Sir, how are you? ഞാൻ ഒരു leading company-യിൽ നിന്നാണ്...\" Small talk കൂടുന്തോറും patience കുറയും.",
+      "speaker": "falcon",
+      "start": 3.552,
+      "dur": 5.721
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "30 seconds, 3 ഭാഗം: ആര്, എന്തിന് ഇവരെ, permission.",
+      "speaker": "falcon",
+      "start": 9.623,
+      "dur": 4.545
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "5 seconds: പേര്, company. ഒറ്റ line.",
+      "speaker": "falcon",
+      "start": 14.518,
+      "dur": 2.299
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Reason അവരുടേത് ആകണം: പുതിയ branch, ഒരു LinkedIn post, ഒരു common customer.",
+      "speaker": "falcon",
+      "start": 17.167,
+      "dur": 5.068
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"Hi Rajesh, Arun from Northwind Foods. Kakkanad-ൽ പുതിയ outlet തുറന്നു എന്ന് കണ്ടു. 2 മിനിറ്റ് ഉണ്ടോ?\"",
+      "speaker": "falcon",
+      "start": 22.584,
+      "dur": 5.721
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Permission ചോദിച്ച ശേഷം നിർത്തൂ. Silence uncomfortable ആണ്, പക്ഷേ അവർ answer ചെയ്യട്ടെ.",
+      "speaker": "falcon",
+      "start": 28.655,
+      "dur": 5.277
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Save ചെയ്ത് അടുത്ത calling session-ന് മുൻപ് നോക്കൂ.",
+      "start": 34.282,
+      "dur": 2.664
+    }
+  ]
+}

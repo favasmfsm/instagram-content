@@ -1,0 +1,78 @@
+{
+  "duration": 44.69,
+  "scenes": {
+    "A": 0,
+    "B": 4.898,
+    "C": 10.472,
+    "D": 15.811,
+    "E": 21.804,
+    "F": 27.796,
+    "G": 31.621,
+    "H": 37.77
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"My child can't focus in online classes.\" Here's how to answer.",
+      "start": 0.25,
+      "dur": 4.598
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Our classes are very interactive!\" Defending makes the parent dig in.",
+      "speaker": "counsellor",
+      "start": 5.198,
+      "dur": 5.224
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Most parents aren't against online. They're against not knowing what's happening.",
+      "speaker": "counsellor",
+      "start": 10.772,
+      "dur": 4.989
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Ask first: \"That's a fair worry. What happened in the online classes before?\"",
+      "speaker": "counsellor",
+      "start": 16.111,
+      "dur": 5.642
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Then show what they'll see: attendance alerts, camera-on tracking, a weekly report.",
+      "speaker": "counsellor",
+      "start": 22.104,
+      "dur": 5.642
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Offer a trial week, and call the parent on day 4.",
+      "speaker": "counsellor",
+      "start": 28.096,
+      "dur": 3.474
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "The worry was never online. It was not knowing. Now they'll know.",
+      "speaker": "counsellor",
+      "start": 31.921,
+      "dur": 5.799
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Send a sample attendance alert on WhatsApp before the trial starts. Save this.",
+      "speaker": "counsellor",
+      "start": 38.07,
+      "dur": 5.224
+    }
+  ]
+}

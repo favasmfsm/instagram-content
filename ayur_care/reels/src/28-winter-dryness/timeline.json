@@ -1,0 +1,81 @@
+{
+  "duration": 52.02,
+  "scenes": {
+    "A": 0,
+    "B": 2.416,
+    "C": 6.371,
+    "D": 11.971,
+    "E": 17.363,
+    "F": 24.714,
+    "G": 29.818,
+    "H": 35.915,
+    "I": 43.736
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "തണുപ്പിൽ skin വലിഞ്ഞു മുറുകുന്നുണ്ടോ?",
+      "start": 0.25,
+      "dur": 2.116
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "Dry skin, flaky scalp, വിണ്ടുകീറിയ heels.",
+      "start": 2.716,
+      "dur": 3.605
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Ayurveda-യിൽ ഇത് Vata കൂടുന്ന കാലം. Dryness, roughness, cracking.",
+      "speaker": "doctor",
+      "start": 6.671,
+      "dur": 5.251
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "കുളിക്കുന്നതിന് മുൻപ് ഇളം ചൂടുള്ള എള്ളെണ്ണയോ വെളിച്ചെണ്ണയോ കൊണ്ട് 10 മിനിറ്റ് abhyanga.",
+      "speaker": "doctor",
+      "start": 12.271,
+      "dur": 5.042
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "ചൂടുവെള്ളം skin-നെ കൂടുതൽ dry ആക്കും. ഇളം ചൂട് മതി, 10 മിനിറ്റിൽ താഴെ. കുളി കഴിഞ്ഞ് ഉടൻ moisturiser.",
+      "start": 17.663,
+      "dur": 7.001
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "ചെറിയ വെളുത്ത flakes എല്ലാം dandruff അല്ല. Winter-ൽ അത് dry scalp ആകാം.",
+      "start": 25.014,
+      "dur": 4.754
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Heels: ഇളം ചൂടുവെള്ളത്തിൽ 10 മിനിറ്റ്, പിന്നെ നെയ്യോ എണ്ണയോ, socks ഇട്ട് ഉറങ്ങുക.",
+      "start": 30.118,
+      "dur": 5.747
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "ചൂടുള്ള soup, കഞ്ഞി, ഇളം ചൂടുവെള്ളം. ഉള്ളിൽ നിന്നും ഈർപ്പം. പുതിയ എണ്ണ ആണെങ്കിൽ patch test മറക്കരുത്.",
+      "start": 36.215,
+      "dur": 7.471
+    },
+    {
+      "id": "i",
+      "scene": "I",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 44.036,
+      "dur": 6.583
+    }
+  ]
+}

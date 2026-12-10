@@ -1,0 +1,76 @@
+{
+  "duration": 51.8,
+  "scenes": {
+    "A": 0,
+    "B": 2.233,
+    "C": 6.946,
+    "D": 12.416,
+    "E": 20.942,
+    "F": 28.005,
+    "G": 36.323,
+    "H": 43.256
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Deadline-ന് മുൻപ് pimples?",
+      "start": 0.25,
+      "dur": 1.933
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "Exams, deadlines, family stress. എല്ലാം മുഖത്ത് കാണാം.",
+      "start": 2.533,
+      "dur": 4.362
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Stress കൂടുമ്പോൾ cortisol കൂടും. Oil കൂടും, skin-ന്റെ repair പതുക്കെയാകും.",
+      "speaker": "doctor",
+      "start": 7.246,
+      "dur": 5.12
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Breakouts, itching, dull skin. വലിയ stress കഴിഞ്ഞ് 2–3 മാസത്തിന് ശേഷം hair fall-ഉം കൂടാം. അത് temporary ആണ്.",
+      "speaker": "doctor",
+      "start": 12.716,
+      "dur": 8.176
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "2-minute reset: 4 സെക്കൻഡ് ശ്വാസം എടുക്കുക, 4 പിടിക്കുക, 6-ൽ വിടുക. 5 തവണ.",
+      "speaker": "doctor",
+      "start": 21.242,
+      "dur": 6.713
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "രാത്രി self-abhyanga: ഇളം ചൂടുള്ള എള്ളെണ്ണ തലയിലും ഉള്ളംകാലിലും 5 മിനിറ്റ്. പുതിയ എണ്ണ ആണെങ്കിൽ patch test മറക്കരുത്.",
+      "speaker": "doctor",
+      "start": 28.305,
+      "dur": 7.967
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Screens off, നേരത്തെ ഉറക്കം, ദിവസവും ഒരു walk. Stress കുറയുമ്പോൾ skin-ഉം ശാന്തമാകും.",
+      "speaker": "doctor",
+      "start": 36.623,
+      "dur": 6.583
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 43.556,
+      "dur": 6.844
+    }
+  ]
+}

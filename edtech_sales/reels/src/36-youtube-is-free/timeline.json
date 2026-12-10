@@ -1,0 +1,77 @@
+{
+  "duration": 43.13,
+  "scenes": {
+    "A": 0,
+    "B": 4.166,
+    "C": 10.42,
+    "D": 13.931,
+    "E": 19.949,
+    "F": 25.289,
+    "G": 31.177,
+    "H": 35.602
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"It's all free on YouTube.\" Agree, then ask this.",
+      "start": 0.25,
+      "dur": 3.866
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"YouTube teachers aren't qualified.\" That sounds defensive, and the student likes those videos.",
+      "start": 4.466,
+      "dur": 5.904
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "You can't beat free on price. You don't need to.",
+      "speaker": "counsellor",
+      "start": 10.72,
+      "dur": 3.161
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Agree, then ask: \"True, there's great content there. How's it going so far?\"",
+      "speaker": "counsellor",
+      "start": 14.231,
+      "dur": 5.669
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Listen: \"I keep jumping between channels.\" Their own answer shows the gap.",
+      "speaker": "counsellor",
+      "start": 20.249,
+      "dur": 4.989
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Name it: a plan, regular tests, doubt support, and someone who checks.",
+      "speaker": "counsellor",
+      "start": 25.589,
+      "dur": 5.538
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Keep the videos they like. You add what free can't give.",
+      "speaker": "counsellor",
+      "start": 31.477,
+      "dur": 4.075
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Offer a free test first, and let the result make the case. Follow for one script a day.",
+      "speaker": "counsellor",
+      "start": 35.902,
+      "dur": 5.825
+    }
+  ]
+}

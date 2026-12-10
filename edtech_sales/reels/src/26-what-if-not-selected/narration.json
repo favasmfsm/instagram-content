@@ -1,0 +1,62 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "What if my child doesn't get selected? That's a buying signal.",
+      "cap": "\"What if my child doesn't get selected?\" That's a buying signal."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Don't worry, selection is guaranteed. Promise a rank, and you lose their trust.",
+      "cap": "\"Don't worry, selection is guaranteed.\" Promise a rank, and you lose their trust.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "They're already picturing joining. They need to know they won't be surprised.",
+      "cap": "They're already picturing joining. They need to know they won't be surprised.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Say: No one can honestly promise a selection. Here's what I can promise.",
+      "cap": "Say: \"No one can honestly promise a selection. Here's what I can promise.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Every class in writing, regular tests with feedback, and a named mentor.",
+      "cap": "Every class in writing, regular tests with feedback, and a named mentor.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "You'll see his scores every month. If something isn't working, we'll change the plan.",
+      "cap": "\"You'll see his scores every month. If something isn't working, we'll change the plan.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "No guarantee needed. The parent knows they'll find out early.",
+      "cap": "No guarantee needed. The parent knows they'll find out early.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "Send your refund policy on WhatsApp before they pay, even if they don't ask. Save this.",
+      "cap": "Send your refund policy on WhatsApp before they pay, even if they don't ask. Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "Is there a job guarantee? Never promise a job.",
+      "cap": "\"Is there a job guarantee?\" Never promise a job."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "100% placement closes the sale today and brings angry reviews in six months.",
+      "cap": "\"100% placement\" closes the sale today and brings angry reviews in six months.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "No institute controls who an employer hires. Say what you do control.",
+      "cap": "No institute controls who an employer hires. Say what you do control.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Say: No one can guarantee a job, and I won't. Here's what we do guarantee.",
+      "cap": "Say: \"No one can guarantee a job, and I won't. Here's what we do guarantee.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Portfolio projects, mock interviews, resume help and referrals to hiring partners.",
+      "cap": "Portfolio projects, mock interviews, resume help and referrals to hiring partners.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Then ask: Which role are you aiming for? Show where the course covers it.",
+      "cap": "Then ask: \"Which role are you aiming for?\" Show where the course covers it.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "Honesty builds trust. Specifics sell.",
+      "cap": "Honesty builds trust. Specifics sell.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "If it isn't in writing, don't say it on the call. Save this.",
+      "cap": "If it isn't in writing, don't say it on the call. Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

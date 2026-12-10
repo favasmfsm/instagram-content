@@ -1,0 +1,79 @@
+{
+  "duration": 45.33,
+  "scenes": {
+    "A": 0,
+    "B": 3.487,
+    "C": 6.919,
+    "D": 9.647,
+    "E": 14.986,
+    "F": 20.404,
+    "G": 27.258,
+    "H": 33.251,
+    "I": 36.474
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Pimples മാറുന്നില്ലേ? Problem products അല്ലായിരിക്കാം.",
+      "start": 0.25,
+      "dur": 3.187
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "ദിവസവും ചെയ്യുന്ന 6 habits pimples കൂട്ടാം.",
+      "start": 3.787,
+      "dur": 3.082
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ഓരോ habit-നും ഒരു simple swap.",
+      "start": 7.219,
+      "dur": 2.377
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Phone screen ദിവസവും wipe ചെയ്യുക. Pillowcase ആഴ്ചയിൽ 2 തവണ മാറ്റുക.",
+      "start": 9.947,
+      "dur": 4.989
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Pimple പൊട്ടിക്കരുത്. ഞെക്കുന്നത് inflammation കൂട്ടും, പാടുകൾ ബാക്കിയാക്കും.",
+      "start": 15.286,
+      "dur": 5.068
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Ayurveda-യിൽ acne Pitta-യുമായി ബന്ധപ്പെട്ടതാണ്. Fried, spicy, late-night snacks കുറയ്ക്കുക.",
+      "start": 20.704,
+      "dur": 6.504
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "ദിവസം 2 തവണ മാത്രം കഴുകുക, harsh scrub വേണ്ട. Makeup ഇട്ട് ഉറങ്ങരുത്.",
+      "start": 27.558,
+      "dur": 5.642
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Products മാറ്റുന്നതിന് മുൻപ് habits മാറ്റി നോക്കൂ.",
+      "start": 33.551,
+      "dur": 2.873
+    },
+    {
+      "id": "i",
+      "scene": "I",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 36.774,
+      "dur": 7.158
+    }
+  ]
+}

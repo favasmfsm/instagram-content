@@ -1,0 +1,71 @@
+{
+  "duration": 42.03,
+  "scenes": {
+    "A": 0,
+    "B": 2.442,
+    "C": 6.841,
+    "D": 10.587,
+    "E": 16.005,
+    "F": 25.707,
+    "G": 31.333,
+    "H": 37.456
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Deal close ആയി. Payment വന്നില്ല.",
+      "start": 0.25,
+      "dur": 2.142
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Sir, payment എപ്പോൾ ആകും?\" Vague ആയ ചോദ്യത്തിന് vague ആയ answer.",
+      "start": 2.742,
+      "dur": 4.049
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Payment വരും വരെ sale complete അല്ല. ചോദിക്കാൻ മടിക്കേണ്ട.",
+      "start": 7.141,
+      "dur": 3.396
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Order confirm ചെയ്യുമ്പോൾ തന്നെ payment date, amount, ആര് approve ചെയ്യും എന്ന് എഴുതി വെക്കൂ.",
+      "start": 10.887,
+      "dur": 5.068
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"Hi Anitha, invoice #2041 (₹1.8L) വ്യാഴാഴ്ച due ആണ്.\" Due date-ന് മുൻപ് ചോദിച്ചാൽ reminder, ശേഷം ചോദിച്ചാൽ chasing.",
+      "start": 16.305,
+      "dur": 9.352
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"₹1.8L ഇന്ന് due ആണ്. ഇന്ന് process ആകുമോ, അതോ ഏത് date-ൽ ഇടാം?\"",
+      "start": 26.007,
+      "dur": 5.277
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "7 ദിവസം കഴിഞ്ഞാൽ message അല്ല, call. Approval ആണോ, cash ആണോ, complaint ആണോ എന്ന് ചോദിക്കൂ.",
+      "start": 31.633,
+      "dur": 5.773
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Reminder messages വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 37.756,
+      "dur": 2.873
+    }
+  ]
+}

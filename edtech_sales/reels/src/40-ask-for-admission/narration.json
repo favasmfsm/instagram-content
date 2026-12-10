@@ -1,0 +1,61 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "Great call, no admission? You never asked.",
+      "cap": "Great call, no admission? You never asked."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Let me know if you're interested. Then nothing.",
+      "cap": "\"Let me know if you're interested.\" Then nothing."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Summarise, recommend one batch, then ask.",
+      "cap": "Summarise, recommend one batch, then ask.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Summarise: So Kabir wants 90 plus in maths, and evenings suit him.",
+      "cap": "Summarise: \"So Kabir wants 90+ in maths, and evenings suit him.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Recommend one: I'd recommend the Tuesday-Thursday evening batch.",
+      "cap": "Recommend one: \"I'd recommend the Tuesday-Thursday evening batch.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Ask: Shall I reserve his seat in that batch today? Then stop talking.",
+      "cap": "Ask: \"Shall I reserve his seat in that batch today?\" Then stop talking.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "Every call ends with a yes, a no, or a fixed next date.",
+      "cap": "Every call ends with a yes, a no, or a fixed next date.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "They hesitate? Ask: What would you need to feel sure? Save this.",
+      "cap": "They hesitate? Ask: \"What would you need to feel sure?\" Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

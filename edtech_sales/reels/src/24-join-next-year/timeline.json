@@ -1,0 +1,77 @@
+{
+  "duration": 44.51,
+  "scenes": {
+    "A": 0,
+    "B": 4.009,
+    "C": 8.957,
+    "D": 12.05,
+    "E": 20.263,
+    "F": 26.569,
+    "G": 33.345,
+    "H": 38.292
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"We'll join next year\" often costs a student a year.",
+      "start": 0.25,
+      "dur": 3.709
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Seats are filling fast!\" Pressure makes \"later\" feel even safer.",
+      "start": 4.309,
+      "dur": 4.598
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Don't argue. Count the weeks together.",
+      "speaker": "counsellor",
+      "start": 9.257,
+      "dur": 2.743
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Ask: \"If the exam is in May and he starts in April, that's about 4 weeks. How long does the syllabus need?\"",
+      "speaker": "counsellor",
+      "start": 12.35,
+      "dur": 7.863
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Then offer a middle path: a weekend batch, or one plan for boards and entrance.",
+      "speaker": "counsellor",
+      "start": 20.563,
+      "dur": 5.956
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Still \"later\"? Fix the date: \"Shall I call you on 20 March, after his last board paper?\"",
+      "speaker": "counsellor",
+      "start": 26.869,
+      "dur": 6.426
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "The parent does the math, so it's their decision, not your pressure.",
+      "speaker": "counsellor",
+      "start": 33.645,
+      "dur": 4.598
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "No fake urgency. Use the real calendar. Save this.",
+      "speaker": "counsellor",
+      "start": 38.592,
+      "dur": 4.519
+    }
+  ]
+}
