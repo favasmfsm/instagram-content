@@ -1,0 +1,29 @@
+{
+  "modelId": "eleven_v4",
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "Parents say it's too expensive?",
+      "cap": "Parents say it's too expensive?"
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Here's what to say on the next call.",
+      "cap": "Here's what to say on the next call."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Let's compare the cost of one more year lost.",
+      "cap": "Let's compare the cost of one more year lost."
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Save this Save this",
+      "cap": "Save this"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "duration": 11.33,
+  "scenes": {
+    "A": 0,
+    "B": 2.888,
+    "C": 4.807,
+    "D": 7.509
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Price കൂടുതലാണ് എന്ന് customer പറഞ്ഞോ?",
+      "speaker": "falcon",
+      "start": 0.25,
+      "dur": 2.508
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "അടുത്ത call-ൽ ഇത് പറയൂ.",
+      "start": 3.188,
+      "dur": 1.489
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ഏത് option-മായാണ് compare ചെയ്യുന്നത്?",
+      "speaker": "falcon",
+      "start": 5.107,
+      "dur": 2.273
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Save ചെയ്യൂ",
+      "start": 7.809,
+      "dur": 2.038
+    }
+  ]
+}

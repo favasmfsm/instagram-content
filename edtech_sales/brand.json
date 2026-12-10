@@ -3,6 +3,7 @@
   "name": "EdTech Sales Master",
   "ideas_csv": "carousel-ideas.csv",
   "formats": {
-    "carousel": {"dir": ".", "slides": "png/*.png", "caption": "caption.txt", "daily": true, "per_day": 2}
+    "carousel": {"dir": ".", "slides": "png/*.png", "caption": "caption.txt", "daily": true, "per_day": 2},
+    "reel": {"dir": "reels", "files": "Reel-*.mp4", "caption": "{stem}.md", "daily": true}
   }
 }

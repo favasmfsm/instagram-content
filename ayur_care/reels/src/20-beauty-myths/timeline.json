@@ -1,0 +1,84 @@
+{
+  "duration": 55.26,
+  "scenes": {
+    "A": 0,
+    "B": 2.651,
+    "C": 8.8,
+    "D": 16.256,
+    "E": 22.326,
+    "F": 30.226,
+    "G": 36.349,
+    "H": 43.073,
+    "Z": 46.453
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "ഈ beauty myths നിങ്ങളും വിശ്വസിച്ചിരുന്നോ?",
+      "start": 0.25,
+      "dur": 2.351
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "True or false? ഓരോന്നും guess ചെയ്ത് നോക്കൂ. A fun guide, not a diagnosis.",
+      "start": 2.951,
+      "dur": 5.799
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Fair skin = healthy skin? False. Healthy skin-ന് ഒരു നിറമില്ല. Even tone-ഉം glow-ഉം ആണ് പ്രധാനം.",
+      "speaker": "doctor",
+      "start": 9.1,
+      "dur": 7.105
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Natural products-ന് reaction ഉണ്ടാകില്ല? False. Natural ആയാലും patch test നിർബന്ധം.",
+      "speaker": "doctor",
+      "start": 16.556,
+      "dur": 5.721
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "മുടി വെട്ടിയാൽ വേഗം വളരും? False. മുടി വളരുന്നത് scalp-ൽ നിന്നാണ്. Trim അറ്റം പൊട്ടുന്നത് കുറയ്ക്കും.",
+      "speaker": "doctor",
+      "start": 22.626,
+      "dur": 7.549
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Oily skin-ന് moisturiser വേണ്ട? False. Oily skin-നും light moisturiser വേണം.",
+      "speaker": "doctor",
+      "start": 30.526,
+      "dur": 5.773
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Melasma ഒറ്റ രാത്രി കൊണ്ട് മാറ്റാം? False. Melasma-ക്ക് patience-ഉം long-term care-ഉം വേണം.",
+      "speaker": "doctor",
+      "start": 36.649,
+      "dur": 6.374
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "ഇതിൽ ഏതാണ് നിങ്ങൾ വിശ്വസിച്ചിരുന്നത്? Comment ചെയ്യൂ.",
+      "start": 43.373,
+      "dur": 3.03
+    },
+    {
+      "id": "z",
+      "scene": "Z",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 46.753,
+      "dur": 7.105
+    }
+  ]
+}

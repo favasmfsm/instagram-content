@@ -1,0 +1,55 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "I'll think about it means I'm not sure yet.",
+      "cap": "\"I'll think about it\" means \"I'm not sure yet.\""
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Most counsellors reply, Sure, take your time. Call me back. That's where the admission dies.",
+      "cap": "Most counsellors reply, \"Sure, take your time. Call me back.\" That's where the admission dies.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "They don't need time. They need one doubt answered.",
+      "cap": "They don't need time. They need one doubt answered.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Ask: Of course. Is it more about the course, the timing or the fee?",
+      "cap": "Ask: \"Of course. Is it more about the course, the timing or the fee?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "If it's family: What do you think they'll ask? Then send those answers on WhatsApp.",
+      "cap": "If it's family: \"What do you think they'll ask?\" Then send those answers on WhatsApp.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "A vague maybe becomes a real objection you can handle.",
+      "cap": "A vague maybe becomes a real objection you can handle.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "Before you hang up, say: Is tomorrow at 7 or Saturday morning better? Follow for one script a day.",
+      "cap": "Before you hang up, say: \"Is tomorrow at 7 or Saturday morning better?\" Follow for one script a day.",
+      "speaker": "counsellor"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "duration": 47.96,
+  "scenes": {
+    "A": 0,
+    "B": 4.009,
+    "C": 10.394,
+    "D": 14.845,
+    "E": 19.479,
+    "F": 27.065,
+    "G": 32.639,
+    "H": 36.934
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "A parent names another institute. Don't attack it.",
+      "start": 0.25,
+      "dur": 3.709
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Their faculty isn't good.\" \"We'll match that price.\" Both replies lose you the parent.",
+      "speaker": "counsellor",
+      "start": 4.309,
+      "dur": 6.034
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "They're comparing, not leaving. They're still on the phone with you.",
+      "start": 10.694,
+      "dur": 4.101
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Get curious: \"That's a good option. What did you like about them?\"",
+      "speaker": "counsellor",
+      "start": 15.145,
+      "dur": 4.284
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Then compare on four things: batch size, doubt support, tests and feedback, results.",
+      "speaker": "counsellor",
+      "start": 19.779,
+      "dur": 7.236
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Send a blank comparison sheet on WhatsApp. Never fill in their column yourself.",
+      "speaker": "counsellor",
+      "start": 27.365,
+      "dur": 5.224
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "You keep your fee, and the parent remembers who helped them choose.",
+      "speaker": "counsellor",
+      "start": 32.939,
+      "dur": 3.944
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Next call, say: \"Ask them three things: batch size, who clears doubts, and how often tests are reviewed.\" Save this.",
+      "speaker": "counsellor",
+      "start": 37.234,
+      "dur": 9.326
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "duration": 39.96,
+  "scenes": {
+    "A": 0,
+    "B": 3.618,
+    "C": 10.968,
+    "D": 15.106,
+    "E": 20.602,
+    "F": 26.255,
+    "G": 30.471
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"I'll think about it\" means \"I'm not sure yet.\"",
+      "start": 0.25,
+      "dur": 3.318
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "Most counsellors reply, \"Sure, take your time. Call me back.\" That's where the admission dies.",
+      "speaker": "counsellor",
+      "start": 3.918,
+      "dur": 7.001
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "They don't need time. They need one doubt answered.",
+      "speaker": "counsellor",
+      "start": 11.268,
+      "dur": 3.788
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Ask: \"Of course. Is it more about the course, the timing or the fee?\"",
+      "speaker": "counsellor",
+      "start": 15.406,
+      "dur": 5.146
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "If it's family: \"What do you think they'll ask?\" Then send those answers on WhatsApp.",
+      "speaker": "counsellor",
+      "start": 20.902,
+      "dur": 5.303
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "A vague maybe becomes a real objection you can handle.",
+      "speaker": "counsellor",
+      "start": 26.555,
+      "dur": 3.866
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Before you hang up, say: \"Is tomorrow at 7 or Saturday morning better?\" Follow for one script a day.",
+      "speaker": "counsellor",
+      "start": 30.771,
+      "dur": 7.784
+    }
+  ]
+}

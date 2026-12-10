@@ -1,0 +1,77 @@
+{
+  "duration": 34.35,
+  "scenes": {
+    "A": 0,
+    "B": 1.789,
+    "C": 7.572,
+    "D": 9.934,
+    "E": 13.079,
+    "F": 19.15,
+    "G": 24.202,
+    "H": 29.907
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"അവർക്ക് ഇതിലും കുറവാണ്.\"",
+      "start": 0.25,
+      "dur": 1.489
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"അവരുടെ quality മോശമാണ് sir.\" Competitor-നെ കുറ്റം പറഞ്ഞാൽ customer-ന്റെ choice-നെയാണ് കുറ്റം പറയുന്നത്.",
+      "speaker": "falcon",
+      "start": 2.089,
+      "dur": 5.433
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Cheaper ആകേണ്ട. Clearer ആകൂ.",
+      "speaker": "falcon",
+      "start": 7.872,
+      "dur": 2.011
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "\"നല്ലത്. അവരുടെ offer-ൽ എന്തൊക്കെയാണ് ഉള്ളത്?\"",
+      "speaker": "falcon",
+      "start": 10.234,
+      "dur": 2.795
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Delivery time, installation, support, warranty. Offer ഒരുപോലെ ആണോ എന്ന് check ചെയ്യൂ.",
+      "speaker": "falcon",
+      "start": 13.379,
+      "dur": 5.721
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"ഞങ്ങൾ 48 മണിക്കൂറിൽ site-ൽ എത്തും. നിങ്ങളുടെ factory-ക്ക് അത് എത്ര important ആണ്?\"",
+      "speaker": "falcon",
+      "start": 19.45,
+      "dur": 4.702
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Customer-ന് വേണ്ടത് ഏറ്റവും കുറഞ്ഞ price മാത്രം ആണെങ്കിൽ politely വിടൂ. Margin കളഞ്ഞ് ജയിക്കേണ്ട.",
+      "speaker": "falcon",
+      "start": 24.502,
+      "dur": 5.355
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Competitor scripts വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 30.207,
+      "dur": 2.743
+    }
+  ]
+}

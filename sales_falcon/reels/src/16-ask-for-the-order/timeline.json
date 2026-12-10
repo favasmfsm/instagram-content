@@ -1,0 +1,77 @@
+{
+  "duration": 36.36,
+  "scenes": {
+    "A": 0,
+    "B": 3.252,
+    "C": 7.938,
+    "D": 12.703,
+    "E": 16.214,
+    "F": 20.665,
+    "G": 26.788,
+    "H": 31.918
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Meeting നന്നായി പോയി. പക്ഷേ order ചോദിച്ചില്ല.",
+      "start": 0.25,
+      "dur": 2.952
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Sir, ആലോചിച്ചിട്ട് പറഞ്ഞാൽ മതി.\" ചോദിച്ചില്ലെങ്കിൽ ഉത്തരം എപ്പോഴും no ആണ്.",
+      "speaker": "falcon",
+      "start": 3.552,
+      "dur": 4.336
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Customer-ഉം നിങ്ങൾ ചോദിക്കാൻ കാത്തിരിക്കുകയാണ്. Yes/No അല്ല, choice കൊടുക്കൂ.",
+      "speaker": "falcon",
+      "start": 8.238,
+      "dur": 4.415
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "\"1 pack വേണോ, 3 വേണോ?\" \"ഏത് date-ൽ start ചെയ്യാം?\"",
+      "speaker": "falcon",
+      "start": 13.003,
+      "dur": 3.161
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Delivery date ചോദിക്കുന്നു, payment terms ചോദിക്കുന്നു. അപ്പോഴാണ് ചോദിക്കേണ്ടത്.",
+      "speaker": "falcon",
+      "start": 16.514,
+      "dur": 4.101
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Customer: \"ഞാൻ ഒന്ന് ആലോചിക്കട്ടെ.\" \"തീർച്ചയായും. Price ആണോ timing ആണോ ആലോചിക്കാനുള്ളത്?\"",
+      "speaker": "falcon",
+      "start": 20.965,
+      "dur": 5.773
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "\"Timing ആണ്, March-ൽ budget വരും.\" \"എങ്കിൽ March 3-ന് start date lock ചെയ്യട്ടേ?\"",
+      "speaker": "falcon",
+      "start": 27.088,
+      "dur": 4.78
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Save ചെയ്യൂ. അടുത്ത meeting-ന് മുൻപ് ഒന്ന് നോക്കൂ.",
+      "start": 32.218,
+      "dur": 2.743
+    }
+  ]
+}

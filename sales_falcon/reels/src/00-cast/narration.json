@@ -1,0 +1,31 @@
+{
+  "modelId": "eleven_v4",
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "Price കൂടുതലാണ് എന്ന് customer പറഞ്ഞോ?",
+      "cap": "Price കൂടുതലാണ് എന്ന് customer പറഞ്ഞോ?",
+      "speaker": "falcon"
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "അടുത്ത call-ൽ ഇത് പറയൂ.",
+      "cap": "അടുത്ത call-ൽ ഇത് പറയൂ."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "ഏത് option-മായാണ് compare ചെയ്യുന്നത്?",
+      "cap": "ഏത് option-മായാണ് compare ചെയ്യുന്നത്?",
+      "speaker": "falcon"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Save ചെയ്യൂ Save ചെയ്യൂ",
+      "cap": "Save ചെയ്യൂ"
+    }
+  ]
+}

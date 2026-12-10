@@ -1,0 +1,71 @@
+{
+  "duration": 38.4,
+  "scenes": {
+    "A": 0,
+    "B": 2.756,
+    "C": 6.789,
+    "D": 12.259,
+    "E": 15.926,
+    "F": 21.84,
+    "G": 26.736,
+    "H": 33.538
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "Quotation അയച്ചു. പിന്നെ silence.",
+      "start": 0.25,
+      "dur": 2.456
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"Sir, quotation കണ്ടോ? Seen ആയല്ലോ.\" ഇതിന് reply വരില്ല.",
+      "start": 3.056,
+      "dur": 3.683
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Silence ഒരു No അല്ല. Busy ആണ്, മറന്നു, അല്ലെങ്കിൽ no പറയാൻ മടി.",
+      "start": 7.089,
+      "dur": 5.12
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "\"Installation date ആണോ budget ആണോ ഇപ്പോൾ decide ചെയ്യാനുള്ളത്?\"",
+      "start": 12.559,
+      "dur": 3.318
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "Pitch വേണ്ട. ഒരു useful കാര്യം അയക്കൂ: ഒരു similar customer-ന്റെ result, അല്ലെങ്കിൽ ഒരു checklist.",
+      "start": 16.226,
+      "dur": 5.564
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"Suresh sir, ഇപ്പോൾ ഇത് priority അല്ലെന്ന് തോന്നുന്നു. ഈ file close ചെയ്യട്ടേ?\"",
+      "start": 22.14,
+      "dur": 4.545
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "\"അയ്യോ close ചെയ്യല്ലേ! അടുത്ത ആഴ്ച MD-യുമായി discuss ചെയ്യാം.\" ഒരു polite No പോലും silent Maybe-യേക്കാൾ നല്ലതാണ്.",
+      "start": 27.036,
+      "dur": 6.452
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Breakup message template വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 33.838,
+      "dur": 3.161
+    }
+  ]
+}

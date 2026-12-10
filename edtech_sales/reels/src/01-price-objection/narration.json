@@ -1,0 +1,61 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "A parent says too expensive. Don't drop your fee.",
+      "cap": "A parent says \"too expensive\". Don't drop your fee."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "A discount in the first minute tells them your fee was never real.",
+      "cap": "A discount in the first minute tells them your fee was never real."
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "Expensive means one of three things: budget, comparison or doubt.",
+      "cap": "\"Expensive\" means one of three things: budget, comparison or doubt.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "So ask first: Compared to what? Is it the budget, another institute, or whether it will work?",
+      "cap": "So ask first: \"Compared to what? Is it the budget, another institute, or whether it will work?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "If it's the budget: What had you planned for? Let's see what we can make work.",
+      "cap": "If it's the budget: \"What had you planned for? Let's see what we can make work.\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Offer EMI only after they're sold on the course.",
+      "cap": "Offer EMI only after they're sold on the course.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "You find the real reason, and you keep your fee.",
+      "cap": "You find the real reason, and you keep your fee.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "On your next call, say: Apart from the fee, is anything else stopping you? Save this.",
+      "cap": "On your next call, say: \"Apart from the fee, is anything else stopping you?\" Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

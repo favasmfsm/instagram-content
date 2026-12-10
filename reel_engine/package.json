@@ -1,0 +1,9 @@
+{
+  "name": "reel-engine",
+  "private": true,
+  "type": "module",
+  "description": "Shared animated-reel engine for every brand. See README.md.",
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

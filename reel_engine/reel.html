@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Reel</title>
+<!-- Opened as reel.html?brand=<brand_folder>&reel=<NN-slug>. The brand's theme.js sets THEME; cast.js draws its character; the reel's scenes.js sets REEL. -->
+<script>
+  const Q = new URLSearchParams(location.search), BRAND = Q.get("brand"), REEL_DIR = Q.get("reel");
+  const SRC = `../${BRAND}/reels/src`;
+  document.write(`<script src="${SRC}/theme.js"><\/script>`);
+</script>
+<script>
+  document.documentElement.lang = THEME.fonts.lang ?? "en";
+  document.write(`<link rel="stylesheet" href="${THEME.fonts.css}" />`);
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 540px; height: 960px; overflow: hidden; }
+  #stage { position: relative; width: 540px; height: 960px; overflow: hidden; }
+  #paper { position: absolute; inset: 0; color: var(--ink); background: var(--bg); font-family: var(--f-body); }
+  #paper.night { color: var(--n-ink); background: var(--n-bg); }
+  #brand { position: absolute; left: 42px; top: 108px; display: flex; align-items: center; gap: 10px; font: 700 17px var(--f-label); letter-spacing: 0.02em; }
+  #brand img { height: 30px; width: 30px; border-radius: 50%; object-fit: cover; }
+  #brand:empty { display: none; }
+  .head { position: absolute; left: 42px; top: 156px; width: 456px; font: 700 37px/1.25 var(--f-head); color: var(--head); opacity: 0; }
+  #paper.night .head { color: var(--n-ink); }
+  .head mark { color: var(--mark-ink); padding: 0 5px; margin-left: -5px; background: linear-gradient(var(--hi), var(--hi)) 0 62% / 0% 58% no-repeat; }
+  #paper.night .head mark { color: var(--n-accent); background: none; }
+  .nb, .head mark { white-space: nowrap; }
+  svg { position: absolute; inset: 0; overflow: visible; }
+  #cap { position: absolute; left: 42px; width: 456px; bottom: 196px; min-height: 60px; padding: 13px 18px 11px; border-radius: 16px;
+    background: var(--cap-bg); color: var(--cap-ink); font: 700 22px/1.38 var(--f-cap); text-align: center; text-wrap: balance; }
+  #paper.night ~ #cap { background: var(--n-cap-bg); color: var(--n-cap-ink); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="paper">
+    <div id="brand"></div>
+    <div id="heads"></div>
+    <svg id="art" viewBox="0 0 540 960" width="540" height="960"></svg>
+  </div>
+  <div id="cap"></div>
+</div>
+<script src="engine.js"></script>
+<script>
+  document.write(`<script src="${SRC}/cast.js"><\/script>`);
+  document.write(`<script src="${SRC}/${REEL_DIR}/scenes.js"><\/script>`);
+</script>
+<script>start();</script>
+</body>
+</html>

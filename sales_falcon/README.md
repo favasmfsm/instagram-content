@@ -8,14 +8,14 @@ One animated character appears in all Sales Falcon reels.
 
 | | |
 |---|---|
-| Who | A man with a falcon's head, an experienced sales leader |
-| Look | A sharp dark suit, shirt and tie, upright and composed. Confident, never a hype guru. |
-| Colours | Suit in Ink `#111418`, details in Accent `#FFC21A`. No colours from outside the palette below. |
+| Who | A strong cartoon falcon, an experienced sales leader. No clothes. |
+| Look | Built like a peregrine: broad shoulders, slate-grey back and wings, a pale barred chest, gold beak and feet. His white head with swept-back blade feathers comes from the logo. Arms crossed by default. Confident, never a hype guru. |
+| Colours | Wings and back in Muted `#8A8F98`, head and chest in Paper `#F6F4EF`, beak and feet in Accent `#FFC21A`, outlines in Ink `#111418`. No colours from outside the palette below. |
 | Name | _To name later_ |
-| Role | He coaches a sales manager: points to the line to say, shakes his head at the wrong move, nods at the right one. |
+| Role | He coaches a sales manager: points to the line to say, shakes his head at the wrong move, nods at the right one. His beak moves when he speaks. |
 
 - He only appears when a reel needs someone to explain. A reel that is just a script card or a cheat sheet can run without him.
-- He looks the same in every reel. Draw him once and reuse that drawing.
+- He looks the same in every reel. He is drawn once, in `reels/src/cast.js` (`falcon()`), and reused.
 - The Falcon is the page's mascot. He never promotes our own products.
 
 ## Theme

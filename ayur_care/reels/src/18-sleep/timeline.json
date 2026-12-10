@@ -1,0 +1,75 @@
+{
+  "duration": 46.34,
+  "scenes": {
+    "A": 0,
+    "B": 3.252,
+    "C": 9.035,
+    "D": 14.296,
+    "E": 21.804,
+    "F": 27.431,
+    "G": 33.057,
+    "Z": 37.456
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "ഉറക്കം: ഒരു free beauty treatment.",
+      "start": 0.25,
+      "dur": 2.952
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "Late nights മുഖത്തും മുടിയിലും കാണാം. Dullness, dark circles, hair fall.",
+      "start": 3.552,
+      "dur": 5.433
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "ഉറങ്ങുമ്പോൾ skin സ്വയം repair ചെയ്യുന്നു. Hair follicles-നും വിശ്രമം കിട്ടുന്നു.",
+      "speaker": "doctor",
+      "start": 9.335,
+      "dur": 4.911
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "Ayurveda-യിലെ dinacharya: നേരത്തെ ഉറങ്ങി, നേരത്തെ ഉണരുക. രാത്രി 10-ന് മുൻപ് ഉറങ്ങാൻ ശ്രമിക്കുക.",
+      "speaker": "doctor",
+      "start": 14.596,
+      "dur": 7.158
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "ഉറങ്ങുന്നതിന് 1 മണിക്കൂർ മുൻപ് screens off. Dinner നേരത്തെ, ലഘുവായി.",
+      "speaker": "doctor",
+      "start": 22.104,
+      "dur": 5.277
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "ഉള്ളംകാലിൽ ഇളം എണ്ണ കൊണ്ട് foot massage. പുതിയ എണ്ണ ആണെങ്കിൽ patch test മറക്കരുത്.",
+      "speaker": "doctor",
+      "start": 27.731,
+      "dur": 5.277
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "ദിവസവും ഒരേ സമയം ഉറങ്ങുക. ഒരു ചെലവും ഇല്ലാത്ത care.",
+      "start": 33.357,
+      "dur": 4.049
+    },
+    {
+      "id": "z",
+      "scene": "Z",
+      "cap": "Save ചെയ്യൂ / Follow ചെയ്യൂ. Everyone's skin is different. Personalised advice-ന് expert-നെ കാണുക.",
+      "start": 37.756,
+      "dur": 7.184
+    }
+  ]
+}

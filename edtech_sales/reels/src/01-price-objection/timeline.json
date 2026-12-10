@@ -1,0 +1,77 @@
+{
+  "duration": 42.76,
+  "scenes": {
+    "A": 0,
+    "B": 4.323,
+    "C": 8.8,
+    "D": 14.688,
+    "E": 22.039,
+    "F": 27.143,
+    "G": 31.124,
+    "H": 34.949
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "A parent says \"too expensive\". Don't drop your fee.",
+      "start": 0.25,
+      "dur": 4.023
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "A discount in the first minute tells them your fee was never real.",
+      "start": 4.623,
+      "dur": 4.127
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "\"Expensive\" means one of three things: budget, comparison or doubt.",
+      "speaker": "counsellor",
+      "start": 9.1,
+      "dur": 5.538
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "So ask first: \"Compared to what? Is it the budget, another institute, or whether it will work?\"",
+      "speaker": "counsellor",
+      "start": 14.988,
+      "dur": 7.001
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "If it's the budget: \"What had you planned for? Let's see what we can make work.\"",
+      "speaker": "counsellor",
+      "start": 22.339,
+      "dur": 4.754
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "Offer EMI only after they're sold on the course.",
+      "speaker": "counsellor",
+      "start": 27.443,
+      "dur": 3.631
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "You find the real reason, and you keep your fee.",
+      "speaker": "counsellor",
+      "start": 31.424,
+      "dur": 3.474
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "On your next call, say: \"Apart from the fee, is anything else stopping you?\" Save this.",
+      "speaker": "counsellor",
+      "start": 35.249,
+      "dur": 6.113
+    }
+  ]
+}

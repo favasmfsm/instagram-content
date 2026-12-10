@@ -1,0 +1,61 @@
+{
+  "modelId": "eleven_v4",
+  "tempo": 1.0,
+  "coverAt": 1.4,
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "text": "A parent names another institute. Don't attack it.",
+      "cap": "A parent names another institute. Don't attack it."
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "text": "Their faculty isn't good. We'll match that price. Both replies lose you the parent.",
+      "cap": "\"Their faculty isn't good.\" \"We'll match that price.\" Both replies lose you the parent.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "text": "They're comparing, not leaving. They're still on the phone with you.",
+      "cap": "They're comparing, not leaving. They're still on the phone with you."
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "text": "Get curious: That's a good option. What did you like about them?",
+      "cap": "Get curious: \"That's a good option. What did you like about them?\"",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "text": "Then compare on four things: batch size, doubt support, tests and feedback, results.",
+      "cap": "Then compare on four things: batch size, doubt support, tests and feedback, results.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "text": "Send a blank comparison sheet on WhatsApp. Never fill in their column yourself.",
+      "cap": "Send a blank comparison sheet on WhatsApp. Never fill in their column yourself.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "text": "You keep your fee, and the parent remembers who helped them choose.",
+      "cap": "You keep your fee, and the parent remembers who helped them choose.",
+      "speaker": "counsellor"
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "text": "Next call, say: Ask them three things: batch size, who clears doubts, and how often tests are reviewed. Save this.",
+      "cap": "Next call, say: \"Ask them three things: batch size, who clears doubts, and how often tests are reviewed.\" Save this.",
+      "speaker": "counsellor"
+    }
+  ]
+}

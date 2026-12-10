@@ -34,7 +34,7 @@ Each page has one animated character who appears across its reels, **only when a
 | Page | Character | Details |
 |---|---|---|
 | Dr Farsana's Ayur Care | Dr Farsana, a lady doctor in a white coat with a stethoscope | [ayur_care/README.md](ayur_care/README.md) |
-| The Sales Falcon | A falcon-headed man in a suit | [sales_falcon/README.md](sales_falcon/README.md) |
+| The Sales Falcon | A strong cartoon falcon with arms crossed, built from the logo | [sales_falcon/README.md](sales_falcon/README.md) |
 | EdTech Sales Master | A senior admissions counsellor with a graduation cap and a headset | [edtech_sales/README.md](edtech_sales/README.md) |
 
 ### Files and posting

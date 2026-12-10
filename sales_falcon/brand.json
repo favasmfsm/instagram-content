@@ -2,6 +2,7 @@
   "account": "thesalesfalcon",
   "name": "The Sales Falcon",
   "formats": {
-    "carousel": {"dir": "carousels", "slides": "slide-*.png", "caption": "caption.md", "daily": true, "per_day": 2}
+    "carousel": {"dir": "carousels", "slides": "slide-*.png", "caption": "caption.md", "daily": true, "per_day": 2},
+    "reel": {"dir": "reels", "files": "Reel-*.mp4", "caption": "{stem}.md", "daily": true}
   }
 }

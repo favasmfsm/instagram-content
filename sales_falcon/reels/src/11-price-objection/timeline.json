@@ -1,0 +1,76 @@
+{
+  "duration": 40.41,
+  "scenes": {
+    "A": 0,
+    "B": 3.827,
+    "C": 9.088,
+    "D": 14.714,
+    "E": 19.035,
+    "F": 24.009,
+    "G": 29.557,
+    "H": 35.471
+  },
+  "segments": [
+    {
+      "id": "a",
+      "scene": "A",
+      "cap": "\"Price കൂടുതലാണ്.\" ഇത് കേട്ടാൽ നിങ്ങളുടെ rep എന്ത് പറയും?",
+      "start": 0.25,
+      "dur": 3.527
+    },
+    {
+      "id": "b",
+      "scene": "B",
+      "cap": "\"ശരി sir, 10% discount തരാം.\" Margin പോയി, അടുത്ത deal-ലെ price-ഉം പോയി.",
+      "speaker": "falcon",
+      "start": 4.127,
+      "dur": 4.911
+    },
+    {
+      "id": "c",
+      "scene": "C",
+      "cap": "Price പലപ്പോഴും real problem അല്ല. Value, risk, അല്ലെങ്കിൽ timing ആണ്.",
+      "speaker": "falcon",
+      "start": 9.388,
+      "dur": 5.277
+    },
+    {
+      "id": "d",
+      "scene": "D",
+      "cap": "\"Sir, ഏത് quote-മായിട്ടാണ് compare ചെയ്യുന്നത്? അതിൽ എന്തൊക്കെ include ആണ്?\"",
+      "speaker": "falcon",
+      "start": 15.014,
+      "dur": 3.971
+    },
+    {
+      "id": "e",
+      "scene": "E",
+      "cap": "\"ദിവസം ഏകദേശം ₹100 sir.\" ₹36,000 എന്ന് മാത്രം പറയരുത്.",
+      "speaker": "falcon",
+      "start": 19.335,
+      "dur": 4.624
+    },
+    {
+      "id": "f",
+      "scene": "F",
+      "cap": "\"മാസം 5 order miss ആയാൽ ₹40,000 പോകുന്നു. ഇതിന് മാസം ₹3,000.\"",
+      "speaker": "falcon",
+      "start": 24.309,
+      "dur": 5.198
+    },
+    {
+      "id": "g",
+      "scene": "G",
+      "cap": "Price മാറിയില്ല. Customer കാണുന്ന രീതി മാത്രം മാറി. Discount വേണമെങ്കിൽ പകരം എന്തെങ്കിലും വാങ്ങൂ.",
+      "start": 29.857,
+      "dur": 5.564
+    },
+    {
+      "id": "h",
+      "scene": "H",
+      "cap": "Price objection scripts വേണോ? \"playbook\" എന്ന് DM ചെയ്യൂ.",
+      "start": 35.771,
+      "dur": 3.239
+    }
+  ]
+}
