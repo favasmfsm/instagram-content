@@ -217,13 +217,19 @@ class APIError(Exception):
 # Graph API throttling codes: 4 = app limit, 17 = user limit, 32 = page limit, 613 = rate limit.
 RATE_LIMIT_CODES = {4, 17, 32, 613}
 RATE_LIMIT_WAITS = [60, 120, 240]  # seconds between retries when throttled
+# Meta's temporary failures: 1 = "unknown error", 2 = "unexpected error / service unavailable".
+# Responses can also flag themselves with is_transient. These clear up on their own, so retry.
+TRANSIENT_CODES = {1, 2}
+TRANSIENT_WAITS = [20, 60, 120]
 
 
 def call(token, method, path, retry=True, **params):
+    """retry=False is for calls where a repeat could double-post (media_publish); publish() handles those."""
     params["access_token"] = token
     data = urllib.parse.urlencode(params).encode()
     url = f"{api_base(token)}/{path}"
-    waits = list(RATE_LIMIT_WAITS) if retry else []
+    rate_waits = list(RATE_LIMIT_WAITS) if retry else []
+    transient_waits = list(TRANSIENT_WAITS) if retry else []
     while True:
         if method == "GET":
             req = urllib.request.Request(f"{url}?{data.decode()}")
@@ -233,14 +239,31 @@ def call(token, method, path, retry=True, **params):
             with urllib.request.urlopen(req) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            err = json.loads(e.read() or b"{}").get("error", {})
+            body = e.read() or b"{}"
+            try:
+                err = json.loads(body).get("error", {})
+            except ValueError:  # e.g. an HTML 5xx page
+                err = {"message": f"HTTP {e.code}", "is_transient": e.code >= 500}
             msg = f"Instagram API error on {path}: {err.get('message', e)}"
-            if err.get("code") in RATE_LIMIT_CODES and waits:
+            if err.get("code") in RATE_LIMIT_CODES:
+                waits = rate_waits
+            elif err.get("code") in TRANSIENT_CODES or err.get("is_transient"):
+                waits = transient_waits
+            else:
+                waits = []
+            if waits:
                 w = waits.pop(0)
                 print(f"  {msg} - waiting {w}s and retrying")
                 time.sleep(w)
                 continue
             raise APIError(msg)
+        except urllib.error.URLError as e:  # network blip before Instagram answered
+            if transient_waits:
+                w = transient_waits.pop(0)
+                print(f"  Network error on {path}: {e.reason} - waiting {w}s and retrying")
+                time.sleep(w)
+                continue
+            raise APIError(f"Network error on {path}: {e.reason}")
 
 
 def wait_ready(token, container_id, timeout=300):
@@ -370,8 +393,12 @@ def cmd_post(account, fmt, name, live):
     bad = problems(it)
     if bad:
         sys.exit("Can't post: " + "; ".join(bad))
-    used, total = quota(token, ig_id)
-    print(f"Publishing quota: {used}/{total} used in the last 24h")
+    try:
+        used, total = quota(token, ig_id)
+        print(f"Publishing quota: {used}/{total} used in the last 24h")
+    except APIError as e:  # only informational; don't let it block the post
+        print(f"  Couldn't read publishing quota ({e}); posting anyway")
+        used = total = None
     if used is not None and total is not None and used >= total:
         sys.exit("Daily publishing limit reached; try again later.")
 

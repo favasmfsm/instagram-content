@@ -25,7 +25,7 @@ jobs:
     env:
       ACCOUNTS_JSON: ${{ secrets.ACCOUNTS_JSON }}
       MODE: ${{ (github.event_name == 'schedule' || inputs.live) && '--live' || '' }}
-      EXTRA: ${{ github.event.schedule == '30 3 * * *' && '--extra' || '' }}
+      EVENT: ${{ github.event_name }}
     steps:
       - uses: actions/checkout@v4
       - name: Install Pillow
@@ -36,4 +36,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Post for every brand
         # Loops every <brand>/brand.json; brands without a token in ACCOUNTS_JSON are skipped.
-        run: python3 post.py daily $MODE $EXTRA
+        # GitHub starts scheduled runs hours late and github.event.schedule proved unreliable,
+        # so decide by the hour the run actually starts. The 03:30 UTC cron can't start before 03:00,
+        # so 03:00-11:59 UTC is the morning run (only "per_day": 2 formats); any other hour, including
+        # an evening run delayed past midnight UTC, is the full daily run. Manual runs are always full.
+        run: |
+          EXTRA=""
+          if [ "$EVENT" = "schedule" ] && HOUR=$(date -u +%-H) && [ "$HOUR" -ge 3 ] && [ "$HOUR" -lt 12 ]; then EXTRA="--extra"; fi
+          echo "Run type: ${EXTRA:-full daily}"
+          python3 post.py daily $MODE $EXTRA
