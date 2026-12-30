@@ -1,0 +1,23 @@
+{
+ "hook": {
+  "file": "../../photo_library/images/BRvlxJ4G5Eg.jpg",
+  "name": "Erik Mclean",
+  "profile": "https://unsplash.com/@introspectivedsgn",
+  "page": "https://unsplash.com/photos/person-holding-silver-iphone-6-BRvlxJ4G5Eg",
+  "id": "BRvlxJ4G5Eg"
+ },
+ "side": {
+  "file": "../../photo_library/images/S_1yjTxID4s.jpg",
+  "name": "Laura Chouette",
+  "profile": "https://unsplash.com/@laurachouette",
+  "page": "https://unsplash.com/photos/a-woman-holding-a-phone-S_1yjTxID4s",
+  "id": "S_1yjTxID4s"
+ },
+ "bottom": {
+  "file": "../../photo_library/images/8jVU07uJxQI.jpg",
+  "name": "Tech Daily",
+  "profile": "https://unsplash.com/@techdailyca",
+  "page": "https://unsplash.com/photos/person-holding-black-android-smartphone-8jVU07uJxQI",
+  "id": "8jVU07uJxQI"
+ }
+}

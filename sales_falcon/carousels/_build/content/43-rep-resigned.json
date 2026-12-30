@@ -1,0 +1,118 @@
+{
+  "slug": "43-rep-resigned",
+  "photos": {
+    "cover": {
+      "file": "9juYjd6iQLU.jpg",
+      "credit": "Michael Soledad",
+      "url": "https://unsplash.com/photos/home-office-desk-with-leather-chair-9juYjd6iQLU"
+    },
+    "p1": {
+      "file": "3IJbPn9sL_w.jpg",
+      "credit": "Amari Shutters",
+      "url": "https://unsplash.com/photos/two-men-in-a-meeting-at-a-conference-table-3IJbPn9sL_w"
+    },
+    "p2": {
+      "file": "JaoVGh5aJ3E.jpg",
+      "credit": "Amy Hirschi",
+      "url": "https://unsplash.com/photos/woman-in-teal-t-shirt-sitting-beside-woman-in-suit-jacket-JaoVGh5aJ3E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Team",
+      "title": "Rep resign ചെയ്തു.\n*Customers-ഉം* പോകുമോ?",
+      "sub": "Customer rep-ന്റേതല്ല, company-യുടേതാണ്. പക്ഷേ അത് മുൻപേ ഉറപ്പാക്കണം.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Details എല്ലാം *അയാളുടെ phone-ൽ*",
+      "line": "ആരോട് എന്ത് പറഞ്ഞു, എത്ര discount, അടുത്ത call എപ്പോൾ: ആർക്കും അറിയില്ല. Customer ആദ്യം മുതൽ എല്ലാം വീണ്ടും പറയണം.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "ആദ്യത്തെ *5 ദിവസം*",
+      "items": [
+        {
+          "h": "Day 1",
+          "p": "Open deals, payments, promises: full list."
+        },
+        {
+          "h": "Day 2",
+          "p": "ഓരോ customer-നും പുതിയ owner."
+        },
+        {
+          "h": "Day 3, 4",
+          "p": "രണ്ടുപേരും ചേർന്ന് customer-നെ വിളിക്കൂ."
+        },
+        {
+          "h": "Day 5",
+          "p": "Pending ആയത് manager check ചെയ്യൂ."
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "eyebrow": "WhatsApp · Illustrative example",
+      "title": "Customer-ന് *message*",
+      "messages": [
+        {
+          "who": "you",
+          "label": "You",
+          "text": "Hi Rajesh, ഇനി മുതൽ നിങ്ങളുടെ account നോക്കുന്നത് Divya ആണ്. നമ്മുടെ rate-ഉം 15-ലെ delivery-യും Divya-യ്ക്ക് അറിയാം. നാളെ 11-ന് ഒരുമിച്ച് വിളിക്കട്ടെ?"
+        },
+        {
+          "who": "them",
+          "label": "Rajesh M.",
+          "text": "OK, നാളെ 11."
+        }
+      ],
+      "why": "ഒന്നും വീണ്ടും പറയേണ്ട എന്ന് customer-ന് മനസ്സിലാകണം."
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Warm *handover* call",
+      "body": "പഴയ rep പുതിയ ആളെ introduce ചെയ്യട്ടെ. 5 മിനിറ്റ് call മതി. Resign ചെയ്ത rep-നോട് മാന്യമായി പെരുമാറൂ, എങ്കിലേ ഇത് നടക്കൂ."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "Notes *ഇന്ന്* തുടങ്ങൂ",
+      "body": "ആരെങ്കിലും resign ചെയ്യുമ്പോഴല്ല notes വേണ്ടത്. ഓരോ call കഴിഞ്ഞും രണ്ട് line CRM-ൽ: എന്ത് പറഞ്ഞു, അടുത്തത് എപ്പോൾ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Handover checklist",
+      "items": [
+        "Open deals, payments, promises list",
+        "ഓരോ customer-നും ഒരു പുതിയ owner",
+        "പഴയ rep-ഉം ചേർന്ന് intro call",
+        "പറഞ്ഞ rate, dates പാലിക്കൂ",
+        "Call notes എപ്പോഴും CRM-ൽ"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Share this",
+      "title": "നിങ്ങളുടെ sales manager-ന്\n*share* ചെയ്യൂ",
+      "sub": "ആരെങ്കിലും resign ചെയ്യുന്നതിന് മുൻപ് ready ആകാം.",
+      "keyLabel": "",
+      "keyword": "SHARE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Rep resign ചെയ്തു. Customers-ഉം പോകുമോ?\n\nOpen deals-ന്റെ list, ഓരോ customer-നും പുതിയ owner, പഴയ rep-ഉം ചേർന്ന് ഒരു intro call. Customer ഒന്നും വീണ്ടും പറയേണ്ടി വരരുത്.\n(Illustrative example.)\n\nനിങ്ങളുടെ sales manager-ന് share ചെയ്യൂ.",
+  "hashtags": "#salestips #salesmanagement #customerretention #salesleadership #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

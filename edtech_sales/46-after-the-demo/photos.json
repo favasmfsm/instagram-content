@@ -1,0 +1,23 @@
+{
+ "hook": {
+  "file": "../../photo_library/images/QIhcMKkrDAw.jpg",
+  "name": "Vitaly Gariev",
+  "profile": "https://unsplash.com/@silverkblack",
+  "page": "https://unsplash.com/photos/mother-and-daughter-looking-at-laptop-together-QIhcMKkrDAw",
+  "id": "QIhcMKkrDAw"
+ },
+ "side": {
+  "file": "../../photo_library/images/SrgMu4Fvk7E.jpg",
+  "name": "Chidera Faustina Okeke",
+  "profile": "",
+  "page": "https://unsplash.com/photos/hands-typing-on-a-smartphone-with-a-message-on-screen-SrgMu4Fvk7E",
+  "id": "SrgMu4Fvk7E"
+ },
+ "bottom": {
+  "file": "../../photo_library/images/j3PUmGzYnAQ.jpg",
+  "name": "Mykyta Kravčenko",
+  "profile": "https://unsplash.com/@makitrenko",
+  "page": "https://unsplash.com/photos/a-woman-sitting-at-a-desk-with-a-laptop-j3PUmGzYnAQ",
+  "id": "j3PUmGzYnAQ"
+ }
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "42-price-increase",
+  "photos": {
+    "cover": {
+      "file": "GEEiLxzPdGE.jpg",
+      "credit": "litoon dev",
+      "url": "https://unsplash.com/photos/a-man-sitting-in-front-of-a-laptop-computer-GEEiLxzPdGE"
+    },
+    "p1": {
+      "file": "GzMZ86vsVjk.jpg",
+      "credit": "Anastasiya Doicheva",
+      "url": "https://unsplash.com/photos/a-red-sweatshirt-with-a-white-tag-attached-to-it-GzMZ86vsVjk"
+    },
+    "p2": {
+      "file": "yrSta3T5GDs.jpg",
+      "credit": "Vitaly Gariev",
+      "url": "https://unsplash.com/photos/a-man-sitting-at-a-table-talking-to-a-woman-yrSta3T5GDs"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Pricing",
+      "title": "വില കൂട്ടണം.\n*Customer-നോട്* എങ്ങനെ പറയും?",
+      "sub": "Invoice കണ്ട് അറിയേണ്ട കാര്യമല്ല ഇത്.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "Invoice കണ്ടപ്പോഴാണ് *അറിഞ്ഞത്*",
+      "line": "Customer-ന്റെ ദേഷ്യം പലപ്പോഴും വിലയോടല്ല. ആരും മുൻകൂട്ടി പറഞ്ഞില്ല എന്നതിനോടാണ്.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Framework",
+      "title": "Price increase, *4 steps*",
+      "items": [
+        {
+          "h": "30 ദിവസം മുൻപ്",
+          "p": "Date ആദ്യം fix ചെയ്യൂ."
+        },
+        {
+          "h": "Big customers-നെ വിളിക്കൂ",
+          "p": "Message പിന്നീട് മതി."
+        },
+        {
+          "h": "ഒരു കാരണം",
+          "p": "Short, honest. Story വേണ്ട."
+        },
+        {
+          "h": "Written confirm",
+          "p": "പുതിയ വില, തുടങ്ങുന്ന date."
+        }
+      ]
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script · Illustrative example",
+      "title": "Sorry അല്ല, *clear*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"Sorry sir, company വില കൂട്ടി, ഞാൻ എന്ത് ചെയ്യാനാ...\""
+      ],
+      "after": [
+        "\"Sir, February 1 മുതൽ rate ₹210 ആകും. Raw material cost കൂടി. January orders പഴയ rate-ൽ തന്നെ.\""
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Discount *ഉടനെ* കൊടുക്കരുത്",
+      "body": "\"പഴയ വിലയ്ക്ക് തരൂ\" എന്ന് പറഞ്ഞാൽ, പകരം ഒന്ന് ചോദിക്കൂ: വലിയ order, advance payment, അല്ലെങ്കിൽ yearly commitment."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "Team-ന് *ഒരേ answer*",
+      "body": "ഒരു rep ഒരു കാരണം, മറ്റൊരാൾ വേറെ കാരണം: trust പോകും. വിളിക്കുന്നതിന് മുൻപ് team-മായി script practice ചെയ്യൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Price increase check",
+      "items": [
+        "30 ദിവസം മുൻപ് അറിയിക്കൂ",
+        "Big customers-നെ നേരിട്ട് വിളിക്കൂ",
+        "ഒരു honest കാരണം",
+        "പുതിയ വിലയും date-ഉം എഴുതി അയക്കൂ",
+        "Discount-ന് പകരം എന്തെങ്കിലും ചോദിക്കൂ"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Save this",
+      "title": "വില കൂട്ടുന്നതിന് മുൻപ്\n*save* ചെയ്യൂ",
+      "sub": "Team-മായി script practice ചെയ്യാൻ എടുക്കാം.",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "വില കൂട്ടണം. Customer-നോട് എങ്ങനെ പറയും?\n\n30 ദിവസം മുൻപ് അറിയിക്കൂ, big customers-നെ നേരിട്ട് വിളിക്കൂ, ഒരു honest കാരണം പറയൂ, പുതിയ വിലയും date-ഉം എഴുതി അയക്കൂ.\n(Illustrative example.)\n\nഅടുത്ത price change-ന് മുൻപ് നോക്കാൻ save ചെയ്യൂ.",
+  "hashtags": "#salestips #pricing #negotiation #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

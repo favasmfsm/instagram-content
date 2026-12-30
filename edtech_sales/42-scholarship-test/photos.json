@@ -1,0 +1,23 @@
+{
+ "hook": {
+  "file": "../../photo_library/images/FoB-ImUjLqE.jpg",
+  "name": "Erik Mclean",
+  "profile": "https://unsplash.com/@introspectivedsgn",
+  "page": "https://unsplash.com/photos/brown-wooden-table-with-books-on-top-FoB-ImUjLqE",
+  "id": "FoB-ImUjLqE"
+ },
+ "side": {
+  "file": "../../photo_library/images/kYCPfNps5Rg.jpg",
+  "name": "Ofspace LLC",
+  "profile": "https://unsplash.com/@ofspace",
+  "page": "https://unsplash.com/photos/man-in-red-crew-neck-t-shirt-writing-on-white-paper-kYCPfNps5Rg",
+  "id": "kYCPfNps5Rg"
+ },
+ "bottom": {
+  "file": "../../photo_library/images/BCBGahg0MH0.jpg",
+  "name": "Yustinus Tjiuwanda",
+  "profile": "https://unsplash.com/@yustinustjiu",
+  "page": "https://unsplash.com/photos/students-reading-textbooks-in-classroom-BCBGahg0MH0",
+  "id": "BCBGahg0MH0"
+ }
+}

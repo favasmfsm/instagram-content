@@ -1,0 +1,103 @@
+{
+  "slug": "45-one-big-customer",
+  "photos": {
+    "cover": {
+      "file": "FDLTHjU_k0Q.jpg",
+      "credit": "AJITH S",
+      "url": "https://unsplash.com/photos/woman-in-blue-long-sleeve-shirt-and-black-pants-standing-on-gray-concrete-floor-FDLTHjU_k0Q"
+    },
+    "p1": {
+      "file": "ZQjdbvk7HyA.jpg",
+      "credit": "aboodi vesakaran",
+      "url": "https://unsplash.com/photos/a-bunch-of-boxes-that-are-stacked-on-top-of-each-other-ZQjdbvk7HyA"
+    },
+    "p2": {
+      "file": "5KAYkRhUhyY.jpg",
+      "credit": "litoon dev",
+      "url": "https://unsplash.com/photos/man-works-on-a-laptop-at-his-desk-5KAYkRhUhyY"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Risk",
+      "title": "60% sale\n*ഒരു customer-ൽ* നിന്ന്?",
+      "sub": "അത് strength അല്ല, risk ആണ്.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "ഒരു call, *പകുതി sale* പോയി",
+      "line": "Customer supplier-നെ മാറ്റി. Staff, stock, salary: ഒന്നും മാറിയില്ല. Sale മാത്രം പോയി.",
+      "size": "md"
+    },
+    {
+      "type": "tip",
+      "n": "01",
+      "eyebrow": "Example numbers",
+      "title": "ആദ്യം *കണക്ക്* നോക്കൂ",
+      "body": "മാസം ₹10L sale. അതിൽ ₹6L ഒരു customer. Top customer-ന്റെ share 60%. നിങ്ങളുടെ share എത്രയാണ്?"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "Risk കുറയ്ക്കാൻ *3 വഴി*",
+      "items": [
+        {
+          "h": "Protect",
+          "p": "Big customer-ൽ ഒരാളെ മാത്രമല്ല, 3 പേരെ അറിയണം."
+        },
+        {
+          "h": "Grow",
+          "p": "അടുത്ത 5 customers-നെ വലുതാക്കൂ."
+        },
+        {
+          "h": "Add",
+          "p": "എല്ലാ മാസവും 2 പുതിയ customers."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 02",
+      "title": "ഒരു contact *പോരാ*",
+      "body": "Purchase manager മാറിയാൽ relationship പോകരുത്. Accounts, operations, owner: എല്ലാവരെയും അറിയണം."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 03",
+      "title": "പുതിയ sale-ന് *സമയം* മാറ്റിവെക്കൂ",
+      "body": "Big customer എല്ലാ ദിവസവും എടുക്കും. ആഴ്ചയിൽ രണ്ട് പകുതി ദിവസം പുതിയ customers-ന് മാത്രം block ചെയ്യൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Big customer check",
+      "items": [
+        "Top customer-ന്റെ share എത്ര %?",
+        "അവിടെ 3 പേരെ അറിയാമോ?",
+        "അടുത്ത 5 customers ആര്?",
+        "ഈ മാസം 2 പുതിയ customers?",
+        "അവർ പോയാൽ plan B എന്ത്?"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Share this",
+      "title": "നിങ്ങളുടെ business partner-ന്\n*share* ചെയ്യൂ",
+      "sub": "ഇന്ന് തന്നെ top customer-ന്റെ share നോക്കൂ.",
+      "keyLabel": "",
+      "keyword": "SHARE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "60% sale ഒരു customer-ൽ നിന്ന്?\n\nഅത് strength അല്ല, risk ആണ്. Big customer-ൽ 3 പേരെ അറിയൂ, അടുത്ത 5 customers-നെ വലുതാക്കൂ, എല്ലാ മാസവും 2 പുതിയ customers.\n(Example numbers.)\n\nനിങ്ങളുടെ business partner-ന് share ചെയ്യൂ.",
+  "hashtags": "#salestips #keyaccounts #businessrisk #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

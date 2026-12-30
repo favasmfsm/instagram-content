@@ -1,0 +1,128 @@
+{
+  "slug": "47-beat-plan",
+  "photos": {
+    "cover": {
+      "file": "M-5p6qv7LK0.jpg",
+      "credit": "Abhinav Anand",
+      "url": "https://unsplash.com/photos/a-man-riding-a-motorcycle-down-a-street-M-5p6qv7LK0"
+    },
+    "p1": {
+      "file": "Z8UgB80_46w.jpg",
+      "credit": "GeoJango Maps",
+      "url": "https://unsplash.com/photos/person-placing-red-pin-on-city-map-Z8UgB80_46w"
+    },
+    "p2": {
+      "file": "XED6K2Ylp2k.jpg",
+      "credit": "Anurag Jamwal",
+      "url": "https://unsplash.com/photos/man-on-scooter-carries-blue-frame-through-a-bustling-street-XED6K2Ylp2k"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Field sales",
+      "title": "Full day bike-ൽ.\n*Visits വെറും 4.*",
+      "sub": "Rep മടിയനല്ല. Route plan ഇല്ലാത്തതാണ് പ്രശ്നം.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "രാവിലെ Aluva, ഉച്ചയ്ക്ക് *Fort Kochi*, വീണ്ടും Aluva",
+      "line": "Selling-ന് പോകേണ്ട സമയം road-ൽ പോകുന്നു. വിളിച്ച customer-ന്റെ അടുത്തേക്ക് മാത്രം ഓട്ടം.",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Framework",
+      "title": "Beat plan, *4 steps*",
+      "items": [
+        {
+          "h": "Map-ൽ mark ചെയ്യൂ",
+          "p": "എല്ലാ customers-ഉം."
+        },
+        {
+          "h": "Area ആയി തിരിക്കൂ",
+          "p": "ഒരു ദിവസം, ഒരു area."
+        },
+        {
+          "h": "A, B, C ആക്കൂ",
+          "p": "വലിയ customers-ന് കൂടുതൽ visits."
+        },
+        {
+          "h": "വെള്ളിയാഴ്ച plan",
+          "p": "അടുത്ത ആഴ്ചയുടെ list."
+        }
+      ],
+      "photo": "p1"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Example",
+      "title": "ആരെ *എത്ര തവണ*?",
+      "items": [
+        {
+          "h": "A customers",
+          "p": "വലിയ orders. ആഴ്ചയിൽ ഒരിക്കൽ."
+        },
+        {
+          "h": "B customers",
+          "p": "വളരാൻ സാധ്യത. രണ്ടാഴ്ചയിൽ ഒരിക്കൽ."
+        },
+        {
+          "h": "C customers",
+          "p": "ചെറിയ orders. മാസത്തിൽ ഒരു visit, ബാക്കി phone."
+        }
+      ]
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Example numbers",
+      "title": "ഒരേ 8 *മണിക്കൂർ*",
+      "beforeLabel": "BEFORE",
+      "afterLabel": "AFTER",
+      "before": [
+        "4 visits",
+        "Road-ൽ 4 മണിക്കൂർ"
+      ],
+      "after": [
+        "8 visits",
+        "Road-ൽ 2 മണിക്കൂർ"
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 01",
+      "title": "ഒരു gap *വിടൂ*",
+      "body": "ദിവസം മുഴുവൻ fill ചെയ്യരുത്. Urgent call-ന് ഒരു മണിക്കൂർ മാറ്റിവെക്കൂ. അതേ area-യിൽ 2 പുതിയ കടകളും കയറാം."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Beat plan check",
+      "items": [
+        "ഒരു ദിവസം, ഒരു area",
+        "A, B, C ആയി തിരിക്കൂ",
+        "Visit-ന് മുൻപ് WhatsApp",
+        "ഓരോ ദിവസവും 2 പുതിയ visits",
+        "വെള്ളിയാഴ്ച അടുത്ത ആഴ്ച plan"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Share this",
+      "title": "നിങ്ങളുടെ field team-ന്\n*share* ചെയ്യൂ",
+      "sub": "ഈ വെള്ളിയാഴ്ച തന്നെ ആദ്യത്തെ plan ഉണ്ടാക്കൂ.",
+      "keyLabel": "",
+      "keyword": "SHARE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "ദിവസം മുഴുവൻ bike-ൽ. Visits വെറും 4.\n\nഒരു ദിവസം ഒരു area, customers A, B, C ആയി, വെള്ളിയാഴ്ച അടുത്ത ആഴ്ചയുടെ plan. Road-ലെ സമയം കുറഞ്ഞാൽ selling-ന് സമയം കിട്ടും.\n(Example numbers.)\n\nനിങ്ങളുടെ field team-ന് share ചെയ്യൂ.",
+  "hashtags": "#salestips #fieldsales #beatplan #salesmanagement #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

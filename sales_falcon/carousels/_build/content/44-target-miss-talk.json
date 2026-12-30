@@ -1,0 +1,113 @@
+{
+  "slug": "44-target-miss-talk",
+  "photos": {
+    "cover": {
+      "file": "RzlWU3ZsEiI.jpg",
+      "credit": "Raghav Sabharwal",
+      "url": "https://unsplash.com/photos/a-man-sitting-at-a-table-with-a-fork-in-his-mouth-RzlWU3ZsEiI"
+    },
+    "p1": {
+      "file": "W3Jl3jREpDY.jpg",
+      "credit": "LinkedIn Sales Solutions",
+      "url": "https://unsplash.com/photos/two-men-talking-W3Jl3jREpDY"
+    },
+    "p2": {
+      "file": "50comlI_39U.jpg",
+      "credit": "Jakub Żerdzicki",
+      "url": "https://unsplash.com/photos/someone-is-writing-in-a-notebook-with-checkboxes-50comlI_39U"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Coaching",
+      "title": "3 മാസം target miss.\n*ഇനി എന്ത്* പറയും?",
+      "sub": "ദേഷ്യപ്പെടുന്നതിന് മുൻപ് കാരണം കണ്ടുപിടിക്കൂ.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "\"അടുത്ത മാസം *ശരിയാക്കണം*\"",
+      "line": "എന്ത് ശരിയാക്കണം എന്ന് rep-ന് അറിയില്ല. അടുത്ത മാസവും ഇതേ conversation.",
+      "size": "md"
+    },
+    {
+      "type": "cards",
+      "bg": "dark",
+      "eyebrow": "Framework",
+      "title": "കാരണം *ഏതാണ്*?",
+      "items": [
+        {
+          "h": "Activity",
+          "p": "Calls, visits തന്നെ കുറവ്."
+        },
+        {
+          "h": "Skill",
+          "p": "Calls ഉണ്ട്, close ആകുന്നില്ല."
+        },
+        {
+          "h": "Leads",
+          "p": "Area-യോ lead quality-യോ മോശം."
+        },
+        {
+          "h": "Personal",
+          "p": "വീട്ടിലോ health-ലോ പ്രശ്നം."
+        }
+      ]
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script · Illustrative example",
+      "title": "ചോദിച്ച് *തുടങ്ങൂ*",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"എല്ലാവർക്കും പറ്റുന്നുണ്ടല്ലോ, നിനക്ക് മാത്രം എന്താ?\""
+      ],
+      "after": [
+        "\"കഴിഞ്ഞ മാസം 60 calls, 2 orders. എവിടെയാണ് deals നിന്നുപോകുന്നത് എന്ന് ഒരുമിച്ച് നോക്കാം?\""
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "Private ആയി, *നേരത്തെ*",
+      "body": "Team meeting-ൽ പറയരുത്. മൂന്നാം മാസം വരെ കാത്തിരിക്കുകയും വേണ്ട. ആദ്യത്തെ miss കഴിഞ്ഞ ആഴ്ച തന്നെ ഇരുന്ന് സംസാരിക്കൂ."
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "30 ദിവസം, *ഒരു goal*",
+      "body": "\"കൂടുതൽ sell ചെയ്യൂ\" ഒരു plan അല്ല. \"ദിവസം 8 calls, ആഴ്ചയിൽ 2 joint visits\" ആണ് plan. എല്ലാ തിങ്കളാഴ്ചയും review ചെയ്യൂ."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "Target miss conversation",
+      "items": [
+        "Numbers എടുത്ത് ഒറ്റയ്ക്ക് ഇരിക്കൂ",
+        "ആദ്യം ചോദിക്കൂ, പിന്നെ പറയൂ",
+        "ഒരു കാരണം കണ്ടുപിടിക്കൂ",
+        "30 ദിവസത്തെ plan എഴുതൂ",
+        "എല്ലാ ആഴ്ചയും review"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Save this",
+      "title": "അടുത്ത review-ന് മുൻപ്\n*save* ചെയ്യൂ",
+      "sub": "ഈ 5 points നോക്കി തുടങ്ങാം.",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "3 മാസം target miss. ഇനി എന്ത് പറയും?\n\nActivity, skill, leads, personal: കാരണം ഏതാണെന്ന് ആദ്യം കണ്ടുപിടിക്കൂ. പിന്നെ ഒരു 30 ദിവസത്തെ plan, എല്ലാ ആഴ്ചയും review.\n(Example numbers.)\n\nഅടുത്ത review-ന് മുൻപ് നോക്കാൻ save ചെയ്യൂ.",
+  "hashtags": "#salestips #salescoaching #salesmanagement #salesleadership #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}

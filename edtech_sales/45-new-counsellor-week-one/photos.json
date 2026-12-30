@@ -1,0 +1,30 @@
+{
+ "hook": {
+  "file": "../../photo_library/images/7Nu4atuZN1U.jpg",
+  "name": "Vitaly Gariev",
+  "profile": "https://unsplash.com/@silverkblack",
+  "page": "https://unsplash.com/photos/business-professionals-collaborating-in-a-modern-office-meeting-7Nu4atuZN1U",
+  "id": "7Nu4atuZN1U"
+ },
+ "side": {
+  "file": "../../photo_library/images/vUKK6elukqc.jpg",
+  "name": "Chidera Faustina Okeke",
+  "profile": "https://unsplash.com/@thefourthwxll",
+  "page": "https://unsplash.com/photos/woman-wearing-headphones-with-hand-on-chin-vUKK6elukqc",
+  "id": "vUKK6elukqc"
+ },
+ "bottom": {
+  "file": "../../photo_library/images/KHpjeuaWOec.jpg",
+  "name": "Sable Flow",
+  "profile": "https://unsplash.com/@sableflow",
+  "page": "https://unsplash.com/photos/people-in-sunlit-office-workspace-meeting-KHpjeuaWOec",
+  "id": "KHpjeuaWOec"
+ },
+ "band": {
+  "file": "../../photo_library/images/uOhBxB23Wao.jpg",
+  "name": "ThisisEngineering",
+  "profile": "",
+  "page": "https://unsplash.com/photos/two-colleagues-discussing-ideas-at-whiteboard-uOhBxB23Wao",
+  "id": "uOhBxB23Wao"
+ }
+}

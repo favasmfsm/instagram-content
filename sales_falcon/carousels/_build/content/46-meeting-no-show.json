@@ -1,0 +1,126 @@
+{
+  "slug": "46-meeting-no-show",
+  "photos": {
+    "cover": {
+      "file": "uEQka_ga6-A.jpg",
+      "credit": "Ernest Flowers",
+      "url": "https://unsplash.com/photos/man-in-pinstripe-suit-adjusting-watch-uEQka_ga6-A"
+    },
+    "p1": {
+      "file": "zceI0ftblcM.jpg",
+      "credit": "Adrien Olichon",
+      "url": "https://unsplash.com/photos/black-flat-screen-tv-mounted-on-white-wall-zceI0ftblcM"
+    },
+    "p2": {
+      "file": "pK3ozoRgQGc.jpg",
+      "credit": "Ruan Richard Rodrigues",
+      "url": "https://unsplash.com/photos/a-woman-holding-a-cell-phone-in-her-hands-pK3ozoRgQGc"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "cover",
+      "eyebrow": "Meetings",
+      "title": "Meeting fix ചെയ്തു.\n*Customer വന്നില്ല.*",
+      "sub": "വീണ്ടും വിളിക്കാം. പക്ഷേ ആദ്യം no-show കുറയ്ക്കാം.",
+      "size": "sm"
+    },
+    {
+      "type": "stakes",
+      "title": "ഒരു മണിക്കൂർ യാത്ര, *ആരുമില്ല*",
+      "line": "Petrol പോയി, സമയം പോയി, rep-ന്റെ mood-ഉം പോയി. തലേന്ന് ഒരു message അയച്ചിരുന്നെങ്കിലോ?",
+      "size": "md"
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Framework",
+      "title": "No-show കുറയ്ക്കാൻ *3 steps*",
+      "items": [
+        {
+          "h": "Call-ൽ തന്നെ",
+          "p": "Date, time, place, ആരൊക്കെ: fix ചെയ്യൂ."
+        },
+        {
+          "h": "തലേന്ന് വൈകിട്ട്",
+          "p": "ഒരു short confirm message."
+        },
+        {
+          "h": "അന്ന് രാവിലെ",
+          "p": "\"11-ന് എത്തും\" എന്ന് അറിയിക്കൂ."
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "eyebrow": "WhatsApp · Illustrative example",
+      "title": "തലേന്നത്തെ *message*",
+      "messages": [
+        {
+          "who": "you",
+          "label": "You",
+          "text": "Hi Suresh, നാളെ 11-ന് നിങ്ങളുടെ office-ൽ. Packing cost കുറയ്ക്കാനുള്ള 2 options കാണിക്കാം, 20 മിനിറ്റ് മതി. Time OK ആണോ?"
+        },
+        {
+          "who": "them",
+          "label": "Suresh P.",
+          "text": "11 പറ്റില്ല, 3 മണിക്ക് വരൂ."
+        }
+      ],
+      "why": "അവർക്ക് എന്ത് കിട്ടും എന്ന് പറഞ്ഞാൽ reply വരും."
+    },
+    {
+      "type": "split",
+      "photo": "p1",
+      "eyebrow": "Tip 01",
+      "title": "വന്നില്ലെങ്കിൽ *15 മിനിറ്റ്*",
+      "body": "ഒരു call, ഒരു message. \"ഞാൻ ഇവിടെയുണ്ട്, എല്ലാം OK ആണല്ലോ?\" ദേഷ്യം വേണ്ട, urgent ആയി എന്തെങ്കിലും വന്നതാകാം."
+    },
+    {
+      "type": "ba",
+      "eyebrow": "Script · Illustrative example",
+      "title": "പിറ്റേന്ന് *എന്ത് പറയും*?",
+      "beforeLabel": "DON'T SAY",
+      "afterLabel": "SAY THIS",
+      "before": [
+        "\"ഇന്നലെ ഞാൻ ഒരുപാട് wait ചെയ്തു sir.\""
+      ],
+      "after": [
+        "\"ഇന്നലെ തിരക്കായിരുന്നു എന്ന് തോന്നുന്നു. നാളെ 3 മണിയോ വ്യാഴം 11-ഓ, ഏതാണ് നല്ലത്?\""
+      ]
+    },
+    {
+      "type": "split",
+      "photo": "p2",
+      "eyebrow": "Tip 02",
+      "title": "രണ്ടുവട്ടം വന്നില്ലെങ്കിൽ *ചോദിക്കൂ*",
+      "body": "\"ഇപ്പോൾ ഇത് priority അല്ലെങ്കിൽ പറയാം, പിന്നീട് വിളിക്കാം.\" Honest answer കിട്ടും. നിങ്ങളുടെ സമയവും ലാഭം."
+    },
+    {
+      "type": "list",
+      "numbered": true,
+      "eyebrow": "Save this",
+      "title": "No-show check",
+      "items": [
+        "Meeting-ന് ഒരു clear purpose",
+        "തലേന്ന് confirm message",
+        "രാവിലെ ഒരു reminder",
+        "വന്നില്ലെങ്കിൽ 15 മിനിറ്റ്, പിന്നെ message",
+        "പിറ്റേന്ന് രണ്ട് time options"
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Save this",
+      "title": "അടുത്ത meeting-ന് മുൻപ്\n*save* ചെയ്യൂ",
+      "sub": "തലേന്ന് വൈകിട്ട് ഈ message അയക്കൂ.",
+      "keyLabel": "",
+      "keyword": "SAVE ചെയ്യൂ"
+    },
+    {
+      "type": "follow"
+    }
+  ],
+  "caption": "Meeting fix ചെയ്തു. Customer വന്നില്ല.\n\nതലേന്ന് ഒരു confirm message, രാവിലെ ഒരു reminder, വന്നില്ലെങ്കിൽ ദേഷ്യമില്ലാതെ രണ്ട് പുതിയ time options.\n(Illustrative example.)\n\nഅടുത്ത meeting-ന് മുൻപ് നോക്കാൻ save ചെയ്യൂ.",
+  "hashtags": "#salestips #fieldsales #salesmeeting #b2bsales #malayalam #salesmalayalam #keralabusiness #thesalesfalcon"
+}
