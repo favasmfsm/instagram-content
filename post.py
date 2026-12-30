@@ -244,7 +244,10 @@ def call(token, method, path, retry=True, **params):
                 err = json.loads(body).get("error", {})
             except ValueError:  # e.g. an HTML 5xx page
                 err = {"message": f"HTTP {e.code}", "is_transient": e.code >= 500}
-            msg = f"Instagram API error on {path}: {err.get('message', e)}"
+            # Meta's message can be as vague as "Fatal"; the codes and trace id say (and let Meta look up) what failed.
+            detail = [f"{k} {err[k]}" for k in ("code", "error_subcode", "fbtrace_id") if err.get(k) is not None]
+            detail += [str(err[k]) for k in ("error_user_title", "error_user_msg") if err.get(k)]
+            msg = f"Instagram API error on {path}: {err.get('message', e)}" + (f" ({'; '.join(detail)})" if detail else "")
             if err.get("code") in RATE_LIMIT_CODES:
                 waits = rate_waits
             elif err.get("code") in TRANSIENT_CODES or err.get("is_transient"):
